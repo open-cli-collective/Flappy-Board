@@ -25,6 +25,7 @@ test('playground examples and rotation respect manual controls',async()=>{
     setTimeout(callback,ms){delays.push(ms);timers.set(++nextTimer,callback);return nextTimer;},
     clearTimeout(id){timers.delete(id);}
   });
+  const config=JSON.parse(elements.config.value);assert.equal(config.rows,6);assert.equal(config.columns,22);
   const welcome=shown[0];assert.equal(welcome.id,'welcome');assert.deepEqual(welcome.warnings,[]);
   assert.match(welcome.base.map(f=>f.text).join(''),/YOUR OFFICE 🐥.*HAS A FLAPPY.*BOARD \|/);
   assert.equal(welcome.effects[0].transition.type,'flip');assert.equal(welcome.effects[0].transition.durationMs,260);
@@ -48,7 +49,7 @@ test('playground examples and rotation respect manual controls',async()=>{
   const countdown=shown.at(-1).effects[0];
   assert.deepEqual(Array.from(countdown.frames,f=>f.text),['6','5','4','3','2','1','0']);
   assert.equal(countdown.intervalMs,1000);assert.equal(countdown.repeat,1);
-  assert.equal(countdown.index,28);assert.equal(delays.at(-1),6500);
+  assert.equal(countdown.index,34);assert.equal(delays.at(-1),6500);
   const [completion,finish]=timers.entries().next().value;timers.delete(completion);finish();
   assert.equal(shown.at(-1).id,'finished');assert.deepEqual(shown.at(-1).warnings,[]);
   assert.match(shown.at(-1).base.map(f=>f.text).join(''),/FINISH IN 0S.*✨ BLAST OFF! 🚀.*🎉/);
