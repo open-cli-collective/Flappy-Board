@@ -11,11 +11,12 @@ const examples={
 welcome:{id:'welcome',lines:['  HELLO, WORLD  ','  YOUR OFFICE 🐥','  HAS A FLAPPY','     BOARD |'],effects:[{at:{x:11,y:3},frames:['|',' '],intervalMs:1100,transition:{type:'flip',durationMs:260}},{at:{x:14,y:1},frames:['🐥','🦞','👾'],intervalMs:2200,transition:{type:'flip',durationMs:500}}]},
 unicode:{id:'unicode',lines:['  こんにちは 🌸','   準備完了 🐥','  café é 👩‍💻 🇯🇵','     안녕하세요'],transition:{type:'wave',direction:'top-to-bottom',durationMs:2000,sweepMs:1100}},
 colors:{id:'colors',lines:['  SYSTEM READY','  ALL CLEAR','  NEXT TASK |'],cells:['#f4f4f0','#e14c35','#f2912f','#f1c644','#1fc85a','#2f9fff','#8c4cff','#000000'].map((color,x)=>({at:{x:x+4,y:3},value:{color}})),effects:[{at:{x:12,y:2},frames:['|',' '],intervalMs:1100,transition:{type:'flip',durationMs:260}},{at:{x:2,y:3},frames:[{color:'#1fc85a'},' '],intervalMs:1400,transition:{type:'flip',durationMs:450}}]},
-finite:{id:'finite',lines:['  WORKING...','  FINISH IN 6S'],effects:[{at:{x:13,y:0},frames:['◐','◓','◑','◒'],intervalMs:500,repeat:3,transition:{type:'flip',durationMs:250}}]}
+finite:{id:'finite',lines:['  WORKING...','  FINISH IN 6S'],effects:[{at:{x:12,y:1},frames:['6','5','4','3','2','1','0'],intervalMs:1000,repeat:1,transition:{type:'flip',durationMs:250}},{at:{x:13,y:0},frames:['◐','◓','◑','◒'],intervalMs:500,repeat:3,transition:{type:'flip',durationMs:250}}]}
 };
+const finishedMessage={id:'finished',lines:['  WORK COMPLETE','  FINISH IN 0S',' ✨ BLAST OFF! 🚀',' 🎉 🐥 ✨ 🚀 🎉'],effects:[{at:{x:1,y:2},frames:['✨','🌟'],intervalMs:700,transition:{type:'flip',durationMs:250}},{at:{x:14,y:2},frames:['🚀','🔥'],intervalMs:1000,transition:{type:'flip',durationMs:300}}]};
 const board=new SplitFlapBoard(document.getElementById('display'),initialConfig);window.board=board;
 const el=id=>document.getElementById(id);el('config').value=JSON.stringify(initialConfig,null,2);
-let serial=0,rotationTimer;
+let serial=0,rotationTimer,completionTimer;
 function stopRotation(){clearTimeout(rotationTimer);el('rotate').checked=false;}
 function scheduleRotation(){
   clearTimeout(rotationTimer);
@@ -28,13 +29,27 @@ function scheduleRotation(){
     example();show();scheduleRotation();
   },seconds*1000);
 }
-function show(){const n=++serial;try{const result=board.show(JSON.parse(el('message').value));const {finished,...receipt}=result;el('result').textContent=JSON.stringify(receipt,null,2);finished?.then(state=>{if(n===serial)el('result').textContent=JSON.stringify({...receipt,...state},null,2);});}catch(error){el('result').textContent=error.message;}}
+function show(){
+  clearTimeout(completionTimer);const n=++serial;
+  try{
+    const input=JSON.parse(el('message').value),result=board.show(input);
+    const {finished,...receipt}=result;el('result').textContent=JSON.stringify(receipt,null,2);
+    finished?.then(state=>{
+      if(n!==serial)return;
+      el('result').textContent=JSON.stringify({...receipt,...state},null,2);
+      if(input.id==='finite'&&state.status==='settled')completionTimer=setTimeout(()=>{
+        if(n!==serial)return;
+        el('message').value=JSON.stringify(finishedMessage,null,2);show();
+      },6500);
+    });
+  }catch(error){el('result').textContent=error.message;}
+}
 function example(){el('message').value=JSON.stringify(examples[el('examples').value],null,2);}
 el('send').onclick=()=>{stopRotation();show();};
 el('examples').onchange=()=>{example();show();scheduleRotation();};
 el('rotate').onchange=scheduleRotation;
 el('rotateSeconds').onchange=scheduleRotation;
-el('clear').onclick=()=>{stopRotation();serial++;const {finished,...result}=board.clear();el('result').textContent=JSON.stringify(result,null,2);};
-el('configure').onclick=()=>{stopRotation();try{const result=board.configure(JSON.parse(el('config').value));el('configResult').textContent=JSON.stringify(result,null,2);if(result.accepted)serial++;}catch(error){el('configResult').textContent=error.message;}};
+el('clear').onclick=()=>{stopRotation();clearTimeout(completionTimer);serial++;const {finished,...result}=board.clear();el('result').textContent=JSON.stringify(result,null,2);};
+el('configure').onclick=()=>{stopRotation();try{const result=board.configure(JSON.parse(el('config').value));el('configResult').textContent=JSON.stringify(result,null,2);if(result.accepted){clearTimeout(completionTimer);serial++;}}catch(error){el('configResult').textContent=error.message;}};
 example();show();
 </script></html>

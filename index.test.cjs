@@ -4,7 +4,7 @@ const fs=require('node:fs');
 const vm=require('node:vm');
 const C=require('./core.js');
 
-test('playground examples and rotation respect manual controls',()=>{
+test('playground examples and rotation respect manual controls',async()=>{
   const html=fs.readFileSync(__dirname+'/index.html','utf8');
   const options=Array.from(html.matchAll(/<option value="([^"]+)">/g),m=>m[1]);
   const elements=Object.fromEntries(Array.from(html.matchAll(/id="([^"]+)"/g),m=>[m[1],{value:'',checked:false}]));
@@ -44,6 +44,21 @@ test('playground examples and rotation respect manual controls',()=>{
   seconds.value='12';seconds.onchange();assert.equal(delays.at(-1),12000);
   select.selectedIndex=2;select.onchange();assert.equal(shown.at(-1).id,'colors');assert.equal(timers.size,1);
   elements.rotate.checked=false;elements.rotate.onchange();assert.equal(timers.size,0);
+  select.selectedIndex=3;select.onchange();await Promise.resolve();
+  const countdown=shown.at(-1).effects[0];
+  assert.deepEqual(Array.from(countdown.frames,f=>f.text),['6','5','4','3','2','1','0']);
+  assert.equal(countdown.intervalMs,1000);assert.equal(countdown.repeat,1);
+  assert.equal(countdown.index,28);assert.equal(delays.at(-1),6500);
+  const [completion,finish]=timers.entries().next().value;timers.delete(completion);finish();
+  assert.equal(shown.at(-1).id,'finished');assert.deepEqual(shown.at(-1).warnings,[]);
+  assert.match(shown.at(-1).base.map(f=>f.text).join(''),/FINISH IN 0S.*✨ BLAST OFF! 🚀.*🎉/);
+  await Promise.resolve();assert.equal(timers.size,0);
+  for(const control of ['clear','configure']){
+    select.selectedIndex=3;select.onchange();await Promise.resolve();assert.equal(timers.size,1);
+    elements[control].onclick();assert.equal(timers.size,0);
+  }
+  select.selectedIndex=3;select.onchange();await Promise.resolve();
+  select.selectedIndex=0;select.onchange();await Promise.resolve();assert.equal(timers.size,0);
   for(const control of ['send','clear','configure']){
     elements.rotate.checked=true;elements.rotate.onchange();elements[control].onclick();
     assert.equal(elements.rotate.checked,false);assert.equal(timers.size,0);
