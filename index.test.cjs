@@ -8,9 +8,12 @@ test('playground examples and rotation respect manual controls',()=>{
   const html=fs.readFileSync(__dirname+'/index.html','utf8');
   const options=Array.from(html.matchAll(/<option value="([^"]+)">/g),m=>m[1]);
   const elements=Object.fromEntries(Array.from(html.matchAll(/id="([^"]+)"/g),m=>[m[1],{value:'',checked:false}]));
+  const seconds=elements.rotateSeconds;seconds.value=html.match(/id="rotateSeconds"[^>]*value="([^"]+)"/)[1];
+  seconds.setCustomValidity=message=>{seconds.validationMessage=message;};
+  seconds.reportValidity=()=>!seconds.validationMessage;
   const select=elements.examples;select.options=options;select.selectedIndex=0;
   Object.defineProperty(select,'value',{get(){return options[this.selectedIndex];}});
-  const timers=new Map(),shown=[];let nextTimer=0;
+  const timers=new Map(),shown=[],delays=[];let nextTimer=0;
   class Board {
     constructor(host,config){this.config=C.config(config);}
     show(input){const message=C.message(input,this.config);shown.push(message);return {accepted:true,finished:Promise.resolve({status:'settled'})};}
@@ -19,7 +22,7 @@ test('playground examples and rotation respect manual controls',()=>{
   }
   vm.runInNewContext(html.match(/<script>([\s\S]*?)<\/script>/)[1],{
     document:{getElementById:id=>elements[id]},window:{},SplitFlapBoard:Board,
-    setTimeout(callback,ms){assert.equal(ms,12000);timers.set(++nextTimer,callback);return nextTimer;},
+    setTimeout(callback,ms){delays.push(ms);timers.set(++nextTimer,callback);return nextTimer;},
     clearTimeout(id){timers.delete(id);}
   });
   const welcome=shown[0];assert.equal(welcome.id,'welcome');assert.deepEqual(welcome.warnings,[]);
@@ -32,6 +35,13 @@ test('playground examples and rotation respect manual controls',()=>{
     assert.equal(shown.at(-1).id,id);assert.deepEqual(shown.at(-1).warnings,[]);
     if(id==='colors')assert.equal(shown.at(-1).effects[0].transition.type,'flip');
   }
+  assert.equal(delays.at(-1),12000);
+  seconds.value='5';seconds.onchange();assert.equal(delays.at(-1),5000);assert.equal(timers.size,1);
+  for(const invalid of ['', '0', '-1', '1.5', 'abc', '86401']){
+    seconds.value=invalid;seconds.onchange();assert.equal(timers.size,0);assert.ok(seconds.validationMessage);
+  }
+  seconds.value='86400';seconds.onchange();assert.equal(delays.at(-1),86400000);assert.equal(timers.size,1);
+  seconds.value='12';seconds.onchange();assert.equal(delays.at(-1),12000);
   select.selectedIndex=2;select.onchange();assert.equal(shown.at(-1).id,'colors');assert.equal(timers.size,1);
   elements.rotate.checked=false;elements.rotate.onchange();assert.equal(timers.size,0);
   for(const control of ['send','clear','configure']){
