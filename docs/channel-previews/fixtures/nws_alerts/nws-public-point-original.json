@@ -1,0 +1,136 @@
+{
+  "@context": [
+    "https://geojson.org/geojson-ld/geojson-context.jsonld",
+    {
+      "@version": "1.1",
+      "wx": "https://api.weather.gov/ontology#",
+      "@vocab": "https://api.weather.gov/ontology#"
+    }
+  ],
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e911d7d8f4e808cb649a251567412476cb9a1b85.002.1",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -81,
+              33.96
+            ],
+            [
+              -80.92,
+              33.87
+            ],
+            [
+              -80.97,
+              33.79
+            ],
+            [
+              -81.06,
+              33.94
+            ],
+            [
+              -81,
+              33.96
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.e911d7d8f4e808cb649a251567412476cb9a1b85.002.1",
+        "@type": "wx:Alert",
+        "id": "urn:oid:2.49.0.1.840.0.e911d7d8f4e808cb649a251567412476cb9a1b85.002.1",
+        "areaDesc": "Calhoun, SC; Lexington, SC; Richland, SC",
+        "geocode": {
+          "SAME": [
+            "045017",
+            "045063",
+            "045079"
+          ],
+          "UGC": [
+            "SCC017",
+            "SCC063",
+            "SCC079"
+          ]
+        },
+        "affectedZones": [
+          "https://api.weather.gov/zones/county/SCC017",
+          "https://api.weather.gov/zones/county/SCC063",
+          "https://api.weather.gov/zones/county/SCC079"
+        ],
+        "references": [
+          {
+            "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.cf17ab306a503df55c03099dd3d0fd2563775c9d.002.1",
+            "identifier": "urn:oid:2.49.0.1.840.0.cf17ab306a503df55c03099dd3d0fd2563775c9d.002.1",
+            "sender": "w-nws.webmaster@noaa.gov",
+            "sent": "2026-10-12T21:37:00-04:00"
+          }
+        ],
+        "sent": "2026-10-13T05:36:00-04:00",
+        "effective": "2026-10-13T05:36:00-04:00",
+        "onset": "2026-10-13T05:36:00-04:00",
+        "expires": "2026-10-13T19:00:00-04:00",
+        "ends": "2026-10-15T11:51:00-04:00",
+        "status": "Actual",
+        "messageType": "Update",
+        "category": "Met",
+        "severity": "Severe",
+        "certainty": "Observed",
+        "urgency": "Immediate",
+        "event": "Flood Warning",
+        "sender": "w-nws.webmaster@noaa.gov",
+        "senderName": "NWS Columbia SC",
+        "headline": "Flood Warning issued October 13 at 5:36AM EDT until October 15 at 11:51AM EDT by NWS Columbia SC",
+        "description": "...The Flood Warning continues for the following rivers in South\nCarolina...\n\nCongaree River At Congaree River at Congaree NP Near Gadsden\naffecting Calhoun and Richland Counties.\n\nCongaree River At Carolina Eastman affecting Calhoun, Lexington and\nRichland Counties.\n\n* WHAT...Minor flooding is occurring and moderate flooding is\nforecast.\n\n* WHERE...Congaree River at Carolina Eastman.\n\n* WHEN...Until Thursday morning.\n\n* IMPACTS...At 115.0 feet, Flooding occurs in low lying areas of the\nCarolina Eastman Facility and at the Congaree National Park. At\n119.0 feet, Extensive flooding occurs in the Congaree National\nPark. Some area farmland is flooded. Minor flooding occurs at the\nCarolina Eastman Facility.\n\n* ADDITIONAL DETAILS...\n- At 5:04 AM EDT Tuesday the stage was 117.7 feet.\n- Bankfull stage is 114.0 feet.\n- Recent Activity...The maximum river stage in the 24 hours ending\nat 5:04 AM EDT Tuesday was 117.7 feet.\n- Forecast...The river is expected to rise to a crest of 119.0 feet\nthis morning. It will then fall below flood stage late tomorrow\nmorning.\n- Flood stage is 115.0 feet.\n- http://www.weather.gov/safety/flood",
+        "instruction": "Most flooding deaths occur in vehicles. Never drive through a flooded\nroadway or around barricades. Turn around, don't drown.\n\nMotorists should not attempt to drive around barricades or drive cars\nthrough flooded areas.\n\nCaution is urged when walking near riverbanks.\n\nAdditional information is available at www.weather.gov.\n\nThe next statement will be issued this evening at 700 PM EDT.",
+        "response": "Avoid",
+        "note": null,
+        "parameters": {
+          "AWIPSidentifier": [
+            "FLSCAE"
+          ],
+          "WMOidentifier": [
+            "WGUS82 KCAE 130936"
+          ],
+          "NWSheadline": [
+            "FLOOD WARNING REMAINS IN EFFECT UNTIL THURSDAY MORNING"
+          ],
+          "BLOCKCHANNEL": [
+            "EAS",
+            "NWEM",
+            "CMAS"
+          ],
+          "EAS-ORG": [
+            "WXR"
+          ],
+          "VTEC": [
+            "/O.CON.KCAE.FL.W.0003.000000T0000Z-261015T1551Z/"
+          ],
+          "eventEndingTime": [
+            "2026-10-15T11:51:00-04:00"
+          ],
+          "expiredReferences": [
+            "w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.32db65d206425f14a97e246b177c0c8ae59e0091.001.1,2026-10-12T10:00:00-04:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.3d85106f3d82f99815c9dba590df867c2583a42f.001.1,2026-10-12T07:07:00-04:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.efd115e4f9e3ab98e027b0e2e40a618f1bad5195.001.1,2026-10-11T21:45:00-04:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.fbea0e63b153d628f55a5f34db44e0c2901b80ac.001.1,2026-10-11T15:14:00-04:00 w-nws.webmaster@noaa.gov,urn:oid:2.49.0.1.840.0.23b9153a7e48637300f1c8d83e1be48be00fed66.001.1,2026-10-11T11:04:00-04:00"
+          ]
+        },
+        "scope": "Public",
+        "code": "IPAWSv1.0",
+        "language": "en-US",
+        "web": "http://www.weather.gov",
+        "eventCode": {
+          "SAME": [
+            "FLS"
+          ],
+          "NationalWeatherService": [
+            "FLW"
+          ]
+        }
+      }
+    }
+  ],
+  "title": "Current watches, warnings, and advisories for 33.88495 N, 80.98656 W",
+  "updated": "2026-10-13T10:43:37+00:00"
+}

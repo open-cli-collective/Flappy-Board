@@ -1,0 +1,16 @@
+[package]
+name = "almanac-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", features = ["serde"] }
+chrono-tz = "0.10"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync", "signal"] }
+rusqlite = { version = "0.37", features = ["bundled"] }
+unicode-segmentation = "1"
+csv = "1"
+flate2 = "1"

@@ -1,0 +1,1987 @@
+[
+  {
+    "date": "2026-10-13",
+    "now": "2026-10-13T16:00:00Z",
+    "label": "ISS / high daylight pass",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-10-13T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 135.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 30.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1000,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-10-13T16:00:30Z",
+        "culminationUtc": "2026-10-13T16:00:30Z",
+        "maxElevationDegrees": 81,
+        "heightKm": 408,
+        "observerSunAltitudeDegrees": 25,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "W TO E",
+        "mode": "geometric",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "ISS NEARLY OVERHEAD",
+      "DAYLIGHT PASS",
+      "~254 MI ABOVE EARTH",
+      "W TO E"
+    ]
+  },
+  {
+    "date": "2026-10-14",
+    "now": "2026-10-14T16:00:00Z",
+    "label": "ISS / threshold daylight pass",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-10-14T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 136.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 31.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1001,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-10-14T16:00:30Z",
+        "culminationUtc": "2026-10-14T16:00:30Z",
+        "maxElevationDegrees": 60,
+        "heightKm": 412,
+        "observerSunAltitudeDegrees": 24,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "SW TO NE",
+        "mode": "geometric",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "ISS PASSING NEARBY",
+      "DAYLIGHT PASS",
+      "~256 MI ABOVE EARTH",
+      "SW TO NE"
+    ]
+  },
+  {
+    "date": "2026-10-15",
+    "now": "2026-10-15T16:00:00Z",
+    "label": "ISS / eastward daylight transit",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-10-15T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 137.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 32.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1002,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-10-15T16:00:30Z",
+        "culminationUtc": "2026-10-15T16:00:30Z",
+        "maxElevationDegrees": 72,
+        "heightKm": 415,
+        "observerSunAltitudeDegrees": 22,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "NW TO SE",
+        "mode": "geometric",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "ISS PASSING NEARBY",
+      "DAYLIGHT PASS",
+      "~258 MI ABOVE EARTH",
+      "NW TO SE"
+    ]
+  },
+  {
+    "date": "2026-10-16",
+    "now": "2026-10-16T16:00:00Z",
+    "label": "ISS / near zenith",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-10-16T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 138.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 33.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1003,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-10-16T16:00:30Z",
+        "culminationUtc": "2026-10-16T16:00:30Z",
+        "maxElevationDegrees": 89,
+        "heightKm": 409,
+        "observerSunAltitudeDegrees": 26,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "MOVING EAST",
+        "mode": "geometric",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "ISS NEARLY OVERHEAD",
+      "DAYLIGHT PASS",
+      "~254 MI ABOVE EARTH",
+      "MOVING EAST"
+    ]
+  },
+  {
+    "date": "2026-10-17",
+    "now": "2026-10-17T16:00:00Z",
+    "label": "ISS / evening visually promising",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "00000",
+        "latitude": 35.68,
+        "longitude": 139.69,
+        "elevation": 0.0,
+        "timezone": "Asia/Tokyo"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-10-17T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 139.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 34.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1004,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": false,
+        "visual": true
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-10-17T16:00:30Z",
+        "culminationUtc": "2026-10-17T16:00:30Z",
+        "maxElevationDegrees": 52,
+        "heightKm": 418,
+        "observerSunAltitudeDegrees": -9,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "MOVING SOUTH",
+        "mode": "visual",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "ISS PASSING NEARBY",
+      "POTENTIALLY VISIBLE",
+      "~260 MI ABOVE EARTH",
+      "MOVING SOUTH"
+    ]
+  },
+  {
+    "date": "2026-10-18",
+    "now": "2026-10-18T16:00:00Z",
+    "label": "ISS / visual elevation threshold",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "00000",
+        "latitude": 35.68,
+        "longitude": 139.69,
+        "elevation": 0.0,
+        "timezone": "Asia/Tokyo"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-10-18T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 140.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 35.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1005,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": false,
+        "visual": true
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-10-18T16:00:30Z",
+        "culminationUtc": "2026-10-18T16:00:30Z",
+        "maxElevationDegrees": 30,
+        "heightKm": 411,
+        "observerSunAltitudeDegrees": -10,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "W TO E",
+        "mode": "visual",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "ISS PASSING NEARBY",
+      "POTENTIALLY VISIBLE",
+      "~255 MI ABOVE EARTH",
+      "W TO E"
+    ]
+  },
+  {
+    "date": "2026-10-19",
+    "now": "2026-10-19T16:00:00Z",
+    "label": "ISS / observer darkness threshold",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "00000",
+        "latitude": 35.68,
+        "longitude": 139.69,
+        "elevation": 0.0,
+        "timezone": "Asia/Tokyo"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-10-19T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 141.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 36.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1006,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": false,
+        "visual": true
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-10-19T16:00:30Z",
+        "culminationUtc": "2026-10-19T16:00:30Z",
+        "maxElevationDegrees": 42,
+        "heightKm": 416,
+        "observerSunAltitudeDegrees": -6,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "SW TO NE",
+        "mode": "visual",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "ISS PASSING NEARBY",
+      "POTENTIALLY VISIBLE",
+      "~258 MI ABOVE EARTH",
+      "SW TO NE"
+    ]
+  },
+  {
+    "date": "2026-10-20",
+    "now": "2026-10-20T16:00:00Z",
+    "label": "ISS / cloudy but eligible",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "00000",
+        "latitude": 35.68,
+        "longitude": 139.69,
+        "elevation": 0.0,
+        "timezone": "Asia/Tokyo"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-10-20T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 142.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 37.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1007,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": false,
+        "visual": true
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-10-20T16:00:30Z",
+        "culminationUtc": "2026-10-20T16:00:30Z",
+        "maxElevationDegrees": 58,
+        "heightKm": 410,
+        "observerSunAltitudeDegrees": -13,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "NW TO SE",
+        "mode": "visual",
+        "cloudCoverPercent": 92
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "ISS PASSING NEARBY",
+      "POTENTIALLY VISIBLE",
+      "~255 MI ABOVE EARTH",
+      "NW TO SE",
+      "CLOUDY HERE"
+    ]
+  },
+  {
+    "date": "2026-10-21",
+    "now": "2026-10-21T16:00:00Z",
+    "label": "ISS / two modes select one pass",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility. Both modes refer to one pass ID and should yield one interrupt.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "00000",
+        "latitude": 35.68,
+        "longitude": 139.69,
+        "elevation": 0.0,
+        "timezone": "Asia/Tokyo"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-10-21T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 143.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 38.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1008,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": true,
+        "visual": true
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-10-21T16:00:30Z",
+        "culminationUtc": "2026-10-21T16:00:30Z",
+        "maxElevationDegrees": 70,
+        "heightKm": 407,
+        "observerSunAltitudeDegrees": -12,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "MOVING EAST",
+        "mode": "both",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "ISS PASSING NEARBY",
+      "POTENTIALLY VISIBLE",
+      "~253 MI ABOVE EARTH",
+      "MOVING EAST"
+    ]
+  },
+  {
+    "date": "2026-10-22",
+    "now": "2026-10-22T16:00:00Z",
+    "label": "ISS / four-day elements",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-10-18T16:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 144.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 39.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1009,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-10-22T16:00:30Z",
+        "culminationUtc": "2026-10-22T16:00:30Z",
+        "maxElevationDegrees": 65,
+        "heightKm": 417,
+        "observerSunAltitudeDegrees": 20,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "MOVING SOUTH",
+        "mode": "geometric",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "ISS PASSING NEARBY",
+      "DAYLIGHT PASS",
+      "~259 MI ABOVE EARTH",
+      "MOVING SOUTH"
+    ]
+  },
+  {
+    "date": "2026-10-23",
+    "now": "2026-10-23T16:00:00Z",
+    "label": "ISS / nearly seven-day elements",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-10-16T17:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 145.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 40.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1010,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-10-23T16:00:30Z",
+        "culminationUtc": "2026-10-23T16:00:30Z",
+        "maxElevationDegrees": 74,
+        "heightKm": 419,
+        "observerSunAltitudeDegrees": 18,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "W TO E",
+        "mode": "geometric",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "ISS PASSING NEARBY",
+      "DAYLIGHT PASS",
+      "~260 MI ABOVE EARTH",
+      "W TO E"
+    ]
+  },
+  {
+    "date": "2026-10-24",
+    "now": "2026-10-24T16:00:00Z",
+    "label": "Tiangong / explicitly enabled daylight",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "CSS (TIANHE)",
+          "OBJECT_ID": "2021-035A",
+          "EPOCH": "2026-10-24T13:00:00.000000",
+          "MEAN_MOTION": 15.6,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 41.47,
+          "RA_OF_ASC_NODE": 146.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 41.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 48274,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1011,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": true,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:48274:2026-10-24T16:00:30Z",
+        "culminationUtc": "2026-10-24T16:00:30Z",
+        "maxElevationDegrees": 68,
+        "heightKm": 389,
+        "observerSunAltitudeDegrees": 22,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "SW TO NE",
+        "mode": "geometric",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "TIANGONG PASSING NEARBY",
+      "DAYLIGHT PASS",
+      "~242 MI ABOVE EARTH",
+      "SW TO NE"
+    ]
+  },
+  {
+    "date": "2026-10-25",
+    "now": "2026-10-25T16:00:00Z",
+    "label": "Tiangong / explicitly enabled night",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "00000",
+        "latitude": 35.68,
+        "longitude": 139.69,
+        "elevation": 0.0,
+        "timezone": "Asia/Tokyo"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "CSS (TIANHE)",
+          "OBJECT_ID": "2021-035A",
+          "EPOCH": "2026-10-25T13:00:00.000000",
+          "MEAN_MOTION": 15.6,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 41.47,
+          "RA_OF_ASC_NODE": 147.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 42.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 48274,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1012,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": true,
+        "geometric": false,
+        "visual": true
+      },
+      "derivedPass": {
+        "passId": "preview:48274:2026-10-25T16:00:30Z",
+        "culminationUtc": "2026-10-25T16:00:30Z",
+        "maxElevationDegrees": 45,
+        "heightKm": 391,
+        "observerSunAltitudeDegrees": -15,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "NW TO SE",
+        "mode": "visual",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "TIANGONG PASSING NEARBY",
+      "POTENTIALLY VISIBLE",
+      "~243 MI ABOVE EARTH",
+      "NW TO SE"
+    ]
+  },
+  {
+    "date": "2026-10-26",
+    "now": "2026-10-26T16:00:00Z",
+    "label": "ISS / west-to-east direction",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-10-26T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 148.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 43.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1013,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-10-26T16:00:30Z",
+        "culminationUtc": "2026-10-26T16:00:30Z",
+        "maxElevationDegrees": 75,
+        "heightKm": 405,
+        "observerSunAltitudeDegrees": 15,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "MOVING EAST",
+        "mode": "geometric",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "ISS NEARLY OVERHEAD",
+      "DAYLIGHT PASS",
+      "~252 MI ABOVE EARTH",
+      "MOVING EAST"
+    ]
+  },
+  {
+    "date": "2026-10-27",
+    "now": "2026-10-27T16:00:00Z",
+    "label": "ISS / southwest-to-northeast direction",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-10-27T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 149.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 44.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1014,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-10-27T16:00:30Z",
+        "culminationUtc": "2026-10-27T16:00:30Z",
+        "maxElevationDegrees": 83,
+        "heightKm": 413,
+        "observerSunAltitudeDegrees": 16,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "MOVING SOUTH",
+        "mode": "geometric",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "ISS NEARLY OVERHEAD",
+      "DAYLIGHT PASS",
+      "~257 MI ABOVE EARTH",
+      "MOVING SOUTH"
+    ]
+  },
+  {
+    "date": "2026-10-28",
+    "now": "2026-10-28T16:00:00Z",
+    "label": "ISS / moving south-east",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-10-28T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 150.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 45.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1015,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-10-28T16:00:30Z",
+        "culminationUtc": "2026-10-28T16:00:30Z",
+        "maxElevationDegrees": 61,
+        "heightKm": 421,
+        "observerSunAltitudeDegrees": 17,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "W TO E",
+        "mode": "geometric",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "ISS PASSING NEARBY",
+      "DAYLIGHT PASS",
+      "~262 MI ABOVE EARTH",
+      "W TO E"
+    ]
+  },
+  {
+    "date": "2026-10-29",
+    "now": "2026-10-29T16:00:00Z",
+    "label": "ISS / approximate height only",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-10-29T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 151.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 46.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1016,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-10-29T16:00:30Z",
+        "culminationUtc": "2026-10-29T16:00:30Z",
+        "maxElevationDegrees": 76,
+        "heightKm": 422,
+        "observerSunAltitudeDegrees": 19,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "SW TO NE",
+        "mode": "geometric",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "ISS NEARLY OVERHEAD",
+      "DAYLIGHT PASS",
+      "~262 MI ABOVE EARTH",
+      "SW TO NE"
+    ]
+  },
+  {
+    "date": "2026-10-30",
+    "now": "2026-10-30T16:00:00Z",
+    "label": "ISS / modest recomputation shift",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility. A twelve-second recomputation shift should remain the same pass for deduplication; this dossier does not execute that policy.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-10-30T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 152.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 47.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1017,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-10-30T16:00:30Z",
+        "culminationUtc": "2026-10-30T16:00:30Z",
+        "maxElevationDegrees": 69,
+        "heightKm": 414,
+        "observerSunAltitudeDegrees": 23,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "NW TO SE",
+        "mode": "geometric",
+        "cloudCoverPercent": null,
+        "previousCulminationUtc": "2026-10-30T16:00:18Z"
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "ISS PASSING NEARBY",
+      "DAYLIGHT PASS",
+      "~257 MI ABOVE EARTH",
+      "NW TO SE"
+    ]
+  },
+  {
+    "date": "2026-10-31",
+    "now": "2026-10-31T16:00:00Z",
+    "label": "ISS / closest approach thirty seconds away",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-10-31T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 153.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 48.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1018,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-10-31T16:00:30Z",
+        "culminationUtc": "2026-10-31T16:00:30Z",
+        "maxElevationDegrees": 78,
+        "heightKm": 408,
+        "observerSunAltitudeDegrees": 21,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "MOVING EAST",
+        "mode": "geometric",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "ISS NEARLY OVERHEAD",
+      "DAYLIGHT PASS",
+      "~254 MI ABOVE EARTH",
+      "MOVING EAST"
+    ]
+  },
+  {
+    "date": "2026-11-01",
+    "now": "2026-11-01T16:00:00Z",
+    "label": "ISS / local clock after fallback",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-11-01T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 154.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 49.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1019,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-11-01T16:00:30Z",
+        "culminationUtc": "2026-11-01T16:00:30Z",
+        "maxElevationDegrees": 66,
+        "heightKm": 412,
+        "observerSunAltitudeDegrees": 20,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "MOVING SOUTH",
+        "mode": "geometric",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "ISS PASSING NEARBY",
+      "DAYLIGHT PASS",
+      "~256 MI ABOVE EARTH",
+      "MOVING SOUTH"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "now": "2026-11-02T16:00:00Z",
+    "label": "ISS / stable fact variant",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-11-02T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 155.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 50.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1020,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-11-02T16:00:30Z",
+        "culminationUtc": "2026-11-02T16:00:30Z",
+        "maxElevationDegrees": 80,
+        "heightKm": 416,
+        "observerSunAltitudeDegrees": 19,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "W TO E",
+        "mode": "geometric",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html",
+      "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+    ],
+    "proposalLines": [
+      "ISS NEARLY OVERHEAD",
+      "DAYLIGHT PASS",
+      "~258 MI ABOVE EARTH",
+      "W TO E",
+      "A LAP OF EARTH",
+      "IN ABOUT 90 MINUTES"
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "now": "2026-11-03T16:00:00Z",
+    "label": "Tiangong / lower supplied orbital height",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "CSS (TIANHE)",
+          "OBJECT_ID": "2021-035A",
+          "EPOCH": "2026-11-03T13:00:00.000000",
+          "MEAN_MOTION": 15.6,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 41.47,
+          "RA_OF_ASC_NODE": 156.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 51.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 48274,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1021,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": true,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:48274:2026-11-03T16:00:30Z",
+        "culminationUtc": "2026-11-03T16:00:30Z",
+        "maxElevationDegrees": 67,
+        "heightKm": 375,
+        "observerSunAltitudeDegrees": 21,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "SW TO NE",
+        "mode": "geometric",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "TIANGONG PASSING NEARBY",
+      "DAYLIGHT PASS",
+      "~233 MI ABOVE EARTH",
+      "SW TO NE"
+    ]
+  },
+  {
+    "date": "2026-11-04",
+    "now": "2026-11-04T16:00:00Z",
+    "label": "ISS / late near-approach card",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-11-04T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 157.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 52.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1022,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-11-04T15:59:45Z",
+        "culminationUtc": "2026-11-04T15:59:45Z",
+        "maxElevationDegrees": 82,
+        "heightKm": 417,
+        "observerSunAltitudeDegrees": 22,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "NW TO SE",
+        "mode": "geometric",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "ISS JUST PASSED CLOSEST",
+      "DAYLIGHT PASS",
+      "~259 MI ABOVE EARTH",
+      "NW TO SE"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "now": "2026-11-05T16:00:00Z",
+    "label": "ISS / weather missing does not disable",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "00000",
+        "latitude": 35.68,
+        "longitude": 139.69,
+        "elevation": 0.0,
+        "timezone": "Asia/Tokyo"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-11-05T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 158.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 53.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1023,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": false,
+        "visual": true
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-11-05T16:00:30Z",
+        "culminationUtc": "2026-11-05T16:00:30Z",
+        "maxElevationDegrees": 44,
+        "heightKm": 409,
+        "observerSunAltitudeDegrees": -14,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "MOVING EAST",
+        "mode": "visual",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": [
+      "ISS PASSING NEARBY",
+      "POTENTIALLY VISIBLE",
+      "~254 MI ABOVE EARTH",
+      "MOVING EAST"
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "now": "2026-11-06T16:00:00Z",
+    "label": "ISS / observer too bright for visual mode",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility. Proposed behavior: no interrupt because the applicable eligibility, freshness, enablement, or trigger-time condition fails.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "00000",
+        "latitude": 35.68,
+        "longitude": 139.69,
+        "elevation": 0.0,
+        "timezone": "Asia/Tokyo"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-11-06T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 159.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 54.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1024,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": false,
+        "visual": true
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-11-06T16:00:30Z",
+        "culminationUtc": "2026-11-06T16:00:30Z",
+        "maxElevationDegrees": 50,
+        "heightKm": 411,
+        "observerSunAltitudeDegrees": -3,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "MOVING SOUTH",
+        "mode": "visual",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": []
+  },
+  {
+    "date": "2026-11-07",
+    "now": "2026-11-07T16:00:00Z",
+    "label": "ISS / satellite in shadow",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility. Proposed behavior: no interrupt because the applicable eligibility, freshness, enablement, or trigger-time condition fails.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "00000",
+        "latitude": 35.68,
+        "longitude": 139.69,
+        "elevation": 0.0,
+        "timezone": "Asia/Tokyo"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-11-07T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 160.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 55.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1025,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": false,
+        "visual": true
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-11-07T16:00:30Z",
+        "culminationUtc": "2026-11-07T16:00:30Z",
+        "maxElevationDegrees": 50,
+        "heightKm": 414,
+        "observerSunAltitudeDegrees": -12,
+        "sunlitAboveHorizon": false,
+        "directionLabel": "W TO E",
+        "mode": "visual",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": []
+  },
+  {
+    "date": "2026-11-08",
+    "now": "2026-11-08T16:00:00Z",
+    "label": "ISS / below geometric threshold",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility. Proposed behavior: no interrupt because the applicable eligibility, freshness, enablement, or trigger-time condition fails.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-11-08T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 161.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 56.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1026,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-11-08T16:00:30Z",
+        "culminationUtc": "2026-11-08T16:00:30Z",
+        "maxElevationDegrees": 59,
+        "heightKm": 412,
+        "observerSunAltitudeDegrees": 18,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "SW TO NE",
+        "mode": "geometric",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": []
+  },
+  {
+    "date": "2026-11-09",
+    "now": "2026-11-09T16:00:00Z",
+    "label": "ISS / elements older than seven days",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility. Proposed behavior: no interrupt because the applicable eligibility, freshness, enablement, or trigger-time condition fails.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-11-01T16:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 162.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 57.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1027,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-11-09T16:00:30Z",
+        "culminationUtc": "2026-11-09T16:00:30Z",
+        "maxElevationDegrees": 72,
+        "heightKm": 410,
+        "observerSunAltitudeDegrees": 22,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "NW TO SE",
+        "mode": "geometric",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": []
+  },
+  {
+    "date": "2026-11-10",
+    "now": "2026-11-10T16:00:00Z",
+    "label": "Tiangong / disabled by default",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility. Proposed behavior: no interrupt because the applicable eligibility, freshness, enablement, or trigger-time condition fails.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "CSS (TIANHE)",
+          "OBJECT_ID": "2021-035A",
+          "EPOCH": "2026-11-10T13:00:00.000000",
+          "MEAN_MOTION": 15.6,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 41.47,
+          "RA_OF_ASC_NODE": 163.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 58.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 48274,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1028,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:48274:2026-11-10T16:00:30Z",
+        "culminationUtc": "2026-11-10T16:00:30Z",
+        "maxElevationDegrees": 71,
+        "heightKm": 390,
+        "observerSunAltitudeDegrees": 20,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "MOVING EAST",
+        "mode": "geometric",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": []
+  },
+  {
+    "date": "2026-11-11",
+    "now": "2026-11-11T16:00:00Z",
+    "label": "ISS / next pass too far away to interrupt",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Synthetic CelesTrak GP JSON-shaped orbital elements and separately supplied hypothetical pass outputs. They are not propagated together and must not be treated as a real prediction. The mode does not guarantee naked-eye visibility. Proposed behavior: no interrupt because the applicable eligibility, freshness, enablement, or trigger-time condition fails.",
+    "input": {
+      "schema": "proposed.space.pass_preview.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "gpResponse": [
+        {
+          "OBJECT_NAME": "ISS (ZARYA)",
+          "OBJECT_ID": "1998-067A",
+          "EPOCH": "2026-11-11T13:00:00.000000",
+          "MEAN_MOTION": 15.5,
+          "ECCENTRICITY": 0.00035,
+          "INCLINATION": 51.64,
+          "RA_OF_ASC_NODE": 164.0,
+          "ARG_OF_PERICENTER": 70.0,
+          "MEAN_ANOMALY": 59.0,
+          "EPHEMERIS_TYPE": 0,
+          "CLASSIFICATION_TYPE": "U",
+          "NORAD_CAT_ID": 25544,
+          "ELEMENT_SET_NO": 999,
+          "REV_AT_EPOCH": 1029,
+          "BSTAR": 0.00012,
+          "MEAN_MOTION_DOT": 0.00011,
+          "MEAN_MOTION_DDOT": 0
+        }
+      ],
+      "enabled": {
+        "iss": true,
+        "tiangong": false,
+        "geometric": true,
+        "visual": false
+      },
+      "derivedPass": {
+        "passId": "preview:25544:2026-11-11T16:10:00Z",
+        "culminationUtc": "2026-11-11T16:10:00Z",
+        "maxElevationDegrees": 84,
+        "heightKm": 407,
+        "observerSunAltitudeDegrees": 18,
+        "sunlitAboveHorizon": true,
+        "directionLabel": "MOVING SOUTH",
+        "mode": "geometric",
+        "cloudCoverPercent": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://celestrak.org/NORAD/documentation/gp-data-formats.php",
+      "https://rhodesmill.org/skyfield/earth-satellites.html"
+    ],
+    "proposalLines": []
+  }
+]

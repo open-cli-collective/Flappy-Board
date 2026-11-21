@@ -1,0 +1,1887 @@
+[
+  {
+    "date": "2026-10-13",
+    "now": "2026-10-13T16:00:00Z",
+    "label": "Public Boston model capture",
+    "provenance": "real capture replay",
+    "note": "Unmodified public Boston Open-Meteo response captured 2026-10-13 at 11:04 UTC; replayed at 16:00 UTC the same day. Regional model data, not a home sensor. Source URL and original response are adjacent. This is not a 30-day forecast.",
+    "input": {
+      "latitude": 42.365166,
+      "longitude": -71.0618,
+      "generationtime_ms": 0.4150867462158203,
+      "utc_offset_seconds": 0,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "elevation": 10.0,
+      "current_units": {
+        "time": "unixtime",
+        "interval": "seconds",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1791889200,
+        "interval": 900,
+        "temperature_2m": 11.7,
+        "apparent_temperature": 9.5,
+        "weather_code": 3,
+        "is_day": 1,
+        "wind_speed_10m": 9.7,
+        "wind_direction_10m": 75
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1791889200,
+          1791892800,
+          1791896400,
+          1791900000,
+          1791903600,
+          1791907200,
+          1791910800,
+          1791914400,
+          1791918000,
+          1791921600,
+          1791925200,
+          1791928800,
+          1791932400,
+          1791936000,
+          1791939600,
+          1791943200,
+          1791946800,
+          1791950400,
+          1791954000,
+          1791957600,
+          1791961200,
+          1791964800,
+          1791968400,
+          1791972000
+        ],
+        "temperature_2m": [
+          11.7,
+          11.6,
+          11.8,
+          12.1,
+          12.5,
+          13.0,
+          13.2,
+          13.7,
+          14.2,
+          14.4,
+          14.8,
+          14.8,
+          14.6,
+          14.6,
+          14.7,
+          15.1,
+          15.4,
+          16.1,
+          16.1,
+          15.9,
+          16.0,
+          16.2,
+          16.2,
+          16.0
+        ],
+        "weather_code": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          53,
+          1,
+          3,
+          65,
+          3,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "is_day": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-14",
+    "now": "2026-10-14T16:00:00Z",
+    "label": "Clear and calm",
+    "provenance": "synthetic",
+    "note": "Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes and units; not a forecast.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1791993600,
+        "temperature_2m": 18.5,
+        "apparent_temperature": 16.1,
+        "weather_code": 0,
+        "is_day": 1,
+        "wind_speed_10m": 4.6,
+        "wind_direction_10m": 45
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1791997200,
+          1792000800,
+          1792004400
+        ],
+        "temperature_2m": [
+          19.3,
+          18.0,
+          17.3
+        ],
+        "weather_code": [
+          0,
+          1,
+          2
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-15",
+    "now": "2026-10-15T16:00:00Z",
+    "label": "Mostly clear after dark",
+    "provenance": "synthetic",
+    "note": "Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes and units; not a forecast. Night flags deliberately exercise all three night labels despite the fixed midday preview clock.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1792080000,
+        "temperature_2m": 17.7,
+        "apparent_temperature": 15.3,
+        "weather_code": 1,
+        "is_day": 0,
+        "wind_speed_10m": 9.2,
+        "wind_direction_10m": 90
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1792083600,
+          1792087200,
+          1792090800
+        ],
+        "temperature_2m": [
+          18.5,
+          17.2,
+          16.5
+        ],
+        "weather_code": [
+          0,
+          1,
+          2
+        ],
+        "is_day": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-16",
+    "now": "2026-10-16T16:00:00Z",
+    "label": "Cloud cover changes",
+    "provenance": "synthetic",
+    "note": "Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes and units; not a forecast.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1792166400,
+        "temperature_2m": 16.8,
+        "apparent_temperature": 14.4,
+        "weather_code": 3,
+        "is_day": 1,
+        "wind_speed_10m": 13.8,
+        "wind_direction_10m": 135
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1792170000,
+          1792173600,
+          1792177200
+        ],
+        "temperature_2m": [
+          17.6,
+          16.3,
+          15.6
+        ],
+        "weather_code": [
+          2,
+          3,
+          1
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-17",
+    "now": "2026-10-17T16:00:00Z",
+    "label": "Low autumn fog",
+    "provenance": "synthetic",
+    "note": "Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes and units; not a forecast.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1792252800,
+        "temperature_2m": 16.0,
+        "apparent_temperature": 13.6,
+        "weather_code": 45,
+        "is_day": 1,
+        "wind_speed_10m": 18.4,
+        "wind_direction_10m": 180
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1792256400,
+          1792260000,
+          1792263600
+        ],
+        "temperature_2m": [
+          16.8,
+          15.5,
+          14.8
+        ],
+        "weather_code": [
+          45,
+          3,
+          2
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-18",
+    "now": "2026-10-18T16:00:00Z",
+    "label": "Rime fog and icy drizzle",
+    "provenance": "synthetic",
+    "note": "Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes and units; not a forecast.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1792339200,
+        "temperature_2m": -3.2,
+        "apparent_temperature": -5.6,
+        "weather_code": 48,
+        "is_day": 1,
+        "wind_speed_10m": 23.0,
+        "wind_direction_10m": 225
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1792342800,
+          1792346400,
+          1792350000
+        ],
+        "temperature_2m": [
+          -2.4,
+          -3.7,
+          -4.4
+        ],
+        "weather_code": [
+          56,
+          57,
+          67
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-19",
+    "now": "2026-10-19T16:00:00Z",
+    "label": "Light drizzle to steady rain",
+    "provenance": "synthetic",
+    "note": "Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes and units; not a forecast.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1792425600,
+        "temperature_2m": 14.3,
+        "apparent_temperature": 11.9,
+        "weather_code": 51,
+        "is_day": 1,
+        "wind_speed_10m": 27.6,
+        "wind_direction_10m": 270
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1792429200,
+          1792432800,
+          1792436400
+        ],
+        "temperature_2m": [
+          15.1,
+          13.8,
+          13.1
+        ],
+        "weather_code": [
+          53,
+          55,
+          61
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-20",
+    "now": "2026-10-20T16:00:00Z",
+    "label": "Freezing drizzle labels",
+    "provenance": "synthetic",
+    "note": "Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes and units; not a forecast.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1792512000,
+        "temperature_2m": -1.5,
+        "apparent_temperature": -3.9,
+        "weather_code": 56,
+        "is_day": 1,
+        "wind_speed_10m": 32.2,
+        "wind_direction_10m": 315
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1792515600,
+          1792519200,
+          1792522800
+        ],
+        "temperature_2m": [
+          -0.7,
+          -2.0,
+          -2.7
+        ],
+        "weather_code": [
+          56,
+          57,
+          66
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-21",
+    "now": "2026-10-21T16:00:00Z",
+    "label": "Dense freezing drizzle",
+    "provenance": "synthetic",
+    "note": "Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes and units; not a forecast.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1792598400,
+        "temperature_2m": -0.8,
+        "apparent_temperature": -3.2,
+        "weather_code": 57,
+        "is_day": 1,
+        "wind_speed_10m": 36.8,
+        "wind_direction_10m": 0
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1792602000,
+          1792605600,
+          1792609200
+        ],
+        "temperature_2m": [
+          0.0,
+          -1.3,
+          -2.0
+        ],
+        "weather_code": [
+          57,
+          67,
+          99
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-22",
+    "now": "2026-10-22T16:00:00Z",
+    "label": "Heavy rain shower wrapping",
+    "provenance": "synthetic",
+    "note": "Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes and units; not a forecast.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1792684800,
+        "temperature_2m": 11.8,
+        "apparent_temperature": 9.4,
+        "weather_code": 82,
+        "is_day": 1,
+        "wind_speed_10m": 3.4,
+        "wind_direction_10m": 45
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1792688400,
+          1792692000,
+          1792695600
+        ],
+        "temperature_2m": [
+          12.6,
+          11.3,
+          10.6
+        ],
+        "weather_code": [
+          80,
+          81,
+          82
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-23",
+    "now": "2026-10-23T16:00:00Z",
+    "label": "Freezing rain labels",
+    "provenance": "synthetic",
+    "note": "Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes and units; not a forecast.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1792771200,
+        "temperature_2m": -1.1,
+        "apparent_temperature": -3.5,
+        "weather_code": 67,
+        "is_day": 1,
+        "wind_speed_10m": 8.0,
+        "wind_direction_10m": 90
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1792774800,
+          1792778400,
+          1792782000
+        ],
+        "temperature_2m": [
+          -0.3,
+          -1.6,
+          -2.3
+        ],
+        "weather_code": [
+          56,
+          66,
+          67
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-24",
+    "now": "2026-10-24T16:00:00Z",
+    "label": "First snow and snow grains",
+    "provenance": "synthetic",
+    "note": "Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes and units; not a forecast.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1792857600,
+        "temperature_2m": -2.0,
+        "apparent_temperature": -4.4,
+        "weather_code": 71,
+        "is_day": 1,
+        "wind_speed_10m": 12.6,
+        "wind_direction_10m": 135
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1792861200,
+          1792864800,
+          1792868400
+        ],
+        "temperature_2m": [
+          -1.2,
+          -2.5,
+          -3.2
+        ],
+        "weather_code": [
+          73,
+          75,
+          77
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-25",
+    "now": "2026-10-25T16:00:00Z",
+    "label": "Snow showers at dusk",
+    "provenance": "synthetic",
+    "note": "Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes and units; not a forecast.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1792944000,
+        "temperature_2m": -3.5,
+        "apparent_temperature": -5.9,
+        "weather_code": 85,
+        "is_day": 1,
+        "wind_speed_10m": 17.2,
+        "wind_direction_10m": 180
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1792947600,
+          1792951200,
+          1792954800
+        ],
+        "temperature_2m": [
+          -2.7,
+          -4.0,
+          -4.7
+        ],
+        "weather_code": [
+          85,
+          86,
+          75
+        ],
+        "is_day": [
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-26",
+    "now": "2026-10-26T16:00:00Z",
+    "label": "Thunderstorm and hail labels",
+    "provenance": "synthetic",
+    "note": "Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes and units; not a forecast.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1793030400,
+        "temperature_2m": 8.3,
+        "apparent_temperature": 5.9,
+        "weather_code": 99,
+        "is_day": 1,
+        "wind_speed_10m": 21.8,
+        "wind_direction_10m": 225
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1793034000,
+          1793037600,
+          1793041200
+        ],
+        "temperature_2m": [
+          9.1,
+          7.8,
+          7.1
+        ],
+        "weather_code": [
+          95,
+          96,
+          99
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-27",
+    "now": "2026-10-27T16:00:00Z",
+    "label": "Retrospective Boston heavy rain",
+    "provenance": "historical-replay; retrospective model values with shifted timestamps",
+    "note": "Actual public Boston Open-Meteo archive values beginning 2026-09-13T17:00:00Z. That hour and its next three recorded model hours are adapted into the existing current/hourly input shape with timestamps shifted to this preview date. The displayed future-looking rows are retrospective values, NOT a historical forecast or a prediction for this date. Wind, feels-like and day/night were not requested and remain null. Full 720-hour archive and retrieval evidence are adjacent.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1793116800,
+        "temperature_2m": 20.0,
+        "apparent_temperature": null,
+        "weather_code": 65,
+        "is_day": null,
+        "wind_speed_10m": null,
+        "wind_direction_10m": null
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1793120400,
+          1793124000,
+          1793127600
+        ],
+        "temperature_2m": [
+          19.6,
+          19.4,
+          19.3
+        ],
+        "weather_code": [
+          63,
+          63,
+          61
+        ],
+        "is_day": [
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-28",
+    "now": "2026-10-28T16:00:00Z",
+    "label": "Retrospective Boston clearing sky",
+    "provenance": "historical-replay; retrospective model values with shifted timestamps",
+    "note": "Actual public Boston Open-Meteo archive values beginning 2026-09-14T00:00:00Z. That hour and its next three recorded model hours are adapted into the existing current/hourly input shape with timestamps shifted to this preview date. The displayed future-looking rows are retrospective values, NOT a historical forecast or a prediction for this date. Wind, feels-like and day/night were not requested and remain null. Full 720-hour archive and retrieval evidence are adjacent.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1793203200,
+        "temperature_2m": 19.1,
+        "apparent_temperature": null,
+        "weather_code": 0,
+        "is_day": null,
+        "wind_speed_10m": null,
+        "wind_direction_10m": null
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1793206800,
+          1793210400,
+          1793214000
+        ],
+        "temperature_2m": [
+          19.1,
+          18.8,
+          18.4
+        ],
+        "weather_code": [
+          3,
+          1,
+          3
+        ],
+        "is_day": [
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-29",
+    "now": "2026-10-29T16:00:00Z",
+    "label": "Crossing freezing",
+    "provenance": "synthetic",
+    "note": "Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes and units; not a forecast.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1793289600,
+        "temperature_2m": -0.1,
+        "apparent_temperature": -4.0,
+        "weather_code": 66,
+        "is_day": 1,
+        "wind_speed_10m": 35.6,
+        "wind_direction_10m": 0
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1793293200,
+          1793296800,
+          1793300400
+        ],
+        "temperature_2m": [
+          0.1,
+          -0.1,
+          -1.1
+        ],
+        "weather_code": [
+          66,
+          71,
+          77
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-30",
+    "now": "2026-10-30T16:00:00Z",
+    "label": "Very windy cold front",
+    "provenance": "synthetic",
+    "note": "Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes and units; not a forecast.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1793376000,
+        "temperature_2m": 4.9,
+        "apparent_temperature": 2.5,
+        "weather_code": 3,
+        "is_day": 1,
+        "wind_speed_10m": 67.6,
+        "wind_direction_10m": 359.8
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1793379600,
+          1793383200,
+          1793386800
+        ],
+        "temperature_2m": [
+          5.7,
+          4.4,
+          3.7
+        ],
+        "weather_code": [
+          2,
+          63,
+          65
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-31",
+    "now": "2026-10-31T16:00:00Z",
+    "label": "Missing feels-like and wind direction",
+    "provenance": "synthetic",
+    "note": "Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes and units; not a forecast. Missing optional measurements stay absent, never zero-filled.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1793462400,
+        "temperature_2m": 4.1,
+        "apparent_temperature": null,
+        "weather_code": 2,
+        "is_day": 1,
+        "wind_speed_10m": 6.8,
+        "wind_direction_10m": null
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1793466000,
+          1793469600,
+          1793473200
+        ],
+        "temperature_2m": [
+          4.9,
+          3.6,
+          2.9
+        ],
+        "weather_code": [
+          2,
+          3,
+          3
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-01",
+    "now": "2026-11-01T16:00:00Z",
+    "label": "Wild cold and storm text stress",
+    "provenance": "synthetic",
+    "note": "Deliberately unrealistic Boston scenario: schema-valid -80 C, -110 C feels-like and 320 mph wind. Exercises long signed temperatures and longest condition labels; not meteorological advice or a forecast. November 1 uses EST after the daylight-saving transition.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1793548800,
+        "temperature_2m": -80.0,
+        "apparent_temperature": -110.0,
+        "weather_code": 99,
+        "is_day": 1,
+        "wind_speed_10m": 320.0,
+        "wind_direction_10m": 315
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1793552400,
+          1793556000,
+          1793559600
+        ],
+        "temperature_2m": [
+          -79.2,
+          -80.5,
+          -81.2
+        ],
+        "weather_code": [
+          57,
+          67,
+          99
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-02",
+    "now": "2026-11-02T16:00:00Z",
+    "label": "Parser-limit numerical stress",
+    "provenance": "synthetic",
+    "note": "Deliberately impossible combination at accepted numeric boundaries: -150 C to +100 C and 400 mph. Tests readable wrapping, units and finite values only.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1793635200,
+        "temperature_2m": -150.0,
+        "apparent_temperature": 100.0,
+        "weather_code": 67,
+        "is_day": 1,
+        "wind_speed_10m": 400.0,
+        "wind_direction_10m": 360
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1793638800,
+          1793642400,
+          1793646000
+        ],
+        "temperature_2m": [
+          -150.0,
+          100.0,
+          -0.1
+        ],
+        "weather_code": [
+          57,
+          96,
+          99
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-03",
+    "now": "2026-11-03T16:00:00Z",
+    "label": "Forecast only with partial measurements",
+    "provenance": "synthetic",
+    "note": "Current observation absent; three future periods retain whichever temperature or condition exists. Null values are not fabricated as zero.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": null,
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1793725200,
+          1793728800,
+          1793732400
+        ],
+        "temperature_2m": [
+          null,
+          5.5,
+          null
+        ],
+        "weather_code": [
+          57,
+          null,
+          99
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-04",
+    "now": "2026-11-04T16:00:00Z",
+    "label": "Stale current but usable future forecast",
+    "provenance": "synthetic",
+    "note": "Current observation is seven hours old and must disappear. Genuine future fixture intervals remain eligible.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1793782800,
+        "temperature_2m": 8.0,
+        "apparent_temperature": 5.6,
+        "weather_code": 1,
+        "is_day": 1,
+        "wind_speed_10m": 12.3,
+        "wind_direction_10m": 270
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1793811600,
+          1793815200,
+          1793818800
+        ],
+        "temperature_2m": [
+          -1.0,
+          -1.5,
+          2.0
+        ],
+        "weather_code": [
+          57,
+          67,
+          99
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-05",
+    "now": "2026-11-05T16:00:00Z",
+    "label": "Unknown code and compatibility fallback",
+    "provenance": "synthetic",
+    "note": "Synthetic schema-valid compatibility probe. 65535 is not an official WMO weather code and must use CONDITIONS VARY; 97 exercises the existing HEAVY THUNDERSTORM compatibility label outside Open-Meteo’s documented code list.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1793894400,
+        "temperature_2m": 7.0,
+        "apparent_temperature": 4.6,
+        "weather_code": 65535,
+        "is_day": 1,
+        "wind_speed_10m": 12.3,
+        "wind_direction_10m": 270
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1793898000,
+          1793901600,
+          1793905200
+        ],
+        "temperature_2m": [
+          7.8,
+          6.5,
+          5.8
+        ],
+        "weather_code": [
+          65535,
+          97,
+          99
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-06",
+    "now": "2026-11-06T16:00:00Z",
+    "label": "Everything is stale or already past",
+    "provenance": "synthetic",
+    "note": "Parsing succeeds, but the seven-hour-old current reading and past forecast periods cannot produce a card.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1793955600,
+        "temperature_2m": 15.2,
+        "apparent_temperature": 12.8,
+        "weather_code": 2,
+        "is_day": 1,
+        "wind_speed_10m": 12.3,
+        "wind_direction_10m": 270
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1793970000,
+          1793973600,
+          1793977200
+        ],
+        "temperature_2m": [
+          16.0,
+          14.7,
+          14.0
+        ],
+        "weather_code": [
+          2,
+          2,
+          2
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "empty"
+  },
+  {
+    "date": "2026-11-07",
+    "now": "2026-11-07T16:00:00Z",
+    "label": "Observation has no time",
+    "provenance": "synthetic",
+    "note": "No timestamped observation and no forecast: parser must reject the unusable response.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": null,
+        "temperature_2m": 15.2,
+        "apparent_temperature": 12.8,
+        "weather_code": 2,
+        "is_day": 1,
+        "wind_speed_10m": 12.3,
+        "wind_direction_10m": 270
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      }
+    },
+    "expected": "error"
+  },
+  {
+    "date": "2026-11-08",
+    "now": "2026-11-08T16:00:00Z",
+    "label": "Unexpected Fahrenheit source units",
+    "provenance": "synthetic",
+    "note": "The adapter requested Celsius; source unit mismatch must fail rather than double-convert a number.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°F",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1794153600,
+        "temperature_2m": 15.2,
+        "apparent_temperature": 12.8,
+        "weather_code": 2,
+        "is_day": 1,
+        "wind_speed_10m": 12.3,
+        "wind_direction_10m": 270
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1794157200,
+          1794160800,
+          1794164400
+        ],
+        "temperature_2m": [
+          16.0,
+          14.7,
+          14.0
+        ],
+        "weather_code": [
+          2,
+          2,
+          2
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "error"
+  },
+  {
+    "date": "2026-11-09",
+    "now": "2026-11-09T16:00:00Z",
+    "label": "Misaligned hourly arrays",
+    "provenance": "synthetic",
+    "note": "Three times paired with only one nonempty temperature array entry: reject the complete response.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1794240000,
+        "temperature_2m": 15.2,
+        "apparent_temperature": 12.8,
+        "weather_code": 2,
+        "is_day": 1,
+        "wind_speed_10m": 12.3,
+        "wind_direction_10m": 270
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1794243600,
+          1794247200,
+          1794250800
+        ],
+        "temperature_2m": [
+          9.0
+        ],
+        "weather_code": [
+          2,
+          2,
+          2
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "error"
+  },
+  {
+    "date": "2026-11-10",
+    "now": "2026-11-10T16:00:00Z",
+    "label": "Past-only forecast",
+    "provenance": "synthetic",
+    "note": "Valid raw periods all precede now; no future forecast card is invented.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": null,
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      },
+      "hourly": {
+        "time": [
+          1794315600,
+          1794319200,
+          1794322800
+        ],
+        "temperature_2m": [
+          16.0,
+          14.7,
+          14.0
+        ],
+        "weather_code": [
+          2,
+          2,
+          2
+        ],
+        "is_day": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "expected": "empty"
+  },
+  {
+    "date": "2026-11-11",
+    "now": "2026-11-11T16:00:00Z",
+    "label": "Timed observation with all measurements null",
+    "provenance": "synthetic",
+    "note": "A valid observation time does not turn missing measurements into content.",
+    "input": {
+      "latitude": 42.36,
+      "longitude": -71.06,
+      "timezone": "GMT",
+      "timezone_abbreviation": "GMT",
+      "utc_offset_seconds": 0,
+      "elevation": 0.0,
+      "current_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "apparent_temperature": "°C",
+        "weather_code": "wmo code",
+        "is_day": "",
+        "wind_speed_10m": "mp/h",
+        "wind_direction_10m": "°"
+      },
+      "current": {
+        "time": 1794412800,
+        "temperature_2m": null,
+        "apparent_temperature": null,
+        "weather_code": null,
+        "is_day": null,
+        "wind_speed_10m": null,
+        "wind_direction_10m": null
+      },
+      "hourly_units": {
+        "time": "unixtime",
+        "temperature_2m": "°C",
+        "weather_code": "wmo code",
+        "is_day": ""
+      }
+    },
+    "expected": "empty"
+  }
+]

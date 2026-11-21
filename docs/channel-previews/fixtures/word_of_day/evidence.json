@@ -1,0 +1,236 @@
+[
+  {
+    "word": "zugzwang",
+    "partOfSpeech": "NOUN",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/zugzwang",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "IN CHESS, HAVING TO MOVE WHEN EVERY MOVE HURTS",
+    "historyParaphrase": "ITS GERMAN ROOTS JOIN PULLING WITH COMPULSION"
+  },
+  {
+    "word": "susurrus",
+    "partOfSpeech": "NOUN",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/susurrus",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "A LOW SOUND OF WHISPERING OR RUSTLING",
+    "historyParaphrase": "FROM A LATIN WORD FOR A HUM OR WHISPER"
+  },
+  {
+    "word": "liminal",
+    "partOfSpeech": "ADJ",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/liminal",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "AT THE IN-BETWEEN STAGE OF A CHANGE",
+    "historyParaphrase": "ITS LATIN ROOT IS A THRESHOLD"
+  },
+  {
+    "word": "numinous",
+    "partOfSpeech": "ADJ",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/numinous",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "FILLED WITH A SENSE OF DIVINE PRESENCE",
+    "historyParaphrase": "LATIN NUMEN COULD MEAN A NOD OR DIVINE WILL"
+  },
+  {
+    "word": "ineffable",
+    "partOfSpeech": "ADJ",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/ineffable",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "BEYOND WHAT WORDS CAN EXPRESS",
+    "historyParaphrase": "ITS LATIN PARTS MEAN NOT ABLE TO BE SPOKEN"
+  },
+  {
+    "word": "serendipity",
+    "partOfSpeech": "NOUN",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/serendipity",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "THE LUCK OF FINDING A GOOD THING YOU DID NOT SEEK",
+    "historyParaphrase": "WALPOLE NAMED IT AFTER THE PRINCES OF SERENDIP"
+  },
+  {
+    "word": "defenestration",
+    "partOfSpeech": "NOUN",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/defenestration",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "SENDING SOMEONE OR SOMETHING OUT THROUGH A WINDOW",
+    "historyParaphrase": "LATIN FENESTRA MEANS WINDOW"
+  },
+  {
+    "word": "flibbertigibbet",
+    "partOfSpeech": "NOUN",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/flibbertigibbet",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "A FRIVOLOUS PERSON WHO FLITS FROM THING TO THING",
+    "historyParaphrase": "THE WORD WAS SHAPED TO SOUND LIKE IDLE CHATTER"
+  },
+  {
+    "word": "widdershins",
+    "partOfSpeech": "ADV",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/widdershins",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "IN THE DIRECTION OPPOSITE TO A CLOCK'S HANDS",
+    "historyParaphrase": "IT ONCE MEANT GOING THE WRONG WAY MORE BROADLY"
+  },
+  {
+    "word": "borborygmus",
+    "partOfSpeech": "NOUN",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/borborygmus",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "THE NOISE OF GAS RUMBLING THROUGH THE INTESTINES",
+    "historyParaphrase": "ITS GREEK ANCESTOR WAS A VERB FOR RUMBLING"
+  },
+  {
+    "word": "scintilla",
+    "partOfSpeech": "NOUN",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/scintilla",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "THE TINIEST HINT OF SOMETHING",
+    "historyParaphrase": "THE LATIN WORD MEANT A SPARK"
+  },
+  {
+    "word": "mellifluous",
+    "partOfSpeech": "ADJ",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/mellifluous",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "FLOWING SMOOTHLY AND RICHLY, AS A VOICE MIGHT",
+    "historyParaphrase": "ITS LATIN ROOTS JOIN HONEY WITH FLOWING"
+  },
+  {
+    "word": "lacuna",
+    "partOfSpeech": "NOUN",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/lacuna",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "A PLACE WHERE A PIECE OF THE WHOLE IS MISSING",
+    "historyParaphrase": "THE LATIN WORD COULD MEAN A PIT, GAP OR POOL"
+  },
+  {
+    "word": "quiddity",
+    "partOfSpeech": "NOUN",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/quiddity",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "THE ESSENCE THAT MAKES A THING WHAT IT IS",
+    "historyParaphrase": "IT CAN ALSO NAME A QUIBBLE OR A PERSONAL QUIRK"
+  },
+  {
+    "word": "syzygy",
+    "partOfSpeech": "NOUN",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/syzygy",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "THREE HEAVENLY BODIES IN AN ALMOST STRAIGHT LINE",
+    "historyParaphrase": "ITS GREEK ROOTS DESCRIBE BEING YOKED TOGETHER"
+  },
+  {
+    "word": "lilt",
+    "partOfSpeech": "NOUN",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/lilt",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "A LIVELY RHYTHM IN A VOICE, TUNE OR MOVEMENT",
+    "historyParaphrase": null
+  },
+  {
+    "word": "aeon",
+    "partOfSpeech": "NOUN",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/aeon",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "A STRETCH OF TIME TOO VAST TO MEASURE EASILY",
+    "historyParaphrase": "A CHIEFLY BRITISH SPELLING OF EON"
+  },
+  {
+    "word": "torque",
+    "partOfSpeech": "NOUN",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/torque",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "THE TURNING EFFECT OF A FORCE",
+    "historyParaphrase": "LATIN TORQUERE MEANS TO TWIST"
+  },
+  {
+    "word": "gossamer",
+    "partOfSpeech": "ADJ",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/gossamer",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "AS LIGHT AND DELICATE AS A FILM OF SPIDER SILK",
+    "historyParaphrase": "THE NOUN CAME FIRST: COBWEBS FLOATING IN THE AIR"
+  },
+  {
+    "word": "obdurate",
+    "partOfSpeech": "ADJ",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/obdurate",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "HARD TO PERSUADE AND UNWILLING TO SOFTEN",
+    "historyParaphrase": "IT SHARES A LATIN ROOT WITH DURABLE: HARD"
+  },
+  {
+    "word": "penumbra",
+    "partOfSpeech": "NOUN",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/penumbra",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "THE PARTLY LIT REGION BESIDE A DEEPER SHADOW",
+    "historyParaphrase": null
+  },
+  {
+    "word": "ersatz",
+    "partOfSpeech": "ADJ",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/ersatz",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "IMITATION, USUALLY WITH SOMETHING LOST",
+    "historyParaphrase": "BORROWED FROM A GERMAN WORD FOR A SUBSTITUTE"
+  },
+  {
+    "word": "tintinnabulation",
+    "partOfSpeech": "NOUN",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/tintinnabulation",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "THE SOUND OF BELLS, OR A JINGLE THAT RECALLS THEM",
+    "historyParaphrase": "ITS LATIN ANCESTOR IMITATES A BELL'S RING"
+  },
+  {
+    "word": "limerence",
+    "partOfSpeech": "NOUN",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/limerence",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "THE EUPHORIC INFATUATION OF EARLY ROMANCE",
+    "historyParaphrase": "PSYCHOLOGIST DOROTHY TENNOV INVENTED THE WORD"
+  },
+  {
+    "word": "ephemeral",
+    "partOfSpeech": "ADJ",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/ephemeral",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "HERE FOR ONLY A BRIEF WHILE",
+    "historyParaphrase": "ITS GREEK ANCESTOR MEANT LASTING A DAY"
+  },
+  {
+    "word": "cerulean",
+    "partOfSpeech": "ADJ",
+    "sourceUrl": "https://www.merriam-webster.com/dictionary/cerulean",
+    "checked": "2026-10-13",
+    "method": "Official dictionary page read through browser search tool",
+    "selectedSenseParaphrase": "BLUE IN THE WAY A CLEAR SKY IS BLUE",
+    "historyParaphrase": "FROM LATIN CAERULEUS, MEANING DARK BLUE"
+  }
+]

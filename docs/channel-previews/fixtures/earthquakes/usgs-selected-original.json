@@ -1,0 +1,103 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated": 1791889751000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-09-13T00%3A00%3A00&endtime=2026-10-13T00%3A00%3A00&minmagnitude=6&orderby=time&limit=200",
+    "title": "USGS Earthquakes",
+    "status": 200,
+    "api": "2.8.1",
+    "limit": 200,
+    "offset": 1,
+    "count": 2
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 6.1,
+        "place": "17 km W of Río Grande, Panama",
+        "time": 1791847236003,
+        "updated": 1791886721020,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u1wn",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u1wn&format=geojson",
+        "felt": 68,
+        "cdi": 5.4,
+        "mmi": 7.401,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 609,
+        "net": "us",
+        "code": "6000u1wn",
+        "ids": ",us6000u1wn,usauto6000u1wn,attmti6g,",
+        "sources": ",us,usauto,at,",
+        "types": ",dyfi,ground-failure,internal-moment-tensor,internal-origin,losspager,moment-tensor,origin,phase-data,shakemap,",
+        "nst": 119,
+        "dmin": 2.197,
+        "rms": 0.86,
+        "gap": 51,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 6.1 - 17 km W of Río Grande, Panama"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -81.4896,
+          7.6896,
+          11
+        ]
+      },
+      "id": "us6000u1wn"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 6.2,
+        "place": "79 km SSE of Panguna, Papua New Guinea",
+        "time": 1791727643188,
+        "updated": 1791814488549,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u1kv",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u1kv&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 5.229,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 591,
+        "net": "us",
+        "code": "6000u1kv",
+        "ids": ",us6000u1kv,usauto6000u1kv,attmqxwf,",
+        "sources": ",us,usauto,at,",
+        "types": ",ground-failure,internal-moment-tensor,internal-origin,losspager,moment-tensor,origin,phase-data,shakemap,",
+        "nst": 102,
+        "dmin": 4.496,
+        "rms": 1.06,
+        "gap": 25,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 6.2 - 79 km SSE of Panguna, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          155.7021,
+          -7.0062,
+          53.473
+        ]
+      },
+      "id": "us6000u1kv"
+    }
+  ],
+  "bbox": [
+    -171.5033,
+    -21.2982,
+    10,
+    168.61,
+    52.9564,
+    113
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "source": "https://api.open-meteo.com/v1/forecast?latitude=42.36&longitude=-71.06&current=temperature_2m%2Capparent_temperature%2Cweather_code%2Cis_day%2Cwind_speed_10m%2Cwind_direction_10m&hourly=temperature_2m%2Cweather_code%2Cis_day&temperature_unit=celsius&wind_speed_unit=mph&timeformat=unixtime&timezone=UTC&forecast_hours=24",
+  "fetched_at": "2026-10-13T11:04:44.913783+00:00",
+  "location_context": "Public Boston city coordinate 42.36,-71.06. Not configured home.",
+  "description": "Unmodified Open-Meteo regional model response, not a local sensor or a forecast for the complete preview month.",
+  "documentation": "https://open-meteo.com/en/docs"
+}

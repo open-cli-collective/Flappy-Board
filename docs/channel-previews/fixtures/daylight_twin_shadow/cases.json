@@ -1,0 +1,1164 @@
+[
+  {
+    "date": "2026-10-13",
+    "now": "2026-10-13T16:00:00Z",
+    "label": "Seasonal twin / February 28",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "The dates are synthetic opposite-branch targets for copy review, not computed twins. Blank lines intentionally separate the two ideas; generic fit must reveal if pagination breaks those groups.",
+    "input": {
+      "schema": "proposed.local.daylight_twin.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "branch": "shrinking",
+        "pastOppositeBranchDate": "2026-02-28",
+        "nextOppositeCrossingDate": "2027-02-28",
+        "daylightSeconds": 40320,
+        "daylightChangeSeconds": -162
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "TODAY HAS ABOUT THE SAME",
+      "DAYLIGHT AS FEBRUARY 28",
+      "",
+      "DAYS WILL NOT BE THIS LONG",
+      "AGAIN UNTIL FEBRUARY 28",
+      "",
+      "DAYLIGHT SHRANK 162",
+      "SECONDS TODAY"
+    ]
+  },
+  {
+    "date": "2026-10-14",
+    "now": "2026-10-14T16:00:00Z",
+    "label": "Seasonal twin / February 27",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "The dates are synthetic opposite-branch targets for copy review, not computed twins. Blank lines intentionally separate the two ideas; generic fit must reveal if pagination breaks those groups.",
+    "input": {
+      "schema": "proposed.local.daylight_twin.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "branch": "shrinking",
+        "pastOppositeBranchDate": "2026-02-27",
+        "nextOppositeCrossingDate": "2027-02-27",
+        "daylightSeconds": 40158,
+        "daylightChangeSeconds": -161
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "TODAY HAS ABOUT THE SAME",
+      "DAYLIGHT AS FEBRUARY 27",
+      "",
+      "DAYS WILL NOT BE THIS LONG",
+      "AGAIN UNTIL FEBRUARY 27",
+      "",
+      "DAYLIGHT SHRANK 161",
+      "SECONDS TODAY"
+    ]
+  },
+  {
+    "date": "2026-10-15",
+    "now": "2026-10-15T16:00:00Z",
+    "label": "Seasonal twin / February 26",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "The dates are synthetic opposite-branch targets for copy review, not computed twins. Blank lines intentionally separate the two ideas; generic fit must reveal if pagination breaks those groups.",
+    "input": {
+      "schema": "proposed.local.daylight_twin.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "branch": "shrinking",
+        "pastOppositeBranchDate": "2026-02-26",
+        "nextOppositeCrossingDate": "2027-02-26",
+        "daylightSeconds": 39996,
+        "daylightChangeSeconds": -160
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "TODAY HAS ABOUT THE SAME",
+      "DAYLIGHT AS FEBRUARY 26",
+      "",
+      "DAYS WILL NOT BE THIS LONG",
+      "AGAIN UNTIL FEBRUARY 26",
+      "",
+      "DAYLIGHT SHRANK 160",
+      "SECONDS TODAY"
+    ]
+  },
+  {
+    "date": "2026-10-16",
+    "now": "2026-10-16T16:00:00Z",
+    "label": "Seasonal twin / February 25",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "The dates are synthetic opposite-branch targets for copy review, not computed twins. Blank lines intentionally separate the two ideas; generic fit must reveal if pagination breaks those groups.",
+    "input": {
+      "schema": "proposed.local.daylight_twin.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "branch": "shrinking",
+        "pastOppositeBranchDate": "2026-02-25",
+        "nextOppositeCrossingDate": "2027-02-25",
+        "daylightSeconds": 39834,
+        "daylightChangeSeconds": -159
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "TODAY HAS ABOUT THE SAME",
+      "DAYLIGHT AS FEBRUARY 25",
+      "",
+      "DAYS WILL NOT BE THIS LONG",
+      "AGAIN UNTIL FEBRUARY 25",
+      "",
+      "DAYLIGHT SHRANK 159",
+      "SECONDS TODAY"
+    ]
+  },
+  {
+    "date": "2026-10-17",
+    "now": "2026-10-17T16:00:00Z",
+    "label": "Seasonal twin / February 24",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "The dates are synthetic opposite-branch targets for copy review, not computed twins. Blank lines intentionally separate the two ideas; generic fit must reveal if pagination breaks those groups.",
+    "input": {
+      "schema": "proposed.local.daylight_twin.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "branch": "shrinking",
+        "pastOppositeBranchDate": "2026-02-24",
+        "nextOppositeCrossingDate": "2027-02-24",
+        "daylightSeconds": 39672,
+        "daylightChangeSeconds": -158
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "TODAY HAS ABOUT THE SAME",
+      "DAYLIGHT AS FEBRUARY 24",
+      "",
+      "DAYS WILL NOT BE THIS LONG",
+      "AGAIN UNTIL FEBRUARY 24",
+      "",
+      "DAYLIGHT SHRANK 158",
+      "SECONDS TODAY"
+    ]
+  },
+  {
+    "date": "2026-10-18",
+    "now": "2026-10-18T16:00:00Z",
+    "label": "Seasonal twin / February 23",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "The dates are synthetic opposite-branch targets for copy review, not computed twins. Blank lines intentionally separate the two ideas; generic fit must reveal if pagination breaks those groups.",
+    "input": {
+      "schema": "proposed.local.daylight_twin.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "branch": "shrinking",
+        "pastOppositeBranchDate": "2026-02-23",
+        "nextOppositeCrossingDate": "2027-02-23",
+        "daylightSeconds": 39510,
+        "daylightChangeSeconds": -157
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "TODAY HAS ABOUT THE SAME",
+      "DAYLIGHT AS FEBRUARY 23",
+      "",
+      "DAYS WILL NOT BE THIS LONG",
+      "AGAIN UNTIL FEBRUARY 23",
+      "",
+      "DAYLIGHT SHRANK 157",
+      "SECONDS TODAY"
+    ]
+  },
+  {
+    "date": "2026-10-19",
+    "now": "2026-10-19T16:00:00Z",
+    "label": "Seasonal twin / February 22",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "The dates are synthetic opposite-branch targets for copy review, not computed twins. Blank lines intentionally separate the two ideas; generic fit must reveal if pagination breaks those groups.",
+    "input": {
+      "schema": "proposed.local.daylight_twin.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "branch": "shrinking",
+        "pastOppositeBranchDate": "2026-02-22",
+        "nextOppositeCrossingDate": "2027-02-22",
+        "daylightSeconds": 39348,
+        "daylightChangeSeconds": -156
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "TODAY HAS ABOUT THE SAME",
+      "DAYLIGHT AS FEBRUARY 22",
+      "",
+      "DAYS WILL NOT BE THIS LONG",
+      "AGAIN UNTIL FEBRUARY 22",
+      "",
+      "DAYLIGHT SHRANK 156",
+      "SECONDS TODAY"
+    ]
+  },
+  {
+    "date": "2026-10-20",
+    "now": "2026-10-20T16:00:00Z",
+    "label": "Seasonal twin / February 21",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "The dates are synthetic opposite-branch targets for copy review, not computed twins. Blank lines intentionally separate the two ideas; generic fit must reveal if pagination breaks those groups.",
+    "input": {
+      "schema": "proposed.local.daylight_twin.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "branch": "shrinking",
+        "pastOppositeBranchDate": "2026-02-21",
+        "nextOppositeCrossingDate": "2027-02-21",
+        "daylightSeconds": 39186,
+        "daylightChangeSeconds": -155
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "TODAY HAS ABOUT THE SAME",
+      "DAYLIGHT AS FEBRUARY 21",
+      "",
+      "DAYS WILL NOT BE THIS LONG",
+      "AGAIN UNTIL FEBRUARY 21",
+      "",
+      "DAYLIGHT SHRANK 155",
+      "SECONDS TODAY"
+    ]
+  },
+  {
+    "date": "2026-10-21",
+    "now": "2026-10-21T16:00:00Z",
+    "label": "Seasonal twin / February 20",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "The dates are synthetic opposite-branch targets for copy review, not computed twins. Blank lines intentionally separate the two ideas; generic fit must reveal if pagination breaks those groups.",
+    "input": {
+      "schema": "proposed.local.daylight_twin.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "branch": "shrinking",
+        "pastOppositeBranchDate": "2026-02-20",
+        "nextOppositeCrossingDate": "2027-02-20",
+        "daylightSeconds": 39024,
+        "daylightChangeSeconds": -154
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "TODAY HAS ABOUT THE SAME",
+      "DAYLIGHT AS FEBRUARY 20",
+      "",
+      "DAYS WILL NOT BE THIS LONG",
+      "AGAIN UNTIL FEBRUARY 20",
+      "",
+      "DAYLIGHT SHRANK 154",
+      "SECONDS TODAY"
+    ]
+  },
+  {
+    "date": "2026-10-22",
+    "now": "2026-10-22T16:00:00Z",
+    "label": "Seasonal twin / February 19",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "The dates are synthetic opposite-branch targets for copy review, not computed twins. Blank lines intentionally separate the two ideas; generic fit must reveal if pagination breaks those groups.",
+    "input": {
+      "schema": "proposed.local.daylight_twin.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "branch": "shrinking",
+        "pastOppositeBranchDate": "2026-02-19",
+        "nextOppositeCrossingDate": "2027-02-19",
+        "daylightSeconds": 38862,
+        "daylightChangeSeconds": -153
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "TODAY HAS ABOUT THE SAME",
+      "DAYLIGHT AS FEBRUARY 19",
+      "",
+      "DAYS WILL NOT BE THIS LONG",
+      "AGAIN UNTIL FEBRUARY 19",
+      "",
+      "DAYLIGHT SHRANK 153",
+      "SECONDS TODAY"
+    ]
+  },
+  {
+    "date": "2026-10-23",
+    "now": "2026-10-23T16:00:00Z",
+    "label": "Seasonal twin / February 18",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "The dates are synthetic opposite-branch targets for copy review, not computed twins. Blank lines intentionally separate the two ideas; generic fit must reveal if pagination breaks those groups.",
+    "input": {
+      "schema": "proposed.local.daylight_twin.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "branch": "shrinking",
+        "pastOppositeBranchDate": "2026-02-18",
+        "nextOppositeCrossingDate": "2027-02-18",
+        "daylightSeconds": 38700,
+        "daylightChangeSeconds": -152
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "TODAY HAS ABOUT THE SAME",
+      "DAYLIGHT AS FEBRUARY 18",
+      "",
+      "DAYS WILL NOT BE THIS LONG",
+      "AGAIN UNTIL FEBRUARY 18",
+      "",
+      "DAYLIGHT SHRANK 152",
+      "SECONDS TODAY"
+    ]
+  },
+  {
+    "date": "2026-10-24",
+    "now": "2026-10-24T16:00:00Z",
+    "label": "Seasonal twin / February 17",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "The dates are synthetic opposite-branch targets for copy review, not computed twins. Blank lines intentionally separate the two ideas; generic fit must reveal if pagination breaks those groups.",
+    "input": {
+      "schema": "proposed.local.daylight_twin.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "branch": "shrinking",
+        "pastOppositeBranchDate": "2026-02-17",
+        "nextOppositeCrossingDate": "2027-02-17",
+        "daylightSeconds": 38538,
+        "daylightChangeSeconds": -151
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "TODAY HAS ABOUT THE SAME",
+      "DAYLIGHT AS FEBRUARY 17",
+      "",
+      "DAYS WILL NOT BE THIS LONG",
+      "AGAIN UNTIL FEBRUARY 17",
+      "",
+      "DAYLIGHT SHRANK 151",
+      "SECONDS TODAY"
+    ]
+  },
+  {
+    "date": "2026-10-25",
+    "now": "2026-10-25T16:00:00Z",
+    "label": "Southern growing twin / 1",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Explicit southern observer; growing-day language reverses the crossing direction. Dates remain proposed engine output.",
+    "input": {
+      "schema": "proposed.local.daylight_twin.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "00000",
+        "latitude": -33.87,
+        "longitude": 151.21,
+        "elevation": 0.0,
+        "timezone": "Australia/Sydney"
+      },
+      "derived": {
+        "branch": "growing",
+        "pastOppositeBranchDate": "2026-02-15",
+        "nextOppositeCrossingDate": "2027-02-15",
+        "daylightSeconds": 48820,
+        "daylightChangeSeconds": 117
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "TODAY HAS ABOUT THE SAME",
+      "DAYLIGHT AS FEBRUARY 15",
+      "",
+      "DAYS WILL NOT BE THIS SHORT",
+      "AGAIN UNTIL FEBRUARY 15",
+      "",
+      "DAYLIGHT GREW 117",
+      "SECONDS TODAY"
+    ]
+  },
+  {
+    "date": "2026-10-26",
+    "now": "2026-10-26T16:00:00Z",
+    "label": "Southern growing twin / 2",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Explicit southern observer; growing-day language reverses the crossing direction. Dates remain proposed engine output.",
+    "input": {
+      "schema": "proposed.local.daylight_twin.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "00000",
+        "latitude": -33.87,
+        "longitude": 151.21,
+        "elevation": 0.0,
+        "timezone": "Australia/Sydney"
+      },
+      "derived": {
+        "branch": "growing",
+        "pastOppositeBranchDate": "2026-02-14",
+        "nextOppositeCrossingDate": "2027-02-14",
+        "daylightSeconds": 48930,
+        "daylightChangeSeconds": 118
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "TODAY HAS ABOUT THE SAME",
+      "DAYLIGHT AS FEBRUARY 14",
+      "",
+      "DAYS WILL NOT BE THIS SHORT",
+      "AGAIN UNTIL FEBRUARY 14",
+      "",
+      "DAYLIGHT GREW 118",
+      "SECONDS TODAY"
+    ]
+  },
+  {
+    "date": "2026-10-27",
+    "now": "2026-10-27T16:00:00Z",
+    "label": "Southern growing twin / 3",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Explicit southern observer; growing-day language reverses the crossing direction. Dates remain proposed engine output.",
+    "input": {
+      "schema": "proposed.local.daylight_twin.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "00000",
+        "latitude": -33.87,
+        "longitude": 151.21,
+        "elevation": 0.0,
+        "timezone": "Australia/Sydney"
+      },
+      "derived": {
+        "branch": "growing",
+        "pastOppositeBranchDate": "2026-02-13",
+        "nextOppositeCrossingDate": "2027-02-13",
+        "daylightSeconds": 49040,
+        "daylightChangeSeconds": 119
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "TODAY HAS ABOUT THE SAME",
+      "DAYLIGHT AS FEBRUARY 13",
+      "",
+      "DAYS WILL NOT BE THIS SHORT",
+      "AGAIN UNTIL FEBRUARY 13",
+      "",
+      "DAYLIGHT GREW 119",
+      "SECONDS TODAY"
+    ]
+  },
+  {
+    "date": "2026-10-28",
+    "now": "2026-10-28T16:00:00Z",
+    "label": "Shadow / altitude 32 degrees",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Solar angle is an explicit synthetic geometry input, not an ephemeris prediction for this observer/time. Shadow length and opposite bearing are calculated from it; near-horizon lengths stay qualitative.",
+    "input": {
+      "schema": "proposed.local.shadow.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunAltitudeDegrees": 32,
+        "sunAzimuthDegrees": 160,
+        "postHeightM": 1,
+        "shadowLengthM": 1.6003345290410504,
+        "shadowBearingDegrees": 340
+      },
+      "cloudCoverPercent": null
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE SHADOW CLOCK",
+      "A 1 M POST WOULD CAST",
+      "A 1.6 M SHADOW",
+      "TOWARD N",
+      "ON LEVEL GROUND"
+    ]
+  },
+  {
+    "date": "2026-10-29",
+    "now": "2026-10-29T16:00:00Z",
+    "label": "Shadow / altitude 45 degrees",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Solar angle is an explicit synthetic geometry input, not an ephemeris prediction for this observer/time. Shadow length and opposite bearing are calculated from it; near-horizon lengths stay qualitative.",
+    "input": {
+      "schema": "proposed.local.shadow.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunAltitudeDegrees": 45,
+        "sunAzimuthDegrees": 180,
+        "postHeightM": 1,
+        "shadowLengthM": 1.0000000000000002,
+        "shadowBearingDegrees": 0
+      },
+      "cloudCoverPercent": null
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE SHADOW CLOCK",
+      "A 1 M POST WOULD CAST",
+      "A 1.0 M SHADOW",
+      "TOWARD N",
+      "ON LEVEL GROUND"
+    ]
+  },
+  {
+    "date": "2026-10-30",
+    "now": "2026-10-30T16:00:00Z",
+    "label": "Shadow / altitude 60 degrees",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Solar angle is an explicit synthetic geometry input, not an ephemeris prediction for this observer/time. Shadow length and opposite bearing are calculated from it; near-horizon lengths stay qualitative.",
+    "input": {
+      "schema": "proposed.local.shadow.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunAltitudeDegrees": 60,
+        "sunAzimuthDegrees": 210,
+        "postHeightM": 1,
+        "shadowLengthM": 0.577350269189626,
+        "shadowBearingDegrees": 30
+      },
+      "cloudCoverPercent": null
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE SHADOW CLOCK",
+      "A 1 M POST WOULD CAST",
+      "A 0.6 M SHADOW",
+      "TOWARD NE",
+      "ON LEVEL GROUND"
+    ]
+  },
+  {
+    "date": "2026-10-31",
+    "now": "2026-10-31T16:00:00Z",
+    "label": "Shadow / altitude 25 degrees",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Solar angle is an explicit synthetic geometry input, not an ephemeris prediction for this observer/time. Shadow length and opposite bearing are calculated from it; near-horizon lengths stay qualitative.",
+    "input": {
+      "schema": "proposed.local.shadow.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunAltitudeDegrees": 25,
+        "sunAzimuthDegrees": 135,
+        "postHeightM": 1,
+        "shadowLengthM": 2.1445069205095586,
+        "shadowBearingDegrees": 315
+      },
+      "cloudCoverPercent": null
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE SHADOW CLOCK",
+      "A 1 M POST WOULD CAST",
+      "A 2.1 M SHADOW",
+      "TOWARD NW",
+      "ON LEVEL GROUND"
+    ]
+  },
+  {
+    "date": "2026-11-01",
+    "now": "2026-11-01T16:00:00Z",
+    "label": "Shadow / altitude 12 degrees",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Solar angle is an explicit synthetic geometry input, not an ephemeris prediction for this observer/time. Shadow length and opposite bearing are calculated from it; near-horizon lengths stay qualitative.",
+    "input": {
+      "schema": "proposed.local.shadow.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunAltitudeDegrees": 12,
+        "sunAzimuthDegrees": 225,
+        "postHeightM": 1,
+        "shadowLengthM": 4.704630109478455,
+        "shadowBearingDegrees": 45
+      },
+      "cloudCoverPercent": null
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE SHADOW CLOCK",
+      "A 1 M POST WOULD CAST",
+      "A 4.7 M SHADOW",
+      "TOWARD NE",
+      "ON LEVEL GROUND"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "now": "2026-11-02T16:00:00Z",
+    "label": "Shadow / altitude 7 degrees",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Solar angle is an explicit synthetic geometry input, not an ephemeris prediction for this observer/time. Shadow length and opposite bearing are calculated from it; near-horizon lengths stay qualitative.",
+    "input": {
+      "schema": "proposed.local.shadow.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunAltitudeDegrees": 7,
+        "sunAzimuthDegrees": 250,
+        "postHeightM": 1,
+        "shadowLengthM": 8.144346427974593,
+        "shadowBearingDegrees": 70
+      },
+      "cloudCoverPercent": null
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE SHADOW CLOCK",
+      "A 1 M POST WOULD CAST",
+      "A 8.1 M SHADOW",
+      "TOWARD E",
+      "ON LEVEL GROUND"
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "now": "2026-11-03T16:00:00Z",
+    "label": "Shadow / altitude 3 degrees",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Solar angle is an explicit synthetic geometry input, not an ephemeris prediction for this observer/time. Shadow length and opposite bearing are calculated from it; near-horizon lengths stay qualitative.",
+    "input": {
+      "schema": "proposed.local.shadow.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunAltitudeDegrees": 3,
+        "sunAzimuthDegrees": 265,
+        "postHeightM": 1,
+        "shadowLengthM": 19.081136687728208,
+        "shadowBearingDegrees": 85
+      },
+      "cloudCoverPercent": null
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE SHADOW CLOCK",
+      "A 1 M POST WOULD CAST",
+      "A VERY LONG SHADOW",
+      "TOWARD E"
+    ]
+  },
+  {
+    "date": "2026-11-04",
+    "now": "2026-11-04T16:00:00Z",
+    "label": "Shadow / altitude 1 degrees",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Solar angle is an explicit synthetic geometry input, not an ephemeris prediction for this observer/time. Shadow length and opposite bearing are calculated from it; near-horizon lengths stay qualitative.",
+    "input": {
+      "schema": "proposed.local.shadow.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunAltitudeDegrees": 1,
+        "sunAzimuthDegrees": 275,
+        "postHeightM": 1,
+        "shadowLengthM": 57.28996163075943,
+        "shadowBearingDegrees": 95
+      },
+      "cloudCoverPercent": null
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE SHADOW CLOCK",
+      "A 1 M POST WOULD CAST",
+      "A VERY LONG SHADOW",
+      "TOWARD E"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "now": "2026-11-05T16:00:00Z",
+    "label": "Shadow / altitude 0 degrees",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Solar angle is an explicit synthetic geometry input, not an ephemeris prediction for this observer/time. Shadow length and opposite bearing are calculated from it; near-horizon lengths stay qualitative.",
+    "input": {
+      "schema": "proposed.local.shadow.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "00000",
+        "latitude": 35.68,
+        "longitude": 139.69,
+        "elevation": 0.0,
+        "timezone": "Asia/Tokyo"
+      },
+      "derived": {
+        "sunAltitudeDegrees": 0,
+        "sunAzimuthDegrees": 280,
+        "postHeightM": 1,
+        "shadowLengthM": null,
+        "shadowBearingDegrees": 100
+      },
+      "cloudCoverPercent": null
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE SHADOW CLOCK",
+      "THE SUN IS ON",
+      "THE HORIZON"
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "now": "2026-11-06T16:00:00Z",
+    "label": "Shadow / altitude -2 degrees",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Solar angle is an explicit synthetic geometry input, not an ephemeris prediction for this observer/time. Shadow length and opposite bearing are calculated from it; near-horizon lengths stay qualitative.",
+    "input": {
+      "schema": "proposed.local.shadow.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "00000",
+        "latitude": 35.68,
+        "longitude": 139.69,
+        "elevation": 0.0,
+        "timezone": "Asia/Tokyo"
+      },
+      "derived": {
+        "sunAltitudeDegrees": -2,
+        "sunAzimuthDegrees": 290,
+        "postHeightM": 1,
+        "shadowLengthM": null,
+        "shadowBearingDegrees": 110
+      },
+      "cloudCoverPercent": null
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE SHADOW CLOCK",
+      "THE SUN IS BELOW",
+      "THE HORIZON"
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "now": "2026-11-07T16:00:00Z",
+    "label": "Shadow / altitude -12 degrees",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Solar angle is an explicit synthetic geometry input, not an ephemeris prediction for this observer/time. Shadow length and opposite bearing are calculated from it; near-horizon lengths stay qualitative.",
+    "input": {
+      "schema": "proposed.local.shadow.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "00000",
+        "latitude": 35.68,
+        "longitude": 139.69,
+        "elevation": 0.0,
+        "timezone": "Asia/Tokyo"
+      },
+      "derived": {
+        "sunAltitudeDegrees": -12,
+        "sunAzimuthDegrees": 300,
+        "postHeightM": 1,
+        "shadowLengthM": null,
+        "shadowBearingDegrees": 120
+      },
+      "cloudCoverPercent": null
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE SHADOW CLOCK",
+      "THE SUN IS BELOW",
+      "THE HORIZON"
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "now": "2026-11-08T16:00:00Z",
+    "label": "Shadow / altitude 89 degrees",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Solar angle is an explicit synthetic geometry input, not an ephemeris prediction for this observer/time. Shadow length and opposite bearing are calculated from it; near-horizon lengths stay qualitative.",
+    "input": {
+      "schema": "proposed.local.shadow.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunAltitudeDegrees": 89,
+        "sunAzimuthDegrees": 0,
+        "postHeightM": 1,
+        "shadowLengthM": 0.017455064928217672,
+        "shadowBearingDegrees": 180
+      },
+      "cloudCoverPercent": null
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE SHADOW CLOCK",
+      "A 1 M POST WOULD CAST",
+      "A 0.02 M SHADOW",
+      "TOWARD S",
+      "ON LEVEL GROUND"
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "now": "2026-11-09T16:00:00Z",
+    "label": "Shadow / altitude 30 degrees",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Solar angle is an explicit synthetic geometry input, not an ephemeris prediction for this observer/time. Shadow length and opposite bearing are calculated from it; near-horizon lengths stay qualitative.",
+    "input": {
+      "schema": "proposed.local.shadow.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunAltitudeDegrees": 30,
+        "sunAzimuthDegrees": 90,
+        "postHeightM": 1,
+        "shadowLengthM": 1.7320508075688776,
+        "shadowBearingDegrees": 270
+      },
+      "cloudCoverPercent": null
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE SHADOW CLOCK",
+      "A 1 M POST WOULD CAST",
+      "A 1.7 M SHADOW",
+      "TOWARD W",
+      "ON LEVEL GROUND"
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "now": "2026-11-10T16:00:00Z",
+    "label": "Shadow / altitude 18 degrees",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Solar angle is an explicit synthetic geometry input, not an ephemeris prediction for this observer/time. Shadow length and opposite bearing are calculated from it; near-horizon lengths stay qualitative.",
+    "input": {
+      "schema": "proposed.local.shadow.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunAltitudeDegrees": 18,
+        "sunAzimuthDegrees": 180,
+        "postHeightM": 1,
+        "shadowLengthM": 3.077683537175254,
+        "shadowBearingDegrees": 0
+      },
+      "cloudCoverPercent": null
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE SHADOW CLOCK",
+      "A 1 M POST WOULD CAST",
+      "A 3.1 M SHADOW",
+      "TOWARD N",
+      "ON LEVEL GROUND"
+    ]
+  },
+  {
+    "date": "2026-11-11",
+    "now": "2026-11-11T16:00:00Z",
+    "label": "Shadow / altitude 40 degrees / cloud does not cancel geometry",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Solar angle is an explicit synthetic geometry input, not an ephemeris prediction for this observer/time. Shadow length and opposite bearing are calculated from it; near-horizon lengths stay qualitative.",
+    "input": {
+      "schema": "proposed.local.shadow.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunAltitudeDegrees": 40,
+        "sunAzimuthDegrees": 240,
+        "postHeightM": 1,
+        "shadowLengthM": 1.19175359259421,
+        "shadowBearingDegrees": 60
+      },
+      "cloudCoverPercent": 95
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE SHADOW CLOCK",
+      "A 1 M POST WOULD CAST",
+      "A 1.2 M SHADOW",
+      "TOWARD NE",
+      "ON LEVEL GROUND"
+    ]
+  }
+]

@@ -1,0 +1,965 @@
+[
+  {
+    "date": "2026-10-13",
+    "now": "2026-10-13T16:00:00Z",
+    "label": "A CLOUD IN A BELL JAR",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-01",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1831",
+            "A CLOUD IN A BELL JAR",
+            "",
+            "A FICTIONAL LAB BUILDS A HAND-CRANKED CLOUD MODEL",
+            "THE NOTEBOOK CALLS THE RESULT MOSTLY FOG"
+          ],
+          "eventDate": "1831-10-13",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-01"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-14",
+    "now": "2026-10-14T16:00:00Z",
+    "label": "FASTER THAN SOUND",
+    "provenance": "Real historical anniversary; exact date and display facts checked 2026-10-13 against linked institutional sources.",
+    "note": "Original factual display paraphrase in the current curated Pack schema. This isolated preview record has not been installed in production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-science-1947-yeager",
+          "kind": "science_history",
+          "lines": [
+            "SCIENCE / 1947",
+            "CHUCK YEAGER FLIES",
+            "FASTER THAN SOUND",
+            "IN A BELL XS-1",
+            "NACA PLANNED THE TEST"
+          ],
+          "eventDate": "1947-10-14",
+          "sourceUrls": [
+            "https://www.nasa.gov/image-article/october-14-1947/"
+          ],
+          "verification": "Checked 2026-10-13 against the linked institutional sources. NASA identifies October 14, 1947, Yeager, the Bell XS-1, supersonic flight, and NACA's flight planning/instrumentation. No exact speed, altitude, or disputed earlier-flight claim is added.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-15",
+    "now": "2026-10-15T16:00:00Z",
+    "label": "CASSINI LEAVES FOR SATURN",
+    "provenance": "Real historical anniversary; exact date and display facts checked 2026-10-13 against linked institutional sources.",
+    "note": "Original factual display paraphrase in the current curated Pack schema. This isolated preview record has not been installed in production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-science-1997-cassini",
+          "kind": "science_history",
+          "lines": [
+            "SCIENCE / 1997",
+            "CASSINI-HUYGENS",
+            "LAUNCHES FOR SATURN",
+            "",
+            "NEARLY SEVEN YEARS",
+            "TO REACH SATURN"
+          ],
+          "eventDate": "1997-10-15",
+          "sourceUrls": [
+            "https://science.nasa.gov/mission/cassini/the-journey/timeline/",
+            "https://science.nasa.gov/mission/cassini/quick-facts/"
+          ],
+          "verification": "Checked 2026-10-13 against the linked institutional sources. NASA's mission timeline gives October 15, 1997, the Cassini orbiter and Huygens probe, and a nearly seven-year journey. Quick Facts confirms launch and July 1, 2004 UTC arrival. The card describes travel duration, not an immediate arrival.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-16",
+    "now": "2026-10-16T16:00:00Z",
+    "label": "COUNTING FALLING LEAVES",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-04",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1921",
+            "COUNTING FALLING LEAVES",
+            "",
+            "A FICTIONAL COUNTER SORTS PAPER LEAVES BY SHAPE",
+            "THE OAK SHAPE JAMS THE MACHINE"
+          ],
+          "eventDate": "1921-10-16",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-04"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-17",
+    "now": "2026-10-17T16:00:00Z",
+    "label": "THE ONE-PIXEL PORTRAIT",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-05",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1958",
+            "THE ONE-PIXEL PORTRAIT",
+            "",
+            "A MADE-UP DISPLAY LAB LIGHTS ITS FIRST SQUARE",
+            "THE PORTRAIT IS MOSTLY A MATTER OF FAITH"
+          ],
+          "eventDate": "1958-10-17",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-05"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-18",
+    "now": "2026-10-18T16:00:00Z",
+    "label": "93 MINUTES ABOVE VENUS",
+    "provenance": "Real historical anniversary; exact date and display facts checked 2026-10-13 against linked institutional sources.",
+    "note": "Original factual display paraphrase in the current curated Pack schema. This isolated preview record has not been installed in production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-science-1967-venera4",
+          "kind": "science_history",
+          "lines": [
+            "SCIENCE / 1967",
+            "VENERA 4 ENTERS VENUS'",
+            "ATMOSPHERE",
+            "93 MINUTES OF DATA",
+            "THEN SILENCE, STILL",
+            "ABOVE THE SURFACE"
+          ],
+          "eventDate": "1967-10-18",
+          "sourceUrls": [
+            "https://www.nasa.gov/history/55-years-ago-mariner-5-explores-venus/",
+            "https://science.nasa.gov/deep-space-exploration/"
+          ],
+          "verification": "Checked 2026-10-13 against the linked institutional sources. NASA's history article confirms the October 18, 1967 entry, 93-minute transmission, and loss of signal above the surface. NASA's chronology confirms the date. This deliberately does not repeat the original erroneous surface-landing claim.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-19",
+    "now": "2026-10-19T16:00:00Z",
+    "label": "WEIGHING A WHISPER",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-07",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1812",
+            "WEIGHING A WHISPER",
+            "",
+            "AN IMAGINED BALANCE RESPONDS TO MOVING AIR",
+            "THE HEAVIEST WHISPER BELONGS TO A DRAFT"
+          ],
+          "eventDate": "1812-10-19",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-07"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-20",
+    "now": "2026-10-20T16:00:00Z",
+    "label": "A POSTCARD FROM THE DEEP",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-08",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1899",
+            "A POSTCARD FROM THE DEEP",
+            "",
+            "FICTIONAL DIVERS SEND A SIGNAL THROUGH A LONG CABLE",
+            "THE MESSAGE SAYS THE LAMP IS STILL ON"
+          ],
+          "eventDate": "1899-10-20",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-08"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-21",
+    "now": "2026-10-21T16:00:00Z",
+    "label": "THE PAPER WIND TUNNEL",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-09",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1937",
+            "THE PAPER WIND TUNNEL",
+            "",
+            "A MADE-UP WORKSHOP TESTS WINGS CUT FROM ENVELOPES",
+            "THE STAMPED CORNER FLIES WORST"
+          ],
+          "eventDate": "1937-10-21",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-09"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-22",
+    "now": "2026-10-22T16:00:00Z",
+    "label": "A ROBOT LEARNS A CORRIDOR",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-10",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1965",
+            "A ROBOT LEARNS A CORRIDOR",
+            "",
+            "AN IMAGINED CART FINDS ITS WAY BY PAINTED LINES",
+            "IT LOSES THE TRAIL UNDER A RUG"
+          ],
+          "eventDate": "1965-10-22",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-10"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-23",
+    "now": "2026-10-23T16:00:00Z",
+    "label": "THE SUNLIGHT NOTEBOOK",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-11",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1844",
+            "THE SUNLIGHT NOTEBOOK",
+            "",
+            "FICTIONAL OBSERVER T. REED LOGS A MOVING SHADOW",
+            "THE MARGIN FILLS BEFORE THE SHADOW STOPS"
+          ],
+          "eventDate": "1844-10-23",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-11"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-24",
+    "now": "2026-10-24T16:00:00Z",
+    "label": "TWO NEW MOONS OF URANUS",
+    "provenance": "Real historical anniversary; exact date and display facts checked 2026-10-13 against linked institutional sources.",
+    "note": "Original factual display paraphrase in the current curated Pack schema. This isolated preview record has not been installed in production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-science-1851-ariel-umbriel",
+          "kind": "science_history",
+          "lines": [
+            "SCIENCE / 1851",
+            "WILLIAM LASSELL FINDS",
+            "ARIEL & UMBRIEL",
+            "TWO MOONS OF URANUS",
+            "",
+            "BREWING FUNDED HIS",
+            "TELESCOPES"
+          ],
+          "eventDate": "1851-10-24",
+          "sourceUrls": [
+            "https://science.nasa.gov/uranus/moons/ariel/",
+            "https://science.nasa.gov/uranus/moons/umbriel/"
+          ],
+          "verification": "Checked 2026-10-13 against the linked institutional sources. Both NASA moon pages give October 24, 1851 and William Lassell. The Ariel page says his brewery-business fortune financed his telescopes. Two discoveries share the exact date; no observational hour or location is asserted.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-25",
+    "now": "2026-10-25T16:00:00Z",
+    "label": "THE TWO-SECOND CAMERA",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-13",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1916",
+            "THE TWO-SECOND CAMERA",
+            "",
+            "A FICTIONAL SHUTTER OPENS FOR EXACTLY TWO SECONDS",
+            "EVERY PORTRAIT CONTAINS A SMALL GHOST"
+          ],
+          "eventDate": "1916-10-25",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-13"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-26",
+    "now": "2026-10-26T16:00:00Z",
+    "label": "THE MECHANICAL MAZE",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-14",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1949",
+            "THE MECHANICAL MAZE",
+            "",
+            "A MADE-UP BRASS MOUSE FOLLOWS A ROW OF SWITCHES",
+            "THE CHEESE IS ALSO BRASS"
+          ],
+          "eventDate": "1949-10-26",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-14"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-27",
+    "now": "2026-10-27T16:00:00Z",
+    "label": "SNOWFLAKES BY TELEPHONE",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-15",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1986",
+            "SNOWFLAKES BY TELEPHONE",
+            "",
+            "A FICTIONAL TERMINAL SENDS SIX-POINTED PATTERNS",
+            "WINTER ARRIVES ONE CHARACTER AT A TIME"
+          ],
+          "eventDate": "1986-10-27",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-15"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-28",
+    "now": "2026-10-28T16:00:00Z",
+    "label": "THE MAGNETIC GARDEN",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-16",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1827",
+            "THE MAGNETIC GARDEN",
+            "",
+            "AN IMAGINED CLASS ARRANGES IRON DUST ON PAPER",
+            "THE FLOWERS BLOOM WHEN THE MAGNET MOVES"
+          ],
+          "eventDate": "1827-10-28",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-16"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-29",
+    "now": "2026-10-29T16:00:00Z",
+    "label": "A TINY SEISMOGRAPH",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-17",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1863",
+            "A TINY SEISMOGRAPH",
+            "",
+            "A FICTIONAL PENDULUM DRAWS THE MOTION OF A TABLE",
+            "THE LARGEST EARTHQUAKE IS A SLAMMED DOOR"
+          ],
+          "eventDate": "1863-10-29",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-17"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-30",
+    "now": "2026-10-30T16:00:00Z",
+    "label": "THE LONGEST WIRE",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-18",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1909",
+            "THE LONGEST WIRE",
+            "",
+            "A MADE-UP SIGNAL TEST RUNS AROUND A SCHOOLYARD",
+            "THE REPLY RETURNS BEFORE THE RUNNER DOES"
+          ],
+          "eventDate": "1909-10-30",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-18"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-31",
+    "now": "2026-10-31T16:00:00Z",
+    "label": "THE INVISIBLE INK CLUB",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-19",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1932",
+            "THE INVISIBLE INK CLUB",
+            "",
+            "FICTIONAL STUDENTS COMPARE THREE SECRET INKS",
+            "THE BEST MESSAGE IS THE ONE THEY CAN READ BACK"
+          ],
+          "eventDate": "1932-10-31",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-19"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-01",
+    "now": "2026-11-01T16:00:00Z",
+    "label": "A KITE WITH A NOTEBOOK",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-20",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1961",
+            "A KITE WITH A NOTEBOOK",
+            "",
+            "AN IMAGINED WEATHER EXPERIMENT LIFTS PAPER ALOFT",
+            "THE LANDING RECORDS MORE THAN THE FLIGHT"
+          ],
+          "eventDate": "1961-11-01",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-20"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-02",
+    "now": "2026-11-02T16:00:00Z",
+    "label": "THE SLOWEST COMPUTER",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-21",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1994",
+            "THE SLOWEST COMPUTER",
+            "",
+            "A FICTIONAL MACHINE ADDS WITH FALLING MARBLES",
+            "A CARRY TAKES THE SCENIC ROUTE"
+          ],
+          "eventDate": "1994-11-02",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-21"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-03",
+    "now": "2026-11-03T16:00:00Z",
+    "label": "THE WATER CLOCK RACE",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-22",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1806",
+            "THE WATER CLOCK RACE",
+            "",
+            "AN IMAGINED CLASS TIMES THREE LEAKING BOWLS",
+            "THE WINNER HAS THE SMALLEST HOLE"
+          ],
+          "eventDate": "1806-11-03",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-22"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-04",
+    "now": "2026-11-04T16:00:00Z",
+    "label": "A RAINBOW ON THE WALL",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-23",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1855",
+            "A RAINBOW ON THE WALL",
+            "",
+            "FICTIONAL OPTICIAN ELLIS QUILL ROTATES A PRISM",
+            "THE COLOR BAND CROSSES THE WHOLE WORKSHOP"
+          ],
+          "eventDate": "1855-11-04",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-23"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-05",
+    "now": "2026-11-05T16:00:00Z",
+    "label": "THE TALKING TUBE TEST",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-24",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1893",
+            "THE TALKING TUBE TEST",
+            "",
+            "A MADE-UP STATION SENDS WORDS THROUGH A PIPE",
+            "THE TURN IN THE PIPE SWALLOWS EVERY S"
+          ],
+          "eventDate": "1893-11-05",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-24"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-06",
+    "now": "2026-11-06T16:00:00Z",
+    "label": "A SCALE FOR DEWDROPS",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-25",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1928",
+            "A SCALE FOR DEWDROPS",
+            "",
+            "AN IMAGINED BALANCE WEIGHS WATER ON A LEAF",
+            "THE DROP FALLS BEFORE THE SECOND READING"
+          ],
+          "eventDate": "1928-11-06",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-25"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-07",
+    "now": "2026-11-07T16:00:00Z",
+    "label": "THE ELECTRIC HERBARIUM",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-26",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1951",
+            "THE ELECTRIC HERBARIUM",
+            "",
+            "A FICTIONAL CABINET USES LAMPS TO INDEX LEAVES",
+            "PRESS FERN: THE RIGHT DRAWER GLOWS"
+          ],
+          "eventDate": "1951-11-07",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-26"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-08",
+    "now": "2026-11-08T16:00:00Z",
+    "label": "A POCKET PLANETARIUM",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-27",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1978",
+            "A POCKET PLANETARIUM",
+            "",
+            "A MADE-UP STAR PROJECTOR FITS IN A LUNCH TIN",
+            "THE HANDLE CASTS ITS OWN CONSTELLATION"
+          ],
+          "eventDate": "1978-11-08",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-27"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-09",
+    "now": "2026-11-09T16:00:00Z",
+    "label": "THE QUIETEST GEAR",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-28",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1839",
+            "THE QUIETEST GEAR",
+            "",
+            "FICTIONAL MAKERS COMPARE WOOD, METAL, AND CORK",
+            "THE CORK GEAR IS QUIET UNTIL IT BREAKS"
+          ],
+          "eventDate": "1839-11-09",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-28"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-10",
+    "now": "2026-11-10T16:00:00Z",
+    "label": "A MAP OF WARM WINDOWS",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-29",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 1913",
+            "A MAP OF WARM WINDOWS",
+            "",
+            "AN IMAGINED OBSERVER PLOTS TEMPERATURE BY HAND",
+            "THE BAKERY IS THE BRIGHTEST SQUARE"
+          ],
+          "eventDate": "1913-11-10",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-29"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-11",
+    "now": "2026-11-11T16:00:00Z",
+    "label": "THE LAST EMPTY CELL",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-science_history-30",
+          "kind": "science_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SCIENCE / 2001",
+            "THE LAST EMPTY CELL",
+            "",
+            "A FICTIONAL DISPLAY TEST FILLS 132 SMALL TILES",
+            "ONE BLANK MAKES THE MESSAGE READABLE"
+          ],
+          "eventDate": "2001-11-11",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/science_history/preview-fiction-science_history-30"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  }
+]

@@ -1,0 +1,45 @@
+[
+  {
+    "itemId": "preview-science-1947-yeager",
+    "eventDate": "1947-10-14",
+    "sourceUrls": [
+      "https://www.nasa.gov/image-article/october-14-1947/"
+    ],
+    "checked": "2026-10-13",
+    "method": "Institutional source pages read through browser search tool",
+    "factsParaphrased": "NASA identifies October 14, 1947, Yeager, the Bell XS-1, supersonic flight, and NACA's flight planning/instrumentation. No exact speed, altitude, or disputed earlier-flight claim is added."
+  },
+  {
+    "itemId": "preview-science-1997-cassini",
+    "eventDate": "1997-10-15",
+    "sourceUrls": [
+      "https://science.nasa.gov/mission/cassini/the-journey/timeline/",
+      "https://science.nasa.gov/mission/cassini/quick-facts/"
+    ],
+    "checked": "2026-10-13",
+    "method": "Institutional source pages read through browser search tool",
+    "factsParaphrased": "NASA's mission timeline gives October 15, 1997, the Cassini orbiter and Huygens probe, and a nearly seven-year journey. Quick Facts confirms launch and July 1, 2004 UTC arrival. The card describes travel duration, not an immediate arrival."
+  },
+  {
+    "itemId": "preview-science-1967-venera4",
+    "eventDate": "1967-10-18",
+    "sourceUrls": [
+      "https://www.nasa.gov/history/55-years-ago-mariner-5-explores-venus/",
+      "https://science.nasa.gov/deep-space-exploration/"
+    ],
+    "checked": "2026-10-13",
+    "method": "Institutional source pages read through browser search tool",
+    "factsParaphrased": "NASA's history article confirms the October 18, 1967 entry, 93-minute transmission, and loss of signal above the surface. NASA's chronology confirms the date. This deliberately does not repeat the original erroneous surface-landing claim."
+  },
+  {
+    "itemId": "preview-science-1851-ariel-umbriel",
+    "eventDate": "1851-10-24",
+    "sourceUrls": [
+      "https://science.nasa.gov/uranus/moons/ariel/",
+      "https://science.nasa.gov/uranus/moons/umbriel/"
+    ],
+    "checked": "2026-10-13",
+    "method": "Institutional source pages read through browser search tool",
+    "factsParaphrased": "Both NASA moon pages give October 24, 1851 and William Lassell. The Ariel page says his brewery-business fortune financed his telescopes. Two discoveries share the exact date; no observational hour or location is asserted."
+  }
+]

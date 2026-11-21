@@ -1,0 +1,1691 @@
+[
+  {
+    "date": "2026-10-13",
+    "now": "2026-10-13T16:00:00Z",
+    "label": "Volcanoes / Etna",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_001",
+            "title": "Synthetic etna record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_001",
+            "closed": null,
+            "date": "2026-10-13T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "volcanoes",
+                "title": "Volcanoes"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              14.99,
+              37.75
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "VOLCANOES",
+      "ETNA",
+      "SICILY",
+      "~4400 MI NE OF HOME",
+      "RECENT RECORD"
+    ]
+  },
+  {
+    "date": "2026-10-14",
+    "now": "2026-10-14T16:00:00Z",
+    "label": "Severe Storms / Storm Alpha",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_002",
+            "title": "Synthetic storm alpha record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_002",
+            "closed": null,
+            "date": "2026-10-13T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "severeStorms",
+                "title": "Severe Storms"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -50.0,
+              32.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "SEVERE STORMS",
+      "STORM ALPHA",
+      "NORTH ATLANTIC",
+      "~1400 MI SE OF HOME",
+      "RECENT RECORD"
+    ]
+  },
+  {
+    "date": "2026-10-15",
+    "now": "2026-10-15T16:00:00Z",
+    "label": "Wildfires / Cedar Creek Fire",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_003",
+            "title": "Synthetic cedar creek fire record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_003",
+            "closed": null,
+            "date": "2026-10-13T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "wildfires",
+                "title": "Wildfires"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -122.2,
+              44.1
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "WILDFIRES",
+      "CEDAR CREEK FIRE",
+      "OREGON",
+      "~2500 MI W OF HOME",
+      "RECENT RECORD"
+    ]
+  },
+  {
+    "date": "2026-10-16",
+    "now": "2026-10-16T16:00:00Z",
+    "label": "Sea and Lake Ice / Iceberg Preview",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_004",
+            "title": "Synthetic iceberg preview record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_004",
+            "closed": null,
+            "date": "2026-10-13T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "seaLakeIce",
+                "title": "Sea and Lake Ice"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -48.0,
+              -62.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "SEA AND LAKE ICE",
+      "ICEBERG PREVIEW",
+      "SOUTHERN OCEAN",
+      "~7300 MI S OF HOME",
+      "RECENT RECORD"
+    ]
+  },
+  {
+    "date": "2026-10-17",
+    "now": "2026-10-17T16:00:00Z",
+    "label": "Volcanoes / Kilauea",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_005",
+            "title": "Synthetic kilauea record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_005",
+            "closed": null,
+            "date": "2026-10-13T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "volcanoes",
+                "title": "Volcanoes"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -155.29,
+              19.42
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "VOLCANOES",
+      "KILAUEA",
+      "HAWAII",
+      "~5000 MI W OF HOME",
+      "RECENT RECORD"
+    ]
+  },
+  {
+    "date": "2026-10-18",
+    "now": "2026-10-18T16:00:00Z",
+    "label": "Dust and Haze / Dust Plume",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_006",
+            "title": "Synthetic dust plume record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_006",
+            "closed": null,
+            "date": "2026-10-13T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "dustHaze",
+                "title": "Dust and Haze"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -13.0,
+              24.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "DUST AND HAZE",
+      "DUST PLUME",
+      "WESTERN SAHARA",
+      "~3500 MI E OF HOME",
+      "RECENT RECORD"
+    ]
+  },
+  {
+    "date": "2026-10-19",
+    "now": "2026-10-19T16:00:00Z",
+    "label": "Severe Storms / Storm Beta",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_007",
+            "title": "Synthetic storm beta record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_007",
+            "closed": null,
+            "date": "2026-10-13T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "severeStorms",
+                "title": "Severe Storms"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              138.0,
+              18.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "SEVERE STORMS",
+      "STORM BETA",
+      "WESTERN PACIFIC",
+      "~7900 MI NW OF HOME",
+      "RECENT RECORD"
+    ]
+  },
+  {
+    "date": "2026-10-20",
+    "now": "2026-10-20T16:00:00Z",
+    "label": "Wildfires / Ridge Fire",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_008",
+            "title": "Synthetic ridge fire record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_008",
+            "closed": null,
+            "date": "2026-10-13T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "wildfires",
+                "title": "Wildfires"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -124.0,
+              54.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "WILDFIRES",
+      "RIDGE FIRE",
+      "BRITISH COLUMBIA",
+      "~2500 MI NW OF HOME",
+      "RECORDED OCT 13"
+    ]
+  },
+  {
+    "date": "2026-10-21",
+    "now": "2026-10-21T16:00:00Z",
+    "label": "Volcanoes / Sakurajima",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_009",
+            "title": "Synthetic sakurajima record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_009",
+            "closed": null,
+            "date": "2026-10-13T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "volcanoes",
+                "title": "Volcanoes"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              130.66,
+              31.59
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "VOLCANOES",
+      "SAKURAJIMA",
+      "JAPAN",
+      "~7100 MI N OF HOME",
+      "RECORDED OCT 13"
+    ]
+  },
+  {
+    "date": "2026-10-22",
+    "now": "2026-10-22T16:00:00Z",
+    "label": "Floods / River Flooding",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_010",
+            "title": "Synthetic river flooding record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_010",
+            "closed": null,
+            "date": "2026-10-13T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "floods",
+                "title": "Floods"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              105.0,
+              12.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "FLOODS",
+      "RIVER FLOODING",
+      "LOWER MEKONG",
+      "~8700 MI N OF HOME",
+      "RECORDED OCT 13"
+    ]
+  },
+  {
+    "date": "2026-10-23",
+    "now": "2026-10-23T16:00:00Z",
+    "label": "Sea and Lake Ice / Ice Shelf Record",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_011",
+            "title": "Synthetic ice shelf record record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_011",
+            "closed": null,
+            "date": "2026-10-23T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "seaLakeIce",
+                "title": "Sea and Lake Ice"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -105.0,
+              -74.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "SEA AND LAKE ICE",
+      "ICE SHELF RECORD",
+      "ANTARCTICA",
+      "~8200 MI S OF HOME",
+      "RECENT RECORD"
+    ]
+  },
+  {
+    "date": "2026-10-24",
+    "now": "2026-10-24T16:00:00Z",
+    "label": "Volcanoes / Popocatepetl",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_012",
+            "title": "Synthetic popocatepetl record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_012",
+            "closed": null,
+            "date": "2026-10-23T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "volcanoes",
+                "title": "Volcanoes"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -98.63,
+              19.02
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "VOLCANOES",
+      "POPOCATEPETL",
+      "CENTRAL MEXICO",
+      "~2300 MI SW OF HOME",
+      "RECENT RECORD"
+    ]
+  },
+  {
+    "date": "2026-10-25",
+    "now": "2026-10-25T16:00:00Z",
+    "label": "Landslides / Slope Movement",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_013",
+            "title": "Synthetic slope movement record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_013",
+            "closed": null,
+            "date": "2026-10-23T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "landslides",
+                "title": "Landslides"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -145.0,
+              60.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "LANDSLIDES",
+      "SLOPE MOVEMENT",
+      "SOUTHERN ALASKA",
+      "~3200 MI NW OF HOME",
+      "RECENT RECORD"
+    ]
+  },
+  {
+    "date": "2026-10-26",
+    "now": "2026-10-26T16:00:00Z",
+    "label": "Wildfires / Pine Basin Fire",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_014",
+            "title": "Synthetic pine basin fire record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_014",
+            "closed": null,
+            "date": "2026-10-23T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "wildfires",
+                "title": "Wildfires"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -114.5,
+              44.5
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "WILDFIRES",
+      "PINE BASIN FIRE",
+      "IDAHO",
+      "~2200 MI W OF HOME",
+      "RECENT RECORD"
+    ]
+  },
+  {
+    "date": "2026-10-27",
+    "now": "2026-10-27T16:00:00Z",
+    "label": "Volcanoes / Reykjanes Record",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_015",
+            "title": "Synthetic reykjanes record record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_015",
+            "closed": null,
+            "date": "2026-10-23T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "volcanoes",
+                "title": "Volcanoes"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -22.27,
+              63.89
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "VOLCANOES",
+      "REYKJANES RECORD",
+      "ICELAND",
+      "~2400 MI NE OF HOME",
+      "RECENT RECORD"
+    ]
+  },
+  {
+    "date": "2026-10-28",
+    "now": "2026-10-28T16:00:00Z",
+    "label": "Severe Storms / Storm Gamma",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_016",
+            "title": "Synthetic storm gamma record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_016",
+            "closed": null,
+            "date": "2026-10-23T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "severeStorms",
+                "title": "Severe Storms"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              75.0,
+              -12.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "SEVERE STORMS",
+      "STORM GAMMA",
+      "INDIAN OCEAN",
+      "~9500 MI NE OF HOME",
+      "RECENT RECORD"
+    ]
+  },
+  {
+    "date": "2026-10-29",
+    "now": "2026-10-29T16:00:00Z",
+    "label": "Dust and Haze / Desert Dust",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_017",
+            "title": "Synthetic desert dust record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_017",
+            "closed": null,
+            "date": "2026-10-23T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "dustHaze",
+                "title": "Dust and Haze"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              47.0,
+              23.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "DUST AND HAZE",
+      "DESERT DUST",
+      "ARABIAN PENINSULA",
+      "~6400 MI NE OF HOME",
+      "RECENT RECORD"
+    ]
+  },
+  {
+    "date": "2026-10-30",
+    "now": "2026-10-30T16:00:00Z",
+    "label": "Volcanoes / Fuego",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_018",
+            "title": "Synthetic fuego record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_018",
+            "closed": null,
+            "date": "2026-10-23T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "volcanoes",
+                "title": "Volcanoes"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -90.88,
+              14.47
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "VOLCANOES",
+      "FUEGO",
+      "GUATEMALA",
+      "~2300 MI SW OF HOME",
+      "RECORDED OCT 23"
+    ]
+  },
+  {
+    "date": "2026-10-31",
+    "now": "2026-10-31T16:00:00Z",
+    "label": "Wildfires / Coast Range Fire",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_019",
+            "title": "Synthetic coast range fire record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_019",
+            "closed": null,
+            "date": "2026-10-23T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "wildfires",
+                "title": "Wildfires"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -123.4,
+              40.1
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "WILDFIRES",
+      "COAST RANGE FIRE",
+      "NORTHERN CALIFORNIA",
+      "~2700 MI W OF HOME",
+      "RECORDED OCT 23"
+    ]
+  },
+  {
+    "date": "2026-11-01",
+    "now": "2026-11-01T16:00:00Z",
+    "label": "Sea and Lake Ice / Iceberg Track",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_020",
+            "title": "Synthetic iceberg track record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_020",
+            "closed": null,
+            "date": "2026-10-23T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "seaLakeIce",
+                "title": "Sea and Lake Ice"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -42.0,
+              -65.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "SEA AND LAKE ICE",
+      "ICEBERG TRACK",
+      "WEDDELL SEA",
+      "~7600 MI S OF HOME",
+      "RECORDED OCT 23"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "now": "2026-11-02T16:00:00Z",
+    "label": "Volcanoes / Mount Erebus",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_021",
+            "title": "Synthetic mount erebus record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_021",
+            "closed": null,
+            "date": "2026-11-02T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "volcanoes",
+                "title": "Volcanoes"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              167.17,
+              -77.53
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "VOLCANOES",
+      "MOUNT EREBUS",
+      "ROSS ISLAND",
+      "~9500 MI S OF HOME",
+      "RECENT RECORD"
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "now": "2026-11-03T16:00:00Z",
+    "label": "Floods / Flood Record",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_022",
+            "title": "Synthetic flood record record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_022",
+            "closed": null,
+            "date": "2026-11-02T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "floods",
+                "title": "Floods"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              151.0,
+              -28.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "FLOODS",
+      "FLOOD RECORD",
+      "EASTERN AUSTRALIA",
+      "~9900 MI W OF HOME",
+      "RECENT RECORD"
+    ]
+  },
+  {
+    "date": "2026-11-04",
+    "now": "2026-11-04T16:00:00Z",
+    "label": "Severe Storms / Storm Delta",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_023",
+            "title": "Synthetic storm delta record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_023",
+            "closed": null,
+            "date": "2026-11-02T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "severeStorms",
+                "title": "Severe Storms"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -120.0,
+              16.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "SEVERE STORMS",
+      "STORM DELTA",
+      "EASTERN PACIFIC",
+      "~3400 MI W OF HOME",
+      "RECENT RECORD"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "now": "2026-11-05T16:00:00Z",
+    "label": "Volcanoes / Great Sitkin",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_024",
+            "title": "Synthetic great sitkin record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_024",
+            "closed": null,
+            "date": "2026-11-02T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "volcanoes",
+                "title": "Volcanoes"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -176.13,
+              52.08
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "VOLCANOES",
+      "GREAT SITKIN",
+      "ALEUTIAN ISLANDS",
+      "~4500 MI NW OF HOME",
+      "RECENT RECORD"
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "now": "2026-11-06T16:00:00Z",
+    "label": "Wildfires / Long Valley Complex",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value. This simple symmetric polygon uses its bounding-box center as the documented representative point; the distance is not to a fire perimeter.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_025",
+            "title": "Synthetic long valley complex record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_025",
+            "closed": null,
+            "date": "2026-10-23T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "wildfires",
+                "title": "Wildfires"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  -120.3,
+                  39.8
+                ],
+                [
+                  -119.7,
+                  39.8
+                ],
+                [
+                  -119.7,
+                  40.2
+                ],
+                [
+                  -120.3,
+                  40.2
+                ],
+                [
+                  -120.3,
+                  39.8
+                ]
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "WILDFIRES",
+      "LONG VALLEY COMPLEX",
+      "WESTERN UNITED STATES",
+      "~2500 MI W OF HOME",
+      "RECORDED OCT 23"
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "now": "2026-11-07T16:00:00Z",
+    "label": "Volcanoes / Recent Closed Record",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value. EONET closed status is retained without treating its timestamp as an exact real-world ending.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_026",
+            "title": "Synthetic recent closed record record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_026",
+            "closed": "2026-11-01T13:00:00Z",
+            "date": "2026-10-30T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "volcanoes",
+                "title": "Volcanoes"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              14.99,
+              37.75
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "VOLCANOES",
+      "RECENT CLOSED RECORD",
+      "SICILY",
+      "~4400 MI NE OF HOME",
+      "RECENT CLOSED RECORD"
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "now": "2026-11-08T16:00:00Z",
+    "label": "Severe Storms / Latest Track Point",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value. Use the coordinate paired with the latest geometryDates entry; do not infer storm speed or direction from this proposal.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_027",
+            "title": "Synthetic latest track point record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_027",
+            "closed": null,
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "severeStorms",
+                "title": "Severe Storms"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ],
+            "geometryDates": [
+              "2026-11-04T13:00:00Z",
+              "2026-11-05T13:00:00Z",
+              "2026-11-06T13:00:00Z"
+            ]
+          },
+          "geometry": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                -52.0,
+                33.0
+              ],
+              [
+                -50.0,
+                34.0
+              ],
+              [
+                -48.0,
+                35.0
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": [
+      "EARTH IN MOTION",
+      "SEVERE STORMS",
+      "LATEST TRACK POINT",
+      "NORTH ATLANTIC",
+      "~1300 MI E OF HOME",
+      "RECENT RECORD"
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "now": "2026-11-09T16:00:00Z",
+    "label": "Volcanoes / Stale Geometry",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value. Proposed behavior: skip this channel because the geometry is stale, invalid, or absent; never display an all-clear message.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_028",
+            "title": "Synthetic stale geometry record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_028",
+            "closed": null,
+            "date": "2026-10-09T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "volcanoes",
+                "title": "Volcanoes"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              130.66,
+              31.59
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": []
+  },
+  {
+    "date": "2026-11-10",
+    "now": "2026-11-10T16:00:00Z",
+    "label": "Wildfires / Invalid Geometry",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value. Proposed behavior: skip this channel because the geometry is stale, invalid, or absent; never display an all-clear message.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "id": "PREVIEW_029",
+            "title": "Synthetic invalid geometry record",
+            "description": "Synthetic layout scenario; this is not a reported event",
+            "link": "https://example.invalid/eonet/PREVIEW_029",
+            "closed": null,
+            "date": "2026-11-09T13:00:00Z",
+            "magnitudeValue": null,
+            "magnitudeUnit": null,
+            "magnitudeDescription": null,
+            "categories": [
+              {
+                "id": "wildfires",
+                "title": "Wildfires"
+              }
+            ],
+            "sources": [
+              {
+                "id": "EO",
+                "url": "https://example.invalid/synthetic-event"
+              }
+            ]
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -122.0,
+              95.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": []
+  },
+  {
+    "date": "2026-11-11",
+    "now": "2026-11-11T16:00:00Z",
+    "label": "Volcanoes / Empty Provider Pool",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "All event identities and reports are synthetic. Display names are short editorial labels; no live activity, severity, movement, or ash-height claim is inferred. Distance is a rounded point-to-home great-circle value. Proposed behavior: skip this channel because the geometry is stale, invalid, or absent; never display an all-clear message.",
+    "input": {
+      "type": "FeatureCollection",
+      "features": []
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://eonet.gsfc.nasa.gov/docs/v3"
+    ],
+    "proposalLines": []
+  }
+]

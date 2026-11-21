@@ -1,0 +1,997 @@
+[
+  {
+    "date": "2026-10-13",
+    "now": "2026-10-13T16:00:00Z",
+    "label": "PETRICHOR",
+    "provenance": "Unchanged content/seed.json baseline; prior verification retained.",
+    "note": "Baseline copy is unchanged, including its length and pagination pressure.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "word-petrichor",
+          "kind": "word_of_day",
+          "emphasis": "PETRICHOR",
+          "lines": [
+            "WORD OF THE DAY/NOUN",
+            "✨ PETRICHOR ✨",
+            "",
+            "RAIN'S EARTHY SCENT AFTER A DRY SPELL",
+            "",
+            "BEAR & THOMAS COINED THE WORD IN 1964",
+            "ITS ROOTS JOIN STONE WITH ICHOR",
+            "THE MYTHICAL FLUID IN THE VEINS OF GREEK GODS"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/petrichor",
+            "https://www.dictionary.com/browse/petrichor"
+          ],
+          "verification": "Checked 2026-10-12. Merriam-Webster confirms the rain-associated meaning and the 1964 coinage by Isabel Joy Bear and Richard Grenfell Thomas; Dictionary.com confirms the Greek stone/ichor roots. Display copy prepared 2026-10-12 as an original concise paraphrase.",
+          "reuse": "Original display wording summarizing factual meaning and etymology. Dictionary definitions, example sentences, audio, and images are not reproduced; the linked source entries retain their publishers' copyrights.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-14",
+    "now": "2026-10-14T16:00:00Z",
+    "label": "CREPUSCULAR",
+    "provenance": "Unchanged content/seed.json baseline; prior verification retained.",
+    "note": "Baseline copy is unchanged, including its length and pagination pressure.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "word-crepuscular",
+          "kind": "word_of_day",
+          "emphasis": "CREPUSCULAR",
+          "lines": [
+            "WORD OF THE DAY/ADJ",
+            "✨ CREPUSCULAR ✨",
+            "",
+            "MOST ACTIVE WHEN DAY MEETS NIGHT",
+            "AROUND DAWN OR DUSK",
+            "",
+            "FROM LATIN CREPUSCULUM - TWILIGHT",
+            "THE ANIMAL SENSE DEVELOPED IN THE 1800S"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/crepuscular"
+          ],
+          "verification": "Checked 2026-10-12 against Merriam-Webster's zoological definition, Latin etymology, and note dating that sense to the nineteenth century. The card deliberately presents the animal-activity sense, not every meaning. Original display copy prepared 2026-10-12.",
+          "reuse": "Original display wording summarizing factual meaning and etymology. Dictionary definitions, example sentences, audio, and images are not reproduced; the linked source entry remains copyright Merriam-Webster.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-15",
+    "now": "2026-10-15T16:00:00Z",
+    "label": "PALIMPSEST",
+    "provenance": "Unchanged content/seed.json baseline; prior verification retained.",
+    "note": "Baseline copy is unchanged, including its length and pagination pressure.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "word-palimpsest",
+          "kind": "word_of_day",
+          "emphasis": "PALIMPSEST",
+          "lines": [
+            "WORD OF THE DAY/NOUN",
+            "✨ PALIMPSEST ✨",
+            "",
+            "A WRITING SURFACE ERASED & USED AGAIN",
+            "TRACES OF THE OLD WORDS MAY STILL SURVIVE",
+            "",
+            "THE GREEK ROOT MEANS SCRAPED AGAIN",
+            "ALSO USED FOR THINGS WITH VISIBLE OLDER LAYERS"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/palimpsest"
+          ],
+          "verification": "Checked 2026-10-12 against Merriam-Webster's two definitions, explanation of recoverable earlier writing, and etymology through Latin from Greek palimpsestos. Original display copy prepared 2026-10-12; no particular manuscript or recovery date is asserted.",
+          "reuse": "Original display wording summarizing factual meanings and etymology. Dictionary definitions, example sentences, audio, and images are not reproduced; the linked source entry remains copyright Merriam-Webster.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-16",
+    "now": "2026-10-16T16:00:00Z",
+    "label": "SESQUIPEDALIAN",
+    "provenance": "Unchanged content/seed.json baseline; prior verification retained.",
+    "note": "Baseline copy is unchanged, including its length and pagination pressure.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "word-sesquipedalian",
+          "kind": "word_of_day",
+          "emphasis": "SESQUIPEDALIAN",
+          "lines": [
+            "WORD OF THE DAY/ADJ",
+            "✨ SESQUIPEDALIAN ✨",
+            "",
+            "FOND OF WORDS WITH PLENTY OF SYLLABLES",
+            "",
+            "LATIN SESQUIPEDALIS MEANT 1.5 FEET LONG",
+            "HORACE USED THE IMAGE TO TEASE LONG WORDS",
+            "A RATHER FITTING WORD FOR LONG WORDS"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/sesquipedalian"
+          ],
+          "verification": "Checked 2026-10-12 against Merriam-Webster's long-word senses, Latin sesquipedalis etymology, and explanation of Horace's use in Ars poetica. The final line is original wordplay. Original display copy prepared 2026-10-12.",
+          "reuse": "Original display wording summarizing factual meaning and etymology, with original closing wordplay. Dictionary definitions, example sentences, audio, and images are not reproduced; the linked source entry remains copyright Merriam-Webster.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-17",
+    "now": "2026-10-17T16:00:00Z",
+    "label": "ZUGZWANG",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-zugzwang",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/NOUN",
+            "✨ ZUGZWANG ✨",
+            "",
+            "IN CHESS, HAVING TO MOVE WHEN EVERY MOVE HURTS",
+            "",
+            "ITS GERMAN ROOTS JOIN PULLING WITH COMPULSION"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/zugzwang"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "ZUGZWANG"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-18",
+    "now": "2026-10-18T16:00:00Z",
+    "label": "SUSURRUS",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-susurrus",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/NOUN",
+            "✨ SUSURRUS ✨",
+            "",
+            "A LOW SOUND OF WHISPERING OR RUSTLING",
+            "",
+            "FROM A LATIN WORD FOR A HUM OR WHISPER"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/susurrus"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "SUSURRUS"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-19",
+    "now": "2026-10-19T16:00:00Z",
+    "label": "LIMINAL",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-liminal",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/ADJ",
+            "✨ LIMINAL ✨",
+            "",
+            "AT THE IN-BETWEEN STAGE OF A CHANGE",
+            "",
+            "ITS LATIN ROOT IS A THRESHOLD"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/liminal"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "LIMINAL"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-20",
+    "now": "2026-10-20T16:00:00Z",
+    "label": "NUMINOUS",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-numinous",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/ADJ",
+            "✨ NUMINOUS ✨",
+            "",
+            "FILLED WITH A SENSE OF DIVINE PRESENCE",
+            "",
+            "LATIN NUMEN COULD MEAN A NOD OR DIVINE WILL"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/numinous"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "NUMINOUS"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-21",
+    "now": "2026-10-21T16:00:00Z",
+    "label": "INEFFABLE",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-ineffable",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/ADJ",
+            "✨ INEFFABLE ✨",
+            "",
+            "BEYOND WHAT WORDS CAN EXPRESS",
+            "",
+            "ITS LATIN PARTS MEAN NOT ABLE TO BE SPOKEN"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/ineffable"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "INEFFABLE"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-22",
+    "now": "2026-10-22T16:00:00Z",
+    "label": "SERENDIPITY",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-serendipity",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/NOUN",
+            "✨ SERENDIPITY ✨",
+            "",
+            "THE LUCK OF FINDING A GOOD THING YOU DID NOT SEEK",
+            "",
+            "WALPOLE NAMED IT AFTER THE PRINCES OF SERENDIP"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/serendipity"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "SERENDIPITY"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-23",
+    "now": "2026-10-23T16:00:00Z",
+    "label": "DEFENESTRATION",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-defenestration",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/NOUN",
+            "✨ DEFENESTRATION ✨",
+            "",
+            "SENDING SOMEONE OR SOMETHING OUT THROUGH A WINDOW",
+            "",
+            "LATIN FENESTRA MEANS WINDOW"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/defenestration"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "DEFENESTRATION"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-24",
+    "now": "2026-10-24T16:00:00Z",
+    "label": "FLIBBERTIGIBBET",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-flibbertigibbet",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/NOUN",
+            "✨ FLIBBERTIGIBBET ✨",
+            "",
+            "A FRIVOLOUS PERSON WHO FLITS FROM THING TO THING",
+            "",
+            "THE WORD WAS SHAPED TO SOUND LIKE IDLE CHATTER"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/flibbertigibbet"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "FLIBBERTIGIBBET"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-25",
+    "now": "2026-10-25T16:00:00Z",
+    "label": "WIDDERSHINS",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-widdershins",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/ADV",
+            "✨ WIDDERSHINS ✨",
+            "",
+            "IN THE DIRECTION OPPOSITE TO A CLOCK'S HANDS",
+            "",
+            "IT ONCE MEANT GOING THE WRONG WAY MORE BROADLY"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/widdershins"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "WIDDERSHINS"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-26",
+    "now": "2026-10-26T16:00:00Z",
+    "label": "BORBORYGMUS",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-borborygmus",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/NOUN",
+            "✨ BORBORYGMUS ✨",
+            "",
+            "THE NOISE OF GAS RUMBLING THROUGH THE INTESTINES",
+            "",
+            "ITS GREEK ANCESTOR WAS A VERB FOR RUMBLING"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/borborygmus"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "BORBORYGMUS"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-27",
+    "now": "2026-10-27T16:00:00Z",
+    "label": "SCINTILLA",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-scintilla",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/NOUN",
+            "✨ SCINTILLA ✨",
+            "",
+            "THE TINIEST HINT OF SOMETHING",
+            "",
+            "THE LATIN WORD MEANT A SPARK"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/scintilla"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "SCINTILLA"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-28",
+    "now": "2026-10-28T16:00:00Z",
+    "label": "MELLIFLUOUS",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-mellifluous",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/ADJ",
+            "✨ MELLIFLUOUS ✨",
+            "",
+            "FLOWING SMOOTHLY AND RICHLY, AS A VOICE MIGHT",
+            "",
+            "ITS LATIN ROOTS JOIN HONEY WITH FLOWING"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/mellifluous"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "MELLIFLUOUS"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-29",
+    "now": "2026-10-29T16:00:00Z",
+    "label": "LACUNA",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-lacuna",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/NOUN",
+            "✨ LACUNA ✨",
+            "",
+            "A PLACE WHERE A PIECE OF THE WHOLE IS MISSING",
+            "",
+            "THE LATIN WORD COULD MEAN A PIT, GAP OR POOL"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/lacuna"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "LACUNA"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-30",
+    "now": "2026-10-30T16:00:00Z",
+    "label": "QUIDDITY",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-quiddity",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/NOUN",
+            "✨ QUIDDITY ✨",
+            "",
+            "THE ESSENCE THAT MAKES A THING WHAT IT IS",
+            "",
+            "IT CAN ALSO NAME A QUIBBLE OR A PERSONAL QUIRK"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/quiddity"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "QUIDDITY"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-31",
+    "now": "2026-10-31T16:00:00Z",
+    "label": "SYZYGY",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-syzygy",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/NOUN",
+            "✨ SYZYGY ✨",
+            "",
+            "THREE HEAVENLY BODIES IN AN ALMOST STRAIGHT LINE",
+            "",
+            "ITS GREEK ROOTS DESCRIBE BEING YOKED TOGETHER"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/syzygy"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "SYZYGY"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-01",
+    "now": "2026-11-01T16:00:00Z",
+    "label": "LILT",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Short definition-only variant.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-lilt",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/NOUN",
+            "✨ LILT ✨",
+            "",
+            "A LIVELY RHYTHM IN A VOICE, TUNE OR MOVEMENT"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/lilt"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "LILT"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-02",
+    "now": "2026-11-02T16:00:00Z",
+    "label": "AEON",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-aeon",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/NOUN",
+            "✨ AEON ✨",
+            "",
+            "A STRETCH OF TIME TOO VAST TO MEASURE EASILY",
+            "",
+            "A CHIEFLY BRITISH SPELLING OF EON"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/aeon"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "AEON"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-03",
+    "now": "2026-11-03T16:00:00Z",
+    "label": "TORQUE",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-torque",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/NOUN",
+            "✨ TORQUE ✨",
+            "",
+            "THE TURNING EFFECT OF A FORCE",
+            "",
+            "LATIN TORQUERE MEANS TO TWIST"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/torque"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "TORQUE"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-04",
+    "now": "2026-11-04T16:00:00Z",
+    "label": "GOSSAMER",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-gossamer",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/ADJ",
+            "✨ GOSSAMER ✨",
+            "",
+            "AS LIGHT AND DELICATE AS A FILM OF SPIDER SILK",
+            "",
+            "THE NOUN CAME FIRST: COBWEBS FLOATING IN THE AIR"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/gossamer"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "GOSSAMER"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-05",
+    "now": "2026-11-05T16:00:00Z",
+    "label": "OBDURATE",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-obdurate",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/ADJ",
+            "✨ OBDURATE ✨",
+            "",
+            "HARD TO PERSUADE AND UNWILLING TO SOFTEN",
+            "",
+            "IT SHARES A LATIN ROOT WITH DURABLE: HARD"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/obdurate"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "OBDURATE"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-06",
+    "now": "2026-11-06T16:00:00Z",
+    "label": "PENUMBRA",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Short definition-only variant.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-penumbra",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/NOUN",
+            "✨ PENUMBRA ✨",
+            "",
+            "THE PARTLY LIT REGION BESIDE A DEEPER SHADOW"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/penumbra"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "PENUMBRA"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-07",
+    "now": "2026-11-07T16:00:00Z",
+    "label": "ERSATZ",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-ersatz",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/ADJ",
+            "✨ ERSATZ ✨",
+            "",
+            "IMITATION, USUALLY WITH SOMETHING LOST",
+            "",
+            "BORROWED FROM A GERMAN WORD FOR A SUBSTITUTE"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/ersatz"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "ERSATZ"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-08",
+    "now": "2026-11-08T16:00:00Z",
+    "label": "TINTINNABULATION",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-tintinnabulation",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/NOUN",
+            "✨ TINTINNABULATION ✨",
+            "",
+            "THE SOUND OF BELLS, OR A JINGLE THAT RECALLS THEM",
+            "",
+            "ITS LATIN ANCESTOR IMITATES A BELL'S RING"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/tintinnabulation"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "TINTINNABULATION"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-09",
+    "now": "2026-11-09T16:00:00Z",
+    "label": "LIMERENCE",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-limerence",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/NOUN",
+            "✨ LIMERENCE ✨",
+            "",
+            "THE EUPHORIC INFATUATION OF EARLY ROMANCE",
+            "",
+            "PSYCHOLOGIST DOROTHY TENNOV INVENTED THE WORD"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/limerence"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "LIMERENCE"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-10",
+    "now": "2026-11-10T16:00:00Z",
+    "label": "EPHEMERAL",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-ephemeral",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/ADJ",
+            "✨ EPHEMERAL ✨",
+            "",
+            "HERE FOR ONLY A BRIEF WHILE",
+            "",
+            "ITS GREEK ANCESTOR MEANT LASTING A DAY"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/ephemeral"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "EPHEMERAL"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-11",
+    "now": "2026-11-11T16:00:00Z",
+    "label": "CERULEAN",
+    "provenance": "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.",
+    "note": "Synthetic preview date, not the dictionary publisher's official word-of-the-day schedule. Definition plus a sourced word-history hook.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-word-cerulean",
+          "kind": "word_of_day",
+          "lines": [
+            "WORD OF THE DAY/ADJ",
+            "✨ CERULEAN ✨",
+            "",
+            "BLUE IN THE WAY A CLEAR SKY IS BLUE",
+            "",
+            "FROM LATIN CAERULEUS, MEANING DARK BLUE"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.merriam-webster.com/dictionary/cerulean"
+          ],
+          "verification": "Checked 2026-10-13 against the official Merriam-Webster entry. The selected sense and any word-history note are original concise paraphrases; this card is not an exhaustive dictionary entry.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true,
+          "emphasis": "CERULEAN"
+        }
+      ]
+    },
+    "expected": "card"
+  }
+]

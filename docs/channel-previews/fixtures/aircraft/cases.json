@@ -1,0 +1,1016 @@
+[
+  {
+    "date": "2026-10-13",
+    "now": "2026-10-13T16:00:00Z",
+    "label": "Commercial jet / complete identity",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight; includes a synthetic normalized VRS cache result, not a live flight plan",
+    "note": "All available identity fields exercise the normal multipart layout; Top-level listedRoutes is a normalized cache fixture, outside the ADSB.lol raw payload; the actual enrichment code should append a LISTED route",
+    "input": {
+      "now": 1791907200000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0000",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "DEMO101",
+          "r": "N101DM",
+          "t": "A320",
+          "lat": 42.376655,
+          "lon": -71.06,
+          "seen_pos": 2,
+          "alt_baro": 32000,
+          "gs": 445,
+          "track": 90
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md",
+      "https://github.com/adsblol/vrs-standing-data"
+    ],
+    "listedRoutes": {
+      "DEMO101": {
+        "origin": "BOS",
+        "destination": "LAX",
+        "origin_latitude": 42.36294,
+        "origin_longitude": -71.00639,
+        "destination_latitude": 33.9425,
+        "destination_longitude": -118.4081
+      }
+    }
+  },
+  {
+    "date": "2026-10-14",
+    "now": "2026-10-14T16:00:00Z",
+    "label": "Private piston / low and slow",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight",
+    "note": "General aviation is eligible without an overhead projection; route enrichment deliberately omitted",
+    "input": {
+      "now": 1791993600000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0001",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "N202DM",
+          "r": "N202DM",
+          "t": "C172",
+          "lat": 42.38839,
+          "lon": -71.018769,
+          "seen_pos": 2,
+          "alt_baro": 1600,
+          "gs": 86,
+          "track": 45
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-10-15",
+    "now": "2026-10-15T16:00:00Z",
+    "label": "Helicopter / neighborhood height",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight",
+    "note": "Rotorcraft category A7 is retained; route enrichment deliberately omitted",
+    "input": {
+      "now": 1792080000000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0002",
+          "type": "adsb_icao",
+          "category": "A7",
+          "flight": "DEMO303",
+          "r": "N303DM",
+          "t": "R44",
+          "lat": 42.355318,
+          "lon": -70.970066,
+          "seen_pos": 2,
+          "alt_baro": 650,
+          "gs": 72,
+          "track": 180
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-10-16",
+    "now": "2026-10-16T16:00:00Z",
+    "label": "First-responder profile / supplied identity",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight",
+    "note": "Fictional medical-style callsign is source data; no mission inference is added to the card; route enrichment deliberately omitted",
+    "input": {
+      "now": 1792166400000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0003",
+          "type": "adsb_icao",
+          "category": "A7",
+          "flight": "MEDDEMO4",
+          "r": "N404DM",
+          "t": "H135",
+          "lat": 42.288783,
+          "lon": -70.982071,
+          "seen_pos": 2,
+          "alt_baro": 1800,
+          "gs": 121,
+          "track": 315
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-10-17",
+    "now": "2026-10-17T16:00:00Z",
+    "label": "Business jet / fast regional transit",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight; includes a synthetic normalized VRS cache result, not a live flight plan",
+    "note": "Private fixed-wing identity with a longer type code; Top-level listedRoutes is a normalized cache fixture, outside the ADSB.lol raw payload; the actual enrichment code should append a LISTED route",
+    "input": {
+      "now": 1792252800000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0004",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "DEMO505",
+          "r": "N505DM",
+          "t": "C56X",
+          "lat": 42.244544,
+          "lon": -71.081919,
+          "seen_pos": 2,
+          "alt_baro": 24000,
+          "gs": 392,
+          "track": 270
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md",
+      "https://github.com/adsblol/vrs-standing-data"
+    ],
+    "listedRoutes": {
+      "DEMO505": {
+        "origin": "BOS",
+        "destination": "JFK",
+        "origin_latitude": 42.36294,
+        "origin_longitude": -71.00639,
+        "destination_latitude": 40.6398,
+        "destination_longitude": -73.7789
+      }
+    }
+  },
+  {
+    "date": "2026-10-18",
+    "now": "2026-10-18T16:00:00Z",
+    "label": "Military transport profile",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight; includes a synthetic normalized VRS cache result, not a live flight plan",
+    "note": "Military flag is fixture metadata; the current card displays only supported fields; Top-level listedRoutes is a normalized cache fixture, outside the ADSB.lol raw payload; the actual enrichment code should append a LISTED route",
+    "input": {
+      "now": 1792339200000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0005",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "DEMORCH6",
+          "r": "DEMO06",
+          "t": "C130",
+          "lat": 42.278691,
+          "lon": -71.216739,
+          "seen_pos": 2,
+          "alt_baro": 13500,
+          "gs": 271,
+          "track": 135,
+          "dbFlags": 1
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md",
+      "https://github.com/adsblol/vrs-standing-data"
+    ],
+    "listedRoutes": {
+      "DEMORCH6": {
+        "origin": "BOS",
+        "destination": "LHR",
+        "origin_latitude": 42.36294,
+        "origin_longitude": -71.00639,
+        "destination_latitude": 51.47,
+        "destination_longitude": -0.4543
+      }
+    }
+  },
+  {
+    "date": "2026-10-19",
+    "now": "2026-10-19T16:00:00Z",
+    "label": "Glider / no speed field",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight",
+    "note": "Direction alone remains useful when speed is missing; route enrichment deliberately omitted",
+    "input": {
+      "now": 1792425600000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0006",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": null,
+          "r": "N707DM",
+          "t": "GLID",
+          "lat": 42.394417,
+          "lon": -71.280596,
+          "seen_pos": 2,
+          "alt_baro": 5100,
+          "gs": null,
+          "track": 225
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-10-20",
+    "now": "2026-10-20T16:00:00Z",
+    "label": "Ultralight / compact identity",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight",
+    "note": "Low reported altitude is valid airborne data; route enrichment deliberately omitted",
+    "input": {
+      "now": 1792512000000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0007",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": null,
+          "r": "N808DM",
+          "t": "ULAC",
+          "lat": 42.524102,
+          "lon": -71.193853,
+          "seen_pos": 2,
+          "alt_baro": 900,
+          "gs": 43,
+          "track": 0
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-10-21",
+    "now": "2026-10-21T16:00:00Z",
+    "label": "Balloon / zero ground speed",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight",
+    "note": "Zero is a valid speed, not a missing value; route enrichment deliberately omitted",
+    "input": {
+      "now": 1792598400000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0008",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "DEMO809",
+          "r": null,
+          "t": "BALL",
+          "lat": 42.568105,
+          "lon": -70.978964,
+          "seen_pos": 2,
+          "alt_baro": 2200,
+          "gs": 0,
+          "track": null
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-10-22",
+    "now": "2026-10-22T16:00:00Z",
+    "label": "Anonymous non-ICAO track",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight",
+    "note": "The ~ address prefix stays internal; the heading is NEARBY AIRCRAFT; route enrichment deliberately omitted",
+    "input": {
+      "now": 1792684800000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "~abc109",
+          "type": "tisb_other",
+          "category": "A3",
+          "flight": null,
+          "r": null,
+          "t": null,
+          "lat": 42.469271,
+          "lon": -70.768283,
+          "seen_pos": 2,
+          "alt_baro": 7600,
+          "gs": 155,
+          "track": 360
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-10-23",
+    "now": "2026-10-23T16:00:00Z",
+    "label": "Registration only",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight",
+    "note": "A registration can carry the identity without a callsign; route enrichment deliberately omitted",
+    "input": {
+      "now": 1792771200000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab000a",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": null,
+          "r": "G-DEMO",
+          "t": null,
+          "lat": 42.268358,
+          "lon": -70.721601,
+          "seen_pos": 2,
+          "alt_baro": 4100,
+          "gs": 138,
+          "track": 75
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-10-24",
+    "now": "2026-10-24T16:00:00Z",
+    "label": "Callsign only / sparse but valid",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight",
+    "note": "No fabricated altitude, route, or flight number is added; route enrichment deliberately omitted",
+    "input": {
+      "now": 1792857600000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab000b",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "DEMO1112",
+          "r": null,
+          "t": null,
+          "lat": 42.091598,
+          "lon": -70.90653,
+          "seen_pos": 2,
+          "alt_baro": null,
+          "gs": null,
+          "track": null,
+          "alt_geom": null
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-10-25",
+    "now": "2026-10-25T16:00:00Z",
+    "label": "Type only / no flight identity",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight",
+    "note": "TYPE becomes the source-backed identity anchor; route enrichment deliberately omitted",
+    "input": {
+      "now": 1792944000000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab000c",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": null,
+          "r": null,
+          "t": "B738",
+          "lat": 42.070775,
+          "lon": -71.233393,
+          "seen_pos": 2,
+          "alt_baro": 28000,
+          "gs": 420,
+          "track": 300
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-10-26",
+    "now": "2026-10-26T16:00:00Z",
+    "label": "Position and observation only",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight",
+    "note": "The existing adapter allows this reduced nearby-aircraft card; review whether it has enough interest; route enrichment deliberately omitted",
+    "input": {
+      "now": 1793030400000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab000d",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": null,
+          "r": null,
+          "t": null,
+          "lat": 42.248012,
+          "lon": -71.496122,
+          "seen_pos": 2,
+          "alt_baro": null,
+          "gs": null,
+          "track": null,
+          "alt_geom": null
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-10-27",
+    "now": "2026-10-27T16:00:00Z",
+    "label": "GNSS fallback after invalid barometric altitude",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight",
+    "note": "Out-of-range BARO is omitted and a valid GNSS altitude is labeled correctly; route enrichment deliberately omitted",
+    "input": {
+      "now": 1793116800000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab000e",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "DEMO1515",
+          "r": "N014DM",
+          "t": "C172",
+          "lat": 42.531187,
+          "lon": -71.499037,
+          "seen_pos": 2,
+          "alt_baro": -2000,
+          "gs": 164,
+          "track": 190,
+          "alt_geom": 9300
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-10-28",
+    "now": "2026-10-28T16:00:00Z",
+    "label": "Altitude absent / motion preserved",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight",
+    "note": "Optional altitude does not remove a fresh airborne track; route enrichment deliberately omitted",
+    "input": {
+      "now": 1793203200000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab000f",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "DEMO1616",
+          "r": "N015DM",
+          "t": "C172",
+          "lat": 42.737984,
+          "lon": -71.197926,
+          "seen_pos": 2,
+          "alt_baro": null,
+          "gs": 210,
+          "track": 15,
+          "alt_geom": null
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-10-29",
+    "now": "2026-10-29T16:00:00Z",
+    "label": "Invalid speed / compass survives",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight",
+    "note": "Negative speed is omitted; TRAVELING E remains; route enrichment deliberately omitted",
+    "input": {
+      "now": 1793289600000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0010",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "DEMO1717",
+          "r": "N016DM",
+          "t": "C172",
+          "lat": 42.712725,
+          "lon": -70.7597,
+          "seen_pos": 2,
+          "alt_baro": 7000,
+          "gs": -1,
+          "track": 90
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-10-30",
+    "now": "2026-10-30T16:00:00Z",
+    "label": "Invalid track / speed survives",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight",
+    "note": "Invalid heading is omitted without inventing a direction; route enrichment deliberately omitted",
+    "input": {
+      "now": 1793376000000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0011",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "DEMO1818",
+          "r": "N017DM",
+          "t": "C172",
+          "lat": 42.442721,
+          "lon": -70.472885,
+          "seen_pos": 2,
+          "alt_baro": 10000,
+          "gs": 200,
+          "track": 361
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-10-31",
+    "now": "2026-10-31T16:00:00Z",
+    "label": "Upper accepted speed boundary",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight; includes a synthetic normalized VRS cache result, not a live flight plan",
+    "note": "Intentional adapter-limit fixture, not an ordinary aircraft performance claim; Top-level listedRoutes is a normalized cache fixture, outside the ADSB.lol raw payload; the SFO-HNL pair should fail the actual local plausibility check",
+    "input": {
+      "now": 1793462400000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0012",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "DEMO1919",
+          "r": "N018DM",
+          "t": "C172",
+          "lat": 42.084759,
+          "lon": -70.551632,
+          "seen_pos": 2,
+          "alt_baro": 60000,
+          "gs": 1500,
+          "track": 270
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md",
+      "https://github.com/adsblol/vrs-standing-data"
+    ],
+    "listedRoutes": {
+      "DEMO1919": {
+        "origin": "SFO",
+        "destination": "HNL",
+        "origin_latitude": 37.619,
+        "origin_longitude": -122.375,
+        "destination_latitude": 21.3187,
+        "destination_longitude": -157.9224
+      }
+    }
+  },
+  {
+    "date": "2026-11-01",
+    "now": "2026-11-01T16:00:00Z",
+    "label": "Upper accepted altitude boundary",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight",
+    "note": "Intentional 100000 ft boundary makes altitude wrapping visible; route enrichment deliberately omitted",
+    "input": {
+      "now": 1793548800000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0013",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "DEMO2020",
+          "r": "N019DM",
+          "t": "BALL",
+          "lat": 41.872299,
+          "lon": -70.979587,
+          "seen_pos": 2,
+          "alt_baro": 100000,
+          "gs": 12,
+          "track": 35
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "now": "2026-11-02T16:00:00Z",
+    "label": "Negative reported altitude",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight",
+    "note": "Retains an accepted reported altitude; never calls it height above home; route enrichment deliberately omitted",
+    "input": {
+      "now": 1793635200000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0014",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "DEMO2121",
+          "r": "N020DM",
+          "t": "C172",
+          "lat": 41.963608,
+          "lon": -71.506336,
+          "seen_pos": 2,
+          "alt_baro": -1000,
+          "gs": 90,
+          "track": 165
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "now": "2026-11-03T16:00:00Z",
+    "label": "Last-position fallback",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight",
+    "note": "Fresh lastPosition is a legitimate source position; route enrichment deliberately omitted",
+    "input": {
+      "now": 1793721600000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0015",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "DEMO2222",
+          "r": "N021DM",
+          "t": "C172",
+          "lat": null,
+          "lon": null,
+          "seen_pos": null,
+          "alt_baro": 2300,
+          "gs": 106,
+          "track": 210,
+          "lastPosition": {
+            "lat": 42.4,
+            "lon": -71.0,
+            "seen_pos": 90
+          }
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-11-04",
+    "now": "2026-11-04T16:00:00Z",
+    "label": "Position at the freshness boundary",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight",
+    "note": "Exactly 180 seconds old is still accepted; OBSERVED remains three minutes earlier; route enrichment deliberately omitted",
+    "input": {
+      "now": 1793808000000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0016",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "DEMO2323",
+          "r": "N022DM",
+          "t": "C172",
+          "lat": 42.752042,
+          "lon": -71.614749,
+          "seen_pos": 180,
+          "alt_baro": 36000,
+          "gs": 480,
+          "track": 120
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "now": "2026-11-05T16:00:00Z",
+    "label": "Maximum identity lengths / continuation anchors",
+    "provenance": "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight",
+    "note": "Adapter-limit strings exercise identity and OBSERVED on every page; not real registration conventions; route enrichment deliberately omitted",
+    "input": {
+      "now": 1793894400000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0017",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "SYNTHETICFLT0123",
+          "r": "N123456789012345",
+          "t": "TESTTYPE",
+          "lat": 42.951177,
+          "lon": -71.045902,
+          "seen_pos": 2,
+          "alt_baro": 100000,
+          "gs": 1500,
+          "track": 315
+        }
+      ]
+    },
+    "expected": "card",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "now": "2026-11-06T16:00:00Z",
+    "label": "Too old / position age 181 seconds",
+    "provenance": "Synthetic ADSB.lol v2 boundary fixture for the existing production parser",
+    "note": "Position exceeds the freshness gate",
+    "input": {
+      "now": 1793980800000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0000",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "DEMO101",
+          "r": "N101DM",
+          "t": "A320",
+          "lat": 42.376655,
+          "lon": -71.06,
+          "seen_pos": 181,
+          "alt_baro": 32000,
+          "gs": 445,
+          "track": 90
+        }
+      ]
+    },
+    "expected": "empty",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "now": "2026-11-07T16:00:00Z",
+    "label": "Outside the search region",
+    "provenance": "Synthetic ADSB.lol v2 boundary fixture for the existing production parser",
+    "note": "Fifty nautical miles is beyond the forty-nautical-mile region",
+    "input": {
+      "now": 1794067200000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0000",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "DEMO101",
+          "r": "N101DM",
+          "t": "A320",
+          "lat": 42.354482,
+          "lon": -69.933063,
+          "seen_pos": 2,
+          "alt_baro": 32000,
+          "gs": 445,
+          "track": 90
+        }
+      ]
+    },
+    "expected": "empty",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "now": "2026-11-08T16:00:00Z",
+    "label": "Ground vehicle is excluded",
+    "provenance": "Synthetic ADSB.lol v2 boundary fixture for the existing production parser",
+    "note": "Ground emitter cannot become an aircraft card",
+    "input": {
+      "now": 1794153600000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0000",
+          "type": "adsb_icao_nt",
+          "category": "C1",
+          "flight": "DEMO101",
+          "r": "N101DM",
+          "t": "A320",
+          "lat": 42.376655,
+          "lon": -71.06,
+          "seen_pos": 2,
+          "alt_baro": "ground",
+          "gs": 445,
+          "track": 90
+        }
+      ]
+    },
+    "expected": "empty",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "now": "2026-11-09T16:00:00Z",
+    "label": "Invalid transponder identity",
+    "provenance": "Synthetic ADSB.lol v2 boundary fixture for the existing production parser",
+    "note": "Malformed identity is excluded rather than displayed as a flight number",
+    "input": {
+      "now": 1794240000000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "not-hex",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "DEMO101",
+          "r": "N101DM",
+          "t": "A320",
+          "lat": 42.376655,
+          "lon": -71.06,
+          "seen_pos": 2,
+          "alt_baro": 32000,
+          "gs": 445,
+          "track": 90
+        }
+      ]
+    },
+    "expected": "empty",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "now": "2026-11-10T16:00:00Z",
+    "label": "Provider clock too far in the future",
+    "provenance": "Synthetic ADSB.lol v2 boundary fixture for the existing production parser",
+    "note": "Provider time is sixteen seconds ahead, beyond the accepted fifteen-second tolerance",
+    "input": {
+      "now": 1794326416000,
+      "msg": "No error",
+      "ac": [
+        {
+          "hex": "ab0000",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "DEMO101",
+          "r": "N101DM",
+          "t": "A320",
+          "lat": 42.376655,
+          "lon": -71.06,
+          "seen_pos": 2,
+          "alt_baro": 32000,
+          "gs": 445,
+          "track": 90
+        }
+      ]
+    },
+    "expected": "error",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  },
+  {
+    "date": "2026-11-11",
+    "now": "2026-11-11T16:00:00Z",
+    "label": "Provider reports an error",
+    "provenance": "Synthetic ADSB.lol v2 boundary fixture for the existing production parser",
+    "note": "A provider error envelope is an error, not an empty sky",
+    "input": {
+      "now": 1794412800000,
+      "msg": "upstream unavailable",
+      "ac": [
+        {
+          "hex": "ab0000",
+          "type": "adsb_icao",
+          "category": "A3",
+          "flight": "DEMO101",
+          "r": "N101DM",
+          "t": "A320",
+          "lat": 42.376655,
+          "lon": -71.06,
+          "seen_pos": 2,
+          "alt_baro": 32000,
+          "gs": 445,
+          "track": 90
+        }
+      ]
+    },
+    "expected": "error",
+    "sourceUrls": [
+      "https://www.adsb.lol/docs/open-data/api/",
+      "https://github.com/wiedehopf/readsb/blob/dev/README-json.md"
+    ]
+  }
+]

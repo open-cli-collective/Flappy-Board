@@ -1,0 +1,965 @@
+[
+  {
+    "date": "2026-10-13",
+    "now": "2026-10-13T16:00:00Z",
+    "label": "A PLATFORM FOR TOMORROW",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-01",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "A PLATFORM FOR TOMORROW",
+            "",
+            "THE FICTIONAL TOWN OF BRAMBLE OPENS A MODEL STATION",
+            "NO TRACKS YET, BUT THE CLOCK IS READY"
+          ],
+          "eventDate": "1926-10-13",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-01"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-14",
+    "now": "2026-10-14T16:00:00Z",
+    "label": "WINNIE-THE-POOH IS PUBLISHED",
+    "provenance": "Real historical anniversary; exact date and display facts checked 2026-10-13 against linked institutional sources.",
+    "note": "Original factual display paraphrase in the current curated Pack schema. This isolated preview record has not been installed in production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-century-1926-pooh",
+          "kind": "century_history",
+          "lines": [
+            "A CENTURY AGO / 1926",
+            "WINNIE-THE-POOH",
+            "REACHES BOOKSHOPS",
+            "A.A. MILNE'S STORIES",
+            "E.H. SHEPARD'S DRAWINGS"
+          ],
+          "eventDate": "1926-10-14",
+          "sourceUrls": [
+            "https://www.hayfestival.com/news/blog.aspx?post=1812",
+            "https://my.surrey.ac.uk/events/2026-10-14-winnie-pooh-archive-visit",
+            "https://old-digitalcollections.nypl.org/items/e15bff60-426c-013f-7154-0242ac110003"
+          ],
+          "verification": "Checked 2026-10-13 against the linked institutional sources. Hay Festival's announcement with publisher Farshore explicitly dates first publication to October 14, 1926. The University of Surrey's Shepard archive independently marks the exact centenary. NYPL's physical-book catalogue verifies the author and illustrator. Publication of the book is distinguished from the character's earlier appearances.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-15",
+    "now": "2026-10-15T16:00:00Z",
+    "label": "THE ELECTRIC UMBRELLA",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-03",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "THE ELECTRIC UMBRELLA",
+            "",
+            "A MADE-UP EXHIBITION UNVEILS A LIGHT-UP CANOPY",
+            "RAIN IS OPTIONAL; BATTERIES ARE NOT"
+          ],
+          "eventDate": "1926-10-15",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-03"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-16",
+    "now": "2026-10-16T16:00:00Z",
+    "label": "A LETTER BY PNEUMATIC POST",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-04",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "A LETTER BY PNEUMATIC POST",
+            "",
+            "FICTIONAL CLERKS SEND A NOTE THROUGH A GLASS TUBE",
+            "IT REACHES THE NEXT DESK WITH A THUMP"
+          ],
+          "eventDate": "1926-10-16",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-04"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-17",
+    "now": "2026-10-17T16:00:00Z",
+    "label": "THE MIDNIGHT AIRSHIP",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-05",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "THE MIDNIGHT AIRSHIP",
+            "",
+            "AN IMAGINED POSTER PROMISES A NIGHT FLIGHT TO THE SEA",
+            "THE TICKET IS LARGER THAN THE LUGGAGE LABEL"
+          ],
+          "eventDate": "1926-10-17",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-05"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-18",
+    "now": "2026-10-18T16:00:00Z",
+    "label": "LUNCH FROM A MACHINE",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-06",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "LUNCH FROM A MACHINE",
+            "",
+            "A FICTIONAL AUTOMAT SERVES PIE BEHIND TINY DOORS",
+            "THE LAST SLICE HAS ITS OWN WINDOW"
+          ],
+          "eventDate": "1926-10-18",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-06"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-19",
+    "now": "2026-10-19T16:00:00Z",
+    "label": "THE PORTABLE PICTURE HOUSE",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-07",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "THE PORTABLE PICTURE HOUSE",
+            "",
+            "A MADE-UP SHOWMAN PACKS A PROJECTOR INTO TWO CASES",
+            "THE CINEMA ARRIVES BEFORE THE CHAIRS"
+          ],
+          "eventDate": "1926-10-19",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-07"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-20",
+    "now": "2026-10-20T16:00:00Z",
+    "label": "A TRAFFIC SIGNAL FOR BOATS",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-08",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "A TRAFFIC SIGNAL FOR BOATS",
+            "",
+            "AN IMAGINED CANAL TRIES RED AND GREEN LAMPS",
+            "THE DUCKS REMAIN UNIMPRESSED"
+          ],
+          "eventDate": "1926-10-20",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-08"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-21",
+    "now": "2026-10-21T16:00:00Z",
+    "label": "THE HOUSE OF SWITCHES",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-09",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "THE HOUSE OF SWITCHES",
+            "",
+            "A FICTIONAL DISPLAY HOME HAS A BUTTON IN EVERY ROOM",
+            "ONE OF THEM ONLY RINGS A BELL"
+          ],
+          "eventDate": "1926-10-21",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-09"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-22",
+    "now": "2026-10-22T16:00:00Z",
+    "label": "THE SILENT TYPEWRITER",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-10",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "THE SILENT TYPEWRITER",
+            "",
+            "A MADE-UP WORKSHOP WRAPS ITS MACHINE IN FELT",
+            "NOW THE RETURN BELL SEEMS VERY LOUD"
+          ],
+          "eventDate": "1926-10-22",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-10"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-23",
+    "now": "2026-10-23T16:00:00Z",
+    "label": "THE ROOFTOP WEATHER BUREAU",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-11",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "THE ROOFTOP WEATHER BUREAU",
+            "",
+            "FICTIONAL PUPILS POST A FORECAST ABOVE THEIR SCHOOL",
+            "THE CHALK IS NOT WATERPROOF"
+          ],
+          "eventDate": "1926-10-23",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-11"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-24",
+    "now": "2026-10-24T16:00:00Z",
+    "label": "A MOTORCAR FOR THE POSTMAN",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-12",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "A MOTORCAR FOR THE POSTMAN",
+            "",
+            "AN IMAGINED VILLAGE REPLACES ONE BICYCLE WITH A VAN",
+            "THE POSTMAN MISSES THE SHORTCUT"
+          ],
+          "eventDate": "1926-10-24",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-12"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-25",
+    "now": "2026-10-25T16:00:00Z",
+    "label": "THE WIRELESS DANCE",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-13",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "THE WIRELESS DANCE",
+            "",
+            "A FICTIONAL HALL RECEIVES MUSIC FROM ANOTHER TOWN",
+            "THE BAND TAKES A BREAK WITHOUT KNOWING"
+          ],
+          "eventDate": "1926-10-25",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-13"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-26",
+    "now": "2026-10-26T16:00:00Z",
+    "label": "A NEW KIND OF TICKET",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-14",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "A NEW KIND OF TICKET",
+            "",
+            "AN IMAGINED TRAM PRINTS ITS FARES ON NARROW ROLLS",
+            "ONE TICKET IS LONGER THAN THE JOURNEY"
+          ],
+          "eventDate": "1926-10-26",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-14"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-27",
+    "now": "2026-10-27T16:00:00Z",
+    "label": "THE MECHANICAL SHOP WINDOW",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-15",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "THE MECHANICAL SHOP WINDOW",
+            "",
+            "A MADE-UP TOY TRAIN CIRCLES A DISPLAY OF HATS",
+            "EVERY STOP IS MILLINERY"
+          ],
+          "eventDate": "1926-10-27",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-15"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-28",
+    "now": "2026-10-28T16:00:00Z",
+    "label": "BREAKFAST OF THE FUTURE",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-16",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "BREAKFAST OF THE FUTURE",
+            "",
+            "A FICTIONAL EXHIBIT TIMES TOAST WITH A SMALL MOTOR",
+            "THE FUTURE SMELLS SLIGHTLY BURNT"
+          ],
+          "eventDate": "1926-10-28",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-16"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-29",
+    "now": "2026-10-29T16:00:00Z",
+    "label": "A TELEPHONE IN THE LIFT",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-17",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "A TELEPHONE IN THE LIFT",
+            "",
+            "AN IMAGINED HOTEL INSTALLS A WALL TELEPHONE",
+            "THE CONVERSATION RISES THREE FLOORS"
+          ],
+          "eventDate": "1926-10-29",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-17"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-30",
+    "now": "2026-10-30T16:00:00Z",
+    "label": "THE FOLD-AWAY KITCHEN",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-18",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "THE FOLD-AWAY KITCHEN",
+            "",
+            "A FICTIONAL CATALOG OFFERS A KITCHEN IN A CUPBOARD",
+            "THE SALESMAN COOKS WITH THE DOORS OPEN"
+          ],
+          "eventDate": "1926-10-30",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-18"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-31",
+    "now": "2026-10-31T16:00:00Z",
+    "label": "HOUDINI'S LAST HALLOWEEN",
+    "provenance": "Real historical anniversary; exact date and display facts checked 2026-10-13 against linked institutional sources.",
+    "note": "Original factual display paraphrase in the current curated Pack schema. This isolated preview record has not been installed in production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-century-1926-houdini",
+          "kind": "century_history",
+          "lines": [
+            "A CENTURY AGO / 1926",
+            "HARRY HOUDINI DIES",
+            "ON HALLOWEEN, AGED 52",
+            "",
+            "THE ESCAPE ARTIST ALSO",
+            "EXPOSED FAKE MEDIUMS"
+          ],
+          "eventDate": "1926-10-31",
+          "sourceUrls": [
+            "https://www.loc.gov/resource/varshoud.hs051/",
+            "https://www.loc.gov/item/today-in-history/june-22/"
+          ],
+          "verification": "Checked 2026-10-13 against the linked institutional sources. Library of Congress catalogue metadata for contemporary obituary clippings gives October 31, 1926. Its historical essay verifies age 52 and his work exposing fraudulent mediums. The card avoids the simplified punch/appendicitis causal story and adds no supernatural claim.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-01",
+    "now": "2026-11-01T16:00:00Z",
+    "label": "THE GLASS RAILWAY MAP",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-20",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "THE GLASS RAILWAY MAP",
+            "",
+            "A MADE-UP STATION LIGHTS EACH STOP FROM BEHIND",
+            "THE NEXT TRAIN IS STILL LATE"
+          ],
+          "eventDate": "1926-11-01",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-20"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-02",
+    "now": "2026-11-02T16:00:00Z",
+    "label": "A CAMERA FOR THE BICYCLE",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-21",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "A CAMERA FOR THE BICYCLE",
+            "",
+            "A FICTIONAL BRACKET PUTS A CAMERA ON THE HANDLEBAR",
+            "THE FIRST ALBUM CONTAINS MANY LAMPPOSTS"
+          ],
+          "eventDate": "1926-11-02",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-21"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-03",
+    "now": "2026-11-03T16:00:00Z",
+    "label": "THE AUTOMATIC PAGE TURNER",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-22",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "THE AUTOMATIC PAGE TURNER",
+            "",
+            "AN IMAGINED MUSIC STAND USES A FOOT PEDAL",
+            "THE PIANIST LOSES A PAGE AND FINDS A RHYTHM"
+          ],
+          "eventDate": "1926-11-03",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-22"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-04",
+    "now": "2026-11-04T16:00:00Z",
+    "label": "A SUITCASE OF RECORDS",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-23",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "A SUITCASE OF RECORDS",
+            "",
+            "A FICTIONAL PORTABLE PLAYER ARRIVES IN ITS OWN CASE",
+            "THE PICNIC NOW NEEDS A NEEDLE"
+          ],
+          "eventDate": "1926-11-04",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-23"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-05",
+    "now": "2026-11-05T16:00:00Z",
+    "label": "THE VACUUM POSTBOX",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-24",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "THE VACUUM POSTBOX",
+            "",
+            "AN IMAGINED OFFICE SUCKS ENVELOPES INTO THE BASEMENT",
+            "THE SORTER REQUESTS A WARNING BELL"
+          ],
+          "eventDate": "1926-11-05",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-24"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-06",
+    "now": "2026-11-06T16:00:00Z",
+    "label": "A NIGHT MAP OF THE CITY",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-25",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "A NIGHT MAP OF THE CITY",
+            "",
+            "A MADE-UP EXHIBIT MARKS STREETLIGHTS WITH GOLD DOTS",
+            "THE RIVER IS THE ONLY DARK ROAD"
+          ],
+          "eventDate": "1926-11-06",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-25"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-07",
+    "now": "2026-11-07T16:00:00Z",
+    "label": "THE CLOCK IN EVERY ROOM",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-26",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "THE CLOCK IN EVERY ROOM",
+            "",
+            "A FICTIONAL HOUSE CONNECTS SIX CLOCKS TO ONE MOTOR",
+            "ONE POWER CUT MAKES THEM ALL AGREE"
+          ],
+          "eventDate": "1926-11-07",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-26"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-08",
+    "now": "2026-11-08T16:00:00Z",
+    "label": "A WINDOW THAT CHANGES COLOR",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-27",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "A WINDOW THAT CHANGES COLOR",
+            "",
+            "AN IMAGINED THEATER TRIES ROTATING GLASS PANELS",
+            "SUNSET CAN NOW HAPPEN TWICE"
+          ],
+          "eventDate": "1926-11-08",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-27"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-09",
+    "now": "2026-11-09T16:00:00Z",
+    "label": "THE DESK-SIZED AIRPORT",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-28",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "THE DESK-SIZED AIRPORT",
+            "",
+            "A MADE-UP MODEL SHOWS PLANES MOVED BY HIDDEN WIRES",
+            "THE CLOUDS ARE COTTON; THE QUEUE IS REAL"
+          ],
+          "eventDate": "1926-11-09",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-28"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-10",
+    "now": "2026-11-10T16:00:00Z",
+    "label": "A CHAIR WITH A READING LAMP",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+    "note": "Invented event and exact anniversary date, created only to exercise the current curated-pack adapter. This is a layout/editorial scenario, not a researched historical anniversary. ready=true exists only to pass fixture admission and must not be copied into production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-century_history-29",
+          "kind": "century_history",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "A CENTURY AGO / 1926",
+            "A CHAIR WITH A READING LAMP",
+            "",
+            "A FICTIONAL CATALOG ADDS LIGHT TO THE ARMREST",
+            "THE SWITCH IS WHERE YOUR BOOK WANTS TO BE"
+          ],
+          "eventDate": "1926-11-10",
+          "sourceUrls": [
+            "https://example.invalid/fixtures/century_history/preview-fiction-century_history-29"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-11",
+    "now": "2026-11-11T16:00:00Z",
+    "label": "ROADS GET A COMMON NUMBERING PLAN",
+    "provenance": "Real historical anniversary; exact date and display facts checked 2026-10-13 against linked institutional sources.",
+    "note": "Original factual display paraphrase in the current curated Pack schema. This isolated preview record has not been installed in production.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-century-1926-numbered-roads",
+          "kind": "century_history",
+          "lines": [
+            "A CENTURY AGO / 1926",
+            "U.S. HIGHWAY NUMBERS",
+            "WIN APPROVAL",
+            "",
+            "ONE ROUTE NUMBER",
+            "ACROSS STATE LINES"
+          ],
+          "eventDate": "1926-11-11",
+          "sourceUrls": [
+            "https://www.fhwa.dot.gov/candc/timeline.cfm",
+            "https://www.fhwa.dot.gov/infrastructure/not4f.cfm"
+          ],
+          "verification": "Checked 2026-10-13 against the linked institutional sources. FHWA dates AASHO approval of the U.S. numbered-highway plan to November 11, 1926, followed by implementation by the states. Its historical chapter explains the continuous-number purpose. The card describes approval of a numbering system, not construction or opening of every road that day.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  }
+]

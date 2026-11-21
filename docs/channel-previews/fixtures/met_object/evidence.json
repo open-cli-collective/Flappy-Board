@@ -1,0 +1,58 @@
+{
+  "apiProbe": {
+    "date": "2026-10-13",
+    "url": "https://collectionapi.metmuseum.org/public/collection/v1/search?hasImages=true&q=clock",
+    "result": "HTTP 410; no API payload saved or represented as current adapter input."
+  },
+  "officialCatalogueEvidence": [
+    {
+      "objectId": "207038",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/207038",
+      "checked": "2026-10-13",
+      "method": "Official catalogue page read through browser search tool",
+      "factsParaphrased": "Catalogue confirms circa 1760-70, British, gilt bronze and brilliants; spring propulsion, bobbing pairs of horses and steering by the lead pair. No maker is asserted.",
+      "displayTitle": "A CHARIOT THAT WALKS"
+    },
+    {
+      "objectId": "196403",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/196403",
+      "checked": "2026-10-13",
+      "method": "Official catalogue page read through browser search tool",
+      "factsParaphrased": "Catalogue confirms an eagle-form automaton clock, German/Augsburg, circa 1630; gilded brass case, ebony and ebony veneer on fruitwood, brass and iron movement. No movement claim beyond classification is added.",
+      "displayTitle": "AN EAGLE WITH CLOCKWORK"
+    },
+    {
+      "objectId": "923639",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/923639",
+      "checked": "2026-10-13",
+      "method": "Official catalogue page read through browser search tool",
+      "factsParaphrased": "Catalogue confirms 1462, copper alloy, German or Italian, front star map and reverse angel. Attributing the inscribed maker John to Regiomontanus remains qualified. Height with ring is 13.5 cm, supporting the original compact-size headline.",
+      "displayTitle": "A POCKET-SIZED SKY"
+    },
+    {
+      "objectId": "207039",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/207039",
+      "checked": "2026-10-13",
+      "method": "Official catalogue page read through browser search tool",
+      "factsParaphrased": "Catalogue confirms James Cox, British/London, 1766, jewelled chariot with clock, spring and fusee propulsion, and missing birds on spiral springs. The European depiction of a Chinese attendant is not presented as a Chinese-made object.",
+      "displayTitle": "A TINY GRAND ENTRANCE"
+    },
+    {
+      "objectId": "451699",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/451699",
+      "checked": "2026-10-13",
+      "method": "Official catalogue page read through browser search tool",
+      "factsParaphrased": "Catalogue confirms maker, dated 1065 AH/1654-55 CE, brass and steel, attribution to Mashhad, and the explicit distinction between time-telling and precise astronomical observation at this size.",
+      "displayTitle": "TIME WRITTEN IN BRASS"
+    },
+    {
+      "objectId": "566713",
+      "sourceUrl": "https://www.metmuseum.org/art/collection/search/566713",
+      "checked": "2026-10-13",
+      "method": "Official catalogue page read through browser search tool",
+      "factsParaphrased": "Catalogue confirms Egypt, Third Intermediate Period, circa 945-664 BCE, boxwood, missing arm and an axle/string mechanism that raised both arms. Original title describes a nude woman; this paraphrase does not invent an identity or purpose.",
+      "displayTitle": "A STRING-POWERED FIGURE"
+    }
+  ],
+  "syntheticRecords": 21
+}

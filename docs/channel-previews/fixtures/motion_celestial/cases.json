@@ -1,0 +1,1024 @@
+[
+  {
+    "date": "2026-10-13",
+    "now": "2026-10-13T16:00:00Z",
+    "label": "Two separate paths since midnight",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. Distances are illustrative arithmetic from explicit assumed speeds, not orbital-model results. Earth’s solar path and the latitude’s rotation arc remain separate and must never be added into an absolute distance through space.",
+    "input": {
+      "schema": "proposed.local.motion_paths.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "anchorUtc": "2026-10-13T04:00:00Z",
+      "elapsedSeconds": 43200,
+      "assumedOrbitalSpeedKmPerSecond": 29.8,
+      "assumedEquatorialRotationSpeedKmPerSecond": 0.4651,
+      "derivedIllustrativeOrbitalPathKm": 1287360.0,
+      "derivedIllustrativeLatitudeRotationArcKm": 14846.735890307478,
+      "combineDistances": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "YOU ARE MOVING",
+      "SINCE MIDNIGHT",
+      "EARTH AROUND THE SUN",
+      "~800,000 MI",
+      "YOUR ROTATION ARC",
+      "~9,200 MI"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-10-14",
+    "now": "2026-10-14T16:00:00Z",
+    "label": "Two separate paths since midnight",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. Distances are illustrative arithmetic from explicit assumed speeds, not orbital-model results. Earth’s solar path and the latitude’s rotation arc remain separate and must never be added into an absolute distance through space.",
+    "input": {
+      "schema": "proposed.local.motion_paths.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "anchorUtc": "2026-10-14T04:00:00Z",
+      "elapsedSeconds": 43200,
+      "assumedOrbitalSpeedKmPerSecond": 29.81,
+      "assumedEquatorialRotationSpeedKmPerSecond": 0.4651,
+      "derivedIllustrativeOrbitalPathKm": 1287792.0,
+      "derivedIllustrativeLatitudeRotationArcKm": 14846.735890307478,
+      "combineDistances": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "YOU ARE MOVING",
+      "SINCE MIDNIGHT",
+      "EARTH AROUND THE SUN",
+      "~800,000 MI",
+      "YOUR ROTATION ARC",
+      "~9,200 MI"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-10-15",
+    "now": "2026-10-15T16:00:00Z",
+    "label": "Two separate paths since midnight",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. Distances are illustrative arithmetic from explicit assumed speeds, not orbital-model results. Earth’s solar path and the latitude’s rotation arc remain separate and must never be added into an absolute distance through space.",
+    "input": {
+      "schema": "proposed.local.motion_paths.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "anchorUtc": "2026-10-15T04:00:00Z",
+      "elapsedSeconds": 43200,
+      "assumedOrbitalSpeedKmPerSecond": 29.82,
+      "assumedEquatorialRotationSpeedKmPerSecond": 0.4651,
+      "derivedIllustrativeOrbitalPathKm": 1288224.0,
+      "derivedIllustrativeLatitudeRotationArcKm": 14846.735890307478,
+      "combineDistances": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "YOU ARE MOVING",
+      "SINCE MIDNIGHT",
+      "EARTH AROUND THE SUN",
+      "~800,000 MI",
+      "YOUR ROTATION ARC",
+      "~9,200 MI"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-10-16",
+    "now": "2026-10-16T16:00:00Z",
+    "label": "Two separate paths since midnight",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. Distances are illustrative arithmetic from explicit assumed speeds, not orbital-model results. Earth’s solar path and the latitude’s rotation arc remain separate and must never be added into an absolute distance through space.",
+    "input": {
+      "schema": "proposed.local.motion_paths.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "anchorUtc": "2026-10-16T04:00:00Z",
+      "elapsedSeconds": 43200,
+      "assumedOrbitalSpeedKmPerSecond": 29.83,
+      "assumedEquatorialRotationSpeedKmPerSecond": 0.4651,
+      "derivedIllustrativeOrbitalPathKm": 1288656.0,
+      "derivedIllustrativeLatitudeRotationArcKm": 14846.735890307478,
+      "combineDistances": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "YOU ARE MOVING",
+      "SINCE MIDNIGHT",
+      "EARTH AROUND THE SUN",
+      "~801,000 MI",
+      "YOUR ROTATION ARC",
+      "~9,200 MI"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-10-17",
+    "now": "2026-10-17T16:00:00Z",
+    "label": "Two separate paths since midnight",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. Distances are illustrative arithmetic from explicit assumed speeds, not orbital-model results. Earth’s solar path and the latitude’s rotation arc remain separate and must never be added into an absolute distance through space.",
+    "input": {
+      "schema": "proposed.local.motion_paths.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "anchorUtc": "2026-10-17T04:00:00Z",
+      "elapsedSeconds": 43200,
+      "assumedOrbitalSpeedKmPerSecond": 29.84,
+      "assumedEquatorialRotationSpeedKmPerSecond": 0.4651,
+      "derivedIllustrativeOrbitalPathKm": 1289088.0,
+      "derivedIllustrativeLatitudeRotationArcKm": 14846.735890307478,
+      "combineDistances": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "YOU ARE MOVING",
+      "SINCE MIDNIGHT",
+      "EARTH AROUND THE SUN",
+      "~801,000 MI",
+      "YOUR ROTATION ARC",
+      "~9,200 MI"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-10-18",
+    "now": "2026-10-18T16:00:00Z",
+    "label": "Two separate paths since midnight",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. Distances are illustrative arithmetic from explicit assumed speeds, not orbital-model results. Earth’s solar path and the latitude’s rotation arc remain separate and must never be added into an absolute distance through space.",
+    "input": {
+      "schema": "proposed.local.motion_paths.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "anchorUtc": "2026-10-18T04:00:00Z",
+      "elapsedSeconds": 43200,
+      "assumedOrbitalSpeedKmPerSecond": 29.85,
+      "assumedEquatorialRotationSpeedKmPerSecond": 0.4651,
+      "derivedIllustrativeOrbitalPathKm": 1289520.0,
+      "derivedIllustrativeLatitudeRotationArcKm": 14846.735890307478,
+      "combineDistances": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "YOU ARE MOVING",
+      "SINCE MIDNIGHT",
+      "EARTH AROUND THE SUN",
+      "~801,000 MI",
+      "YOUR ROTATION ARC",
+      "~9,200 MI"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-10-19",
+    "now": "2026-10-19T16:00:00Z",
+    "label": "Two separate paths since midnight",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. Distances are illustrative arithmetic from explicit assumed speeds, not orbital-model results. Earth’s solar path and the latitude’s rotation arc remain separate and must never be added into an absolute distance through space.",
+    "input": {
+      "schema": "proposed.local.motion_paths.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "anchorUtc": "2026-10-19T04:00:00Z",
+      "elapsedSeconds": 43200,
+      "assumedOrbitalSpeedKmPerSecond": 29.86,
+      "assumedEquatorialRotationSpeedKmPerSecond": 0.4651,
+      "derivedIllustrativeOrbitalPathKm": 1289952.0,
+      "derivedIllustrativeLatitudeRotationArcKm": 14846.735890307478,
+      "combineDistances": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "YOU ARE MOVING",
+      "SINCE MIDNIGHT",
+      "EARTH AROUND THE SUN",
+      "~802,000 MI",
+      "YOUR ROTATION ARC",
+      "~9,200 MI"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-10-20",
+    "now": "2026-10-20T16:00:00Z",
+    "label": "Two separate paths since midnight",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. Distances are illustrative arithmetic from explicit assumed speeds, not orbital-model results. Earth’s solar path and the latitude’s rotation arc remain separate and must never be added into an absolute distance through space.",
+    "input": {
+      "schema": "proposed.local.motion_paths.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "anchorUtc": "2026-10-20T04:00:00Z",
+      "elapsedSeconds": 43200,
+      "assumedOrbitalSpeedKmPerSecond": 29.87,
+      "assumedEquatorialRotationSpeedKmPerSecond": 0.4651,
+      "derivedIllustrativeOrbitalPathKm": 1290384.0,
+      "derivedIllustrativeLatitudeRotationArcKm": 14846.735890307478,
+      "combineDistances": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "YOU ARE MOVING",
+      "SINCE MIDNIGHT",
+      "EARTH AROUND THE SUN",
+      "~802,000 MI",
+      "YOUR ROTATION ARC",
+      "~9,200 MI"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-10-21",
+    "now": "2026-10-21T16:00:00Z",
+    "label": "Two separate paths since midnight",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. Distances are illustrative arithmetic from explicit assumed speeds, not orbital-model results. Earth’s solar path and the latitude’s rotation arc remain separate and must never be added into an absolute distance through space.",
+    "input": {
+      "schema": "proposed.local.motion_paths.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "anchorUtc": "2026-10-21T04:00:00Z",
+      "elapsedSeconds": 43200,
+      "assumedOrbitalSpeedKmPerSecond": 29.88,
+      "assumedEquatorialRotationSpeedKmPerSecond": 0.4651,
+      "derivedIllustrativeOrbitalPathKm": 1290816.0,
+      "derivedIllustrativeLatitudeRotationArcKm": 14846.735890307478,
+      "combineDistances": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "YOU ARE MOVING",
+      "SINCE MIDNIGHT",
+      "EARTH AROUND THE SUN",
+      "~802,000 MI",
+      "YOUR ROTATION ARC",
+      "~9,200 MI"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-10-22",
+    "now": "2026-10-22T16:00:00Z",
+    "label": "Two separate paths since midnight",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. Distances are illustrative arithmetic from explicit assumed speeds, not orbital-model results. Earth’s solar path and the latitude’s rotation arc remain separate and must never be added into an absolute distance through space.",
+    "input": {
+      "schema": "proposed.local.motion_paths.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "anchorUtc": "2026-10-22T04:00:00Z",
+      "elapsedSeconds": 43200,
+      "assumedOrbitalSpeedKmPerSecond": 29.89,
+      "assumedEquatorialRotationSpeedKmPerSecond": 0.4651,
+      "derivedIllustrativeOrbitalPathKm": 1291248.0,
+      "derivedIllustrativeLatitudeRotationArcKm": 14846.735890307478,
+      "combineDistances": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "YOU ARE MOVING",
+      "SINCE MIDNIGHT",
+      "EARTH AROUND THE SUN",
+      "~802,000 MI",
+      "YOUR ROTATION ARC",
+      "~9,200 MI"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-10-23",
+    "now": "2026-10-23T16:00:00Z",
+    "label": "Two separate paths since midnight",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. Distances are illustrative arithmetic from explicit assumed speeds, not orbital-model results. Earth’s solar path and the latitude’s rotation arc remain separate and must never be added into an absolute distance through space.",
+    "input": {
+      "schema": "proposed.local.motion_paths.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "anchorUtc": "2026-10-23T04:00:00Z",
+      "elapsedSeconds": 43200,
+      "assumedOrbitalSpeedKmPerSecond": 29.9,
+      "assumedEquatorialRotationSpeedKmPerSecond": 0.4651,
+      "derivedIllustrativeOrbitalPathKm": 1291680.0,
+      "derivedIllustrativeLatitudeRotationArcKm": 14846.735890307478,
+      "combineDistances": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "YOU ARE MOVING",
+      "SINCE MIDNIGHT",
+      "EARTH AROUND THE SUN",
+      "~803,000 MI",
+      "YOUR ROTATION ARC",
+      "~9,200 MI"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-10-24",
+    "now": "2026-10-24T16:00:00Z",
+    "label": "Two separate paths since midnight",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. Distances are illustrative arithmetic from explicit assumed speeds, not orbital-model results. Earth’s solar path and the latitude’s rotation arc remain separate and must never be added into an absolute distance through space.",
+    "input": {
+      "schema": "proposed.local.motion_paths.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "anchorUtc": "2026-10-24T04:00:00Z",
+      "elapsedSeconds": 43200,
+      "assumedOrbitalSpeedKmPerSecond": 29.91,
+      "assumedEquatorialRotationSpeedKmPerSecond": 0.4651,
+      "derivedIllustrativeOrbitalPathKm": 1292112.0,
+      "derivedIllustrativeLatitudeRotationArcKm": 14846.735890307478,
+      "combineDistances": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "YOU ARE MOVING",
+      "SINCE MIDNIGHT",
+      "EARTH AROUND THE SUN",
+      "~803,000 MI",
+      "YOUR ROTATION ARC",
+      "~9,200 MI"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-10-25",
+    "now": "2026-10-25T16:00:00Z",
+    "label": "Two separate paths since midnight",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. Distances are illustrative arithmetic from explicit assumed speeds, not orbital-model results. Earth’s solar path and the latitude’s rotation arc remain separate and must never be added into an absolute distance through space.",
+    "input": {
+      "schema": "proposed.local.motion_paths.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "anchorUtc": "2026-10-25T04:00:00Z",
+      "elapsedSeconds": 43200,
+      "assumedOrbitalSpeedKmPerSecond": 29.92,
+      "assumedEquatorialRotationSpeedKmPerSecond": 0.4651,
+      "derivedIllustrativeOrbitalPathKm": 1292544.0,
+      "derivedIllustrativeLatitudeRotationArcKm": 14846.735890307478,
+      "combineDistances": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "YOU ARE MOVING",
+      "SINCE MIDNIGHT",
+      "EARTH AROUND THE SUN",
+      "~803,000 MI",
+      "YOUR ROTATION ARC",
+      "~9,200 MI"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-10-26",
+    "now": "2026-10-26T16:00:00Z",
+    "label": "Two separate paths since midnight",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. Distances are illustrative arithmetic from explicit assumed speeds, not orbital-model results. Earth’s solar path and the latitude’s rotation arc remain separate and must never be added into an absolute distance through space.",
+    "input": {
+      "schema": "proposed.local.motion_paths.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "anchorUtc": "2026-10-26T04:00:00Z",
+      "elapsedSeconds": 43200,
+      "assumedOrbitalSpeedKmPerSecond": 29.93,
+      "assumedEquatorialRotationSpeedKmPerSecond": 0.4651,
+      "derivedIllustrativeOrbitalPathKm": 1292976.0,
+      "derivedIllustrativeLatitudeRotationArcKm": 14846.735890307478,
+      "combineDistances": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "YOU ARE MOVING",
+      "SINCE MIDNIGHT",
+      "EARTH AROUND THE SUN",
+      "~803,000 MI",
+      "YOUR ROTATION ARC",
+      "~9,200 MI"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-10-27",
+    "now": "2026-10-27T16:00:00Z",
+    "label": "Two separate paths since midnight",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. Distances are illustrative arithmetic from explicit assumed speeds, not orbital-model results. Earth’s solar path and the latitude’s rotation arc remain separate and must never be added into an absolute distance through space.",
+    "input": {
+      "schema": "proposed.local.motion_paths.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "anchorUtc": "2026-10-27T04:00:00Z",
+      "elapsedSeconds": 43200,
+      "assumedOrbitalSpeedKmPerSecond": 29.94,
+      "assumedEquatorialRotationSpeedKmPerSecond": 0.4651,
+      "derivedIllustrativeOrbitalPathKm": 1293408.0,
+      "derivedIllustrativeLatitudeRotationArcKm": 14846.735890307478,
+      "combineDistances": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "YOU ARE MOVING",
+      "SINCE MIDNIGHT",
+      "EARTH AROUND THE SUN",
+      "~804,000 MI",
+      "YOUR ROTATION ARC",
+      "~9,200 MI"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-10-28",
+    "now": "2026-10-28T16:00:00Z",
+    "label": "Vega meridian-crossing copy",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. The named star is real, but this crossing time and state are authored hypothetical values. No catalog position or astronomy engine was used. Daytime/below-horizon labels prevent a viewing invitation; a meridian crossing does not promise visibility.",
+    "input": {
+      "schema": "proposed.local.celestial_clock.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "proposedCatalog": "Bundled bright-star catalog; not implemented",
+      "starName": "VEGA",
+      "assumedMeridianCrossingUtc": "2026-10-28T22:37:00Z",
+      "assumedDaytime": false,
+      "assumedAboveHorizon": true,
+      "visibilityClaim": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "THE CELESTIAL CLOCK",
+      "VEGA",
+      "CROSSES YOUR MERIDIAN",
+      "AT 18:37",
+      "A GEOMETRIC CROSSING"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-10-29",
+    "now": "2026-10-29T16:00:00Z",
+    "label": "Deneb meridian-crossing copy",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. The named star is real, but this crossing time and state are authored hypothetical values. No catalog position or astronomy engine was used. Daytime/below-horizon labels prevent a viewing invitation; a meridian crossing does not promise visibility.",
+    "input": {
+      "schema": "proposed.local.celestial_clock.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "proposedCatalog": "Bundled bright-star catalog; not implemented",
+      "starName": "DENEB",
+      "assumedMeridianCrossingUtc": "2026-10-29T21:50:00Z",
+      "assumedDaytime": true,
+      "assumedAboveHorizon": true,
+      "visibilityClaim": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "THE CELESTIAL CLOCK",
+      "DENEB",
+      "CROSSES YOUR MERIDIAN",
+      "AT 17:50",
+      "DAYTIME GEOMETRY"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-10-30",
+    "now": "2026-10-30T16:00:00Z",
+    "label": "Altair meridian-crossing copy",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. The named star is real, but this crossing time and state are authored hypothetical values. No catalog position or astronomy engine was used. Daytime/below-horizon labels prevent a viewing invitation; a meridian crossing does not promise visibility.",
+    "input": {
+      "schema": "proposed.local.celestial_clock.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "proposedCatalog": "Bundled bright-star catalog; not implemented",
+      "starName": "ALTAIR",
+      "assumedMeridianCrossingUtc": "2026-10-30T21:03:00Z",
+      "assumedDaytime": true,
+      "assumedAboveHorizon": true,
+      "visibilityClaim": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "THE CELESTIAL CLOCK",
+      "ALTAIR",
+      "CROSSES YOUR MERIDIAN",
+      "AT 17:03",
+      "DAYTIME GEOMETRY"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-10-31",
+    "now": "2026-10-31T16:00:00Z",
+    "label": "Sirius meridian-crossing copy",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. The named star is real, but this crossing time and state are authored hypothetical values. No catalog position or astronomy engine was used. Daytime/below-horizon labels prevent a viewing invitation; a meridian crossing does not promise visibility.",
+    "input": {
+      "schema": "proposed.local.celestial_clock.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "proposedCatalog": "Bundled bright-star catalog; not implemented",
+      "starName": "SIRIUS",
+      "assumedMeridianCrossingUtc": "2026-10-31T20:16:00Z",
+      "assumedDaytime": true,
+      "assumedAboveHorizon": true,
+      "visibilityClaim": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "THE CELESTIAL CLOCK",
+      "SIRIUS",
+      "CROSSES YOUR MERIDIAN",
+      "AT 16:16",
+      "DAYTIME GEOMETRY"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-11-01",
+    "now": "2026-11-01T16:00:00Z",
+    "label": "Midnight anchor across the clock change",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. Distances are illustrative arithmetic from explicit assumed speeds, not orbital-model results. Earth’s solar path and the latitude’s rotation arc remain separate and must never be added into an absolute distance through space. On this actual civil-clock transition day, elapsed UTC time since local midnight differs from the displayed clock hour; the two path quantities use elapsed seconds.",
+    "input": {
+      "schema": "proposed.local.motion_paths.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "anchorUtc": "2026-11-01T04:00:00Z",
+      "elapsedSeconds": 43200,
+      "assumedOrbitalSpeedKmPerSecond": 29.99,
+      "assumedEquatorialRotationSpeedKmPerSecond": 0.4651,
+      "derivedIllustrativeOrbitalPathKm": 1295568.0,
+      "derivedIllustrativeLatitudeRotationArcKm": 14846.735890307478,
+      "combineDistances": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "YOU ARE MOVING",
+      "SINCE MIDNIGHT",
+      "EARTH AROUND THE SUN",
+      "~805,000 MI",
+      "YOUR ROTATION ARC",
+      "~9,200 MI"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-11-02",
+    "now": "2026-11-02T16:00:00Z",
+    "label": "Aldebaran meridian-crossing copy",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. The named star is real, but this crossing time and state are authored hypothetical values. No catalog position or astronomy engine was used. Daytime/below-horizon labels prevent a viewing invitation; a meridian crossing does not promise visibility.",
+    "input": {
+      "schema": "proposed.local.celestial_clock.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "proposedCatalog": "Bundled bright-star catalog; not implemented",
+      "starName": "ALDEBARAN",
+      "assumedMeridianCrossingUtc": "2026-11-02T19:42:00Z",
+      "assumedDaytime": true,
+      "assumedAboveHorizon": true,
+      "visibilityClaim": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "THE CELESTIAL CLOCK",
+      "ALDEBARAN",
+      "CROSSES YOUR MERIDIAN",
+      "AT 14:42",
+      "DAYTIME GEOMETRY"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-11-03",
+    "now": "2026-11-03T16:00:00Z",
+    "label": "Rigil Kentaurus meridian-crossing copy",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. The named star is real, but this crossing time and state are authored hypothetical values. No catalog position or astronomy engine was used. Daytime/below-horizon labels prevent a viewing invitation; a meridian crossing does not promise visibility.",
+    "input": {
+      "schema": "proposed.local.celestial_clock.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "proposedCatalog": "Bundled bright-star catalog; not implemented",
+      "starName": "RIGIL KENTAURUS",
+      "assumedMeridianCrossingUtc": "2026-11-03T18:55:00Z",
+      "assumedDaytime": true,
+      "assumedAboveHorizon": false,
+      "visibilityClaim": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "THE CELESTIAL CLOCK",
+      "RIGIL KENTAURUS",
+      "CROSSES YOUR MERIDIAN",
+      "AT 13:55",
+      "BELOW THE HORIZON"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-11-04",
+    "now": "2026-11-04T16:00:00Z",
+    "label": "Fomalhaut meridian-crossing copy",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. The named star is real, but this crossing time and state are authored hypothetical values. No catalog position or astronomy engine was used. Daytime/below-horizon labels prevent a viewing invitation; a meridian crossing does not promise visibility.",
+    "input": {
+      "schema": "proposed.local.celestial_clock.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "proposedCatalog": "Bundled bright-star catalog; not implemented",
+      "starName": "FOMALHAUT",
+      "assumedMeridianCrossingUtc": "2026-11-04T18:08:00Z",
+      "assumedDaytime": true,
+      "assumedAboveHorizon": true,
+      "visibilityClaim": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "THE CELESTIAL CLOCK",
+      "FOMALHAUT",
+      "CROSSES YOUR MERIDIAN",
+      "AT 13:08",
+      "DAYTIME GEOMETRY"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-11-05",
+    "now": "2026-11-05T16:00:00Z",
+    "label": "Pollux meridian-crossing copy",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. The named star is real, but this crossing time and state are authored hypothetical values. No catalog position or astronomy engine was used. Daytime/below-horizon labels prevent a viewing invitation; a meridian crossing does not promise visibility.",
+    "input": {
+      "schema": "proposed.local.celestial_clock.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "proposedCatalog": "Bundled bright-star catalog; not implemented",
+      "starName": "POLLUX",
+      "assumedMeridianCrossingUtc": "2026-11-05T17:21:00Z",
+      "assumedDaytime": true,
+      "assumedAboveHorizon": true,
+      "visibilityClaim": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "THE CELESTIAL CLOCK",
+      "POLLUX",
+      "CROSSES YOUR MERIDIAN",
+      "AT 12:21",
+      "DAYTIME GEOMETRY"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-11-06",
+    "now": "2026-11-06T16:00:00Z",
+    "label": "Capella meridian-crossing copy",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. The named star is real, but this crossing time and state are authored hypothetical values. No catalog position or astronomy engine was used. Daytime/below-horizon labels prevent a viewing invitation; a meridian crossing does not promise visibility.",
+    "input": {
+      "schema": "proposed.local.celestial_clock.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "proposedCatalog": "Bundled bright-star catalog; not implemented",
+      "starName": "CAPELLA",
+      "assumedMeridianCrossingUtc": "2026-11-06T16:34:00Z",
+      "assumedDaytime": true,
+      "assumedAboveHorizon": true,
+      "visibilityClaim": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "THE CELESTIAL CLOCK",
+      "CAPELLA",
+      "CROSSES YOUR MERIDIAN",
+      "AT 11:34",
+      "DAYTIME GEOMETRY"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-11-07",
+    "now": "2026-11-07T16:00:00Z",
+    "label": "Optional lunar-motion extension",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. Optional authored extension beyond the baseline spec. Approximate distance comes only from the explicit hypothetical 1.02 km/s input and elapsed time; it is not a computed lunar ephemeris or a new implemented feature.",
+    "input": {
+      "schema": "proposed.local.celestial_clock.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "proposedExtension": "Moon motion, outside the baseline two-path concept",
+      "anchorUtc": "2026-11-07T05:00:00Z",
+      "elapsedSeconds": 39600,
+      "assumedLunarOrbitalSpeedKmPerSecond": 1.02,
+      "derivedIllustrativeLunarPathKm": 40392.0
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "THE MOON IN MOTION",
+      "AROUND THE EARTH",
+      "ABOUT 1 KM / SECOND",
+      "",
+      "SINCE MIDNIGHT",
+      "~25,000 MI ALONG ORBIT"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-11-08",
+    "now": "2026-11-08T16:00:00Z",
+    "label": "Alpha Centauri meridian-crossing copy",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. The named star is real, but this crossing time and state are authored hypothetical values. No catalog position or astronomy engine was used. Daytime/below-horizon labels prevent a viewing invitation; a meridian crossing does not promise visibility.",
+    "input": {
+      "schema": "proposed.local.celestial_clock.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "proposedCatalog": "Bundled bright-star catalog; not implemented",
+      "starName": "ALPHA CENTAURI",
+      "assumedMeridianCrossingUtc": "2026-11-08T15:00:00Z",
+      "assumedDaytime": true,
+      "assumedAboveHorizon": false,
+      "visibilityClaim": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "THE CELESTIAL CLOCK",
+      "ALPHA CENTAURI",
+      "CROSSES YOUR MERIDIAN",
+      "AT 10:00",
+      "BELOW THE HORIZON"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-11-09",
+    "now": "2026-11-09T16:00:00Z",
+    "label": "Antares meridian-crossing copy",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. The named star is real, but this crossing time and state are authored hypothetical values. No catalog position or astronomy engine was used. Daytime/below-horizon labels prevent a viewing invitation; a meridian crossing does not promise visibility.",
+    "input": {
+      "schema": "proposed.local.celestial_clock.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "proposedCatalog": "Bundled bright-star catalog; not implemented",
+      "starName": "ANTARES",
+      "assumedMeridianCrossingUtc": "2026-11-09T14:13:00Z",
+      "assumedDaytime": true,
+      "assumedAboveHorizon": true,
+      "visibilityClaim": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "THE CELESTIAL CLOCK",
+      "ANTARES",
+      "CROSSES YOUR MERIDIAN",
+      "AT 09:13",
+      "DAYTIME GEOMETRY"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-11-10",
+    "now": "2026-11-10T16:00:00Z",
+    "label": "Regulus meridian-crossing copy",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. The named star is real, but this crossing time and state are authored hypothetical values. No catalog position or astronomy engine was used. Daytime/below-horizon labels prevent a viewing invitation; a meridian crossing does not promise visibility.",
+    "input": {
+      "schema": "proposed.local.celestial_clock.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "proposedCatalog": "Bundled bright-star catalog; not implemented",
+      "starName": "REGULUS",
+      "assumedMeridianCrossingUtc": "2026-11-10T13:26:00Z",
+      "assumedDaytime": true,
+      "assumedAboveHorizon": true,
+      "visibilityClaim": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "THE CELESTIAL CLOCK",
+      "REGULUS",
+      "CROSSES YOUR MERIDIAN",
+      "AT 08:26",
+      "DAYTIME GEOMETRY"
+    ],
+    "sourceUrls": []
+  },
+  {
+    "date": "2026-11-11",
+    "now": "2026-11-11T16:00:00Z",
+    "label": "Spica meridian-crossing copy",
+    "provenance": "synthetic proposal",
+    "note": "Hypothetical authored design inputs and copy, not a calculated ephemeris, observation, forecast or working adapter. Only the generic board paginator processes proposalLines. The named star is real, but this crossing time and state are authored hypothetical values. No catalog position or astronomy engine was used. Daytime/below-horizon labels prevent a viewing invitation; a meridian crossing does not promise visibility.",
+    "input": {
+      "schema": "proposed.local.celestial_clock.v1",
+      "hypothetical": true,
+      "observer": {
+        "label": "Boston public test point",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "timezone": "America/New_York",
+        "elevationM": 0
+      },
+      "proposedCatalog": "Bundled bright-star catalog; not implemented",
+      "starName": "SPICA",
+      "assumedMeridianCrossingUtc": "2026-11-11T12:39:00Z",
+      "assumedDaytime": true,
+      "assumedAboveHorizon": true,
+      "visibilityClaim": false
+    },
+    "expected": "unimplemented",
+    "proposalLines": [
+      "THE CELESTIAL CLOCK",
+      "SPICA",
+      "CROSSES YOUR MERIDIAN",
+      "AT 07:39",
+      "DAYTIME GEOMETRY"
+    ],
+    "sourceUrls": []
+  }
+]

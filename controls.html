@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flappy Board · Channels</title>
+<style>
+  :root{color-scheme:dark;font:16px/1.5 system-ui;background:#11151a;color:#e6ecf2}
+  body{max-width:640px;margin:0 auto;padding:28px}
+  h1{font-size:25px;margin:0 0 8px}h2{font-size:17px;margin:28px 0 10px}
+  p{color:#aebcc8}button{font:inherit;padding:9px 15px;border:1px solid #5a6b7c;border-radius:6px;background:#263544;color:#fff;cursor:pointer}
+  button:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #89c9ff;outline-offset:3px}
+  .actions{display:flex;flex-wrap:wrap;gap:10px}.channel{display:flex;align-items:start;gap:10px;padding:12px 0;border-bottom:1px solid #ffffff18}
+  .channel input{width:18px;height:18px;flex-shrink:0;margin-top:4px}.channel-copy{flex:1;min-width:0;overflow-wrap:anywhere}.channel strong,.channel small{display:block}.channel small{color:#aebcc8}.channel .channel-status{color:#d4e7f7;margin-top:4px}
+  #diagnostics{padding-left:22px;color:#cbd5df}#status{min-height:24px}small{font-size:13px}a{color:#a6d4ff}
+  .history-actions{align-items:end}.history-actions label{display:grid;gap:4px}.history-actions input{font:inherit;padding:8px;border:1px solid #5a6b7c;border-radius:6px;background:#11151a;color:inherit;max-width:100%;box-sizing:border-box}
+  #history-status{overflow-wrap:anywhere}#history-entries{list-style:none;padding:0;margin:12px 0}.history-entry{border-top:1px solid #ffffff18;padding:12px 0}
+  .history-entry summary{cursor:pointer;overflow-wrap:anywhere}.history-marker{margin-left:10px;color:#aebcc8}.history-entry summary small{display:block;color:#aebcc8;margin-top:3px}
+  .history-entry h3{font-size:15px;margin:16px 0 6px}.history-entry pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.5 ui-monospace,monospace;color:#cbd5df;margin:8px 0}.history-entry p{margin:8px 0}.history-raw{margin-top:14px}
+  [hidden]{display:none!important}
+</style>
+<h1>Channels &amp; controls</h1>
+<p>The display follows the backend playlist. Changes below take effect immediately.</p>
+<p id="scope">Configured feeds and their current capabilities</p>
+<p id="status" role="status">Connecting…</p>
+<div class="actions">
+  <button data-action="previous" disabled>Previous screen</button>
+  <button id="pause" data-action="pause" disabled>Pause</button>
+  <button data-action="next" disabled>Next screen</button>
+</div>
+<h2>Channels</h2>
+<div id="channels"></div>
+<section id="test-interruptions" hidden>
+  <h2>Test interruptions</h2>
+  <p>These buttons show clearly labeled sample events.</p>
+  <div id="test-actions" class="actions"></div>
+</section>
+<section id="aircraft-history" aria-labelledby="history-heading" hidden>
+  <h2 id="history-heading">Aircraft history</h2>
+  <p>All qualifying aircraft entries are saved, including those not shown. Saving begins while this version runs; earlier activity is not backfilled.</p>
+  <div class="actions history-actions">
+    <label for="history-date">Day<input id="history-date" type="date" disabled></label>
+    <button id="history-load" disabled>Load history</button>
+    <button id="history-export" disabled>Export JSON</button>
+  </div>
+  <p id="history-status" role="status">Connecting to saved history…</p>
+  <p id="history-summary"></p>
+  <ol id="history-entries" aria-label="Saved aircraft entries, newest first"></ol>
+  <button id="history-more" hidden>Load 50 more</button>
+</section>
+<h2>Location</h2>
+<p>ZIP code: <strong id="postal">—</strong><br><small>Change the ZIP code in your local configuration file, then restart Flappy Board.</small></p>
+<h2>Diagnostics</h2>
+<ul id="diagnostics"></ul>
+<h2>Data sources</h2>
+<ul id="providers"></ul>
+<p><small>On the display: C opens controls · F enters fullscreen · Escape leaves fullscreen · Q quits.</small></p>
+<script src="controls.js"></script>
+</html>

@@ -2,14 +2,17 @@
 (function(){
   'use strict';
   const C=window.SplitFlapCore,V=window.SplitFlapVisuals;
-  const equal=(a,b)=>a.text===b.text&&a.color===b.color;
+  const equal=(a,b)=>a.text===b.text&&a.color===b.color&&a.textColor===b.textColor;
   const isEmoji=text=>/\p{Extended_Pictographic}|\p{Regional_Indicator}|\u20e3/u.test(text);
   class SplitFlapBoard {
-    constructor(element,options={}) {
+    constructor(element,options) {
       if(!(element instanceof HTMLElement))throw new TypeError('A host HTMLElement is required');
       this.host=element;this.config=C.config(options);this.destroyed=false;this.generation=0;this.jobs=new Map();this.timers=new Set();this.finish=null;this.messageId=null;
       this.shadow=element.attachShadow({mode:'open'});
-      this.shadow.innerHTML='<style>'+V.css+'</style><div class="frame"><div class="board" aria-hidden="true"></div></div>';
+      this.shadow.innerHTML='<style></style><div class="frame"><div class="board" aria-hidden="true"></div></div>';
+      const stylesheet=this.shadow.querySelector('style'),nonce=document.querySelector('style[nonce]')?.nonce;
+      // Tauri's CSP nonce must also authorize the shadow stylesheet.
+      if(nonce)stylesheet.nonce=nonce;stylesheet.textContent=V.css;
       this.grid=this.shadow.querySelector('.board');this.host.setAttribute('role','img');
       this.motion=matchMedia('(prefers-reduced-motion: reduce)');
       this.rebuild();this.style();
@@ -26,28 +29,35 @@
       const c=this.config,s=this.grid.style;s.setProperty('--columns',c.columns);s.setProperty('--ratio',c.aspectRatio);s.setProperty('--character-scale',c.characterScale);s.setProperty('--face-color',c.faceColor);s.setProperty('--text-color',c.textColor);s.setProperty('--font-family',c.fontFamily);
       const frame=this.shadow.querySelector('.frame');if(c.frameColor)frame.style.setProperty('--frame-color',c.frameColor);else frame.style.removeProperty('--frame-color');this.fit();
     }
-    fit(){const width=this.grid.getBoundingClientRect().width;this.grid.style.setProperty('--cell-width',(width/(this.config.columns+(this.config.columns-1)*.13))+'px');}
-    put(i,part,face){const el=this.cells[i][part];el.textContent=face.text;el.classList.toggle('emoji',isEmoji(face.text));el.parentElement.style.background=face.color??this.config.faceColor;}
+    fit(){const width=this.grid.clientWidth;this.grid.style.setProperty('--cell-width',(width/(this.config.columns+(this.config.columns-1)*.13))+'px');}
+    put(i,part,face){const el=this.cells[i][part];el.textContent=face.text;el.classList.toggle('emoji',isEmoji(face.text));el.style.color=face.textColor??'';el.parentElement.style.background=face.color??this.config.faceColor;}
     paint(i,face){for(const part of ['top','bottom','front','back'])this.put(i,part,face);this.current[i]={...face};}
     label(){this.host.setAttribute('aria-label',this.base.reduce((rows,face,i)=>{if(i%this.config.columns===0)rows.push('');rows[rows.length-1]+=face.color?'■':face.text;return rows;},[]).join('\n'));}
-    animate(i,to,timing){
+    async animate(i,to,timing,transition=this.config.transition){
       const previous=this.jobs.get(i);
       if(previous){this.paint(i,previous.to);previous.animations.forEach(a=>a.cancel());this.jobs.delete(i);}
-      const from=this.current[i];if(equal(from,to))return Promise.resolve();
-      if(this.reduced()||timing.duration===0){this.paint(i,to);return Promise.resolve();}
-      const p=this.cells[i];this.put(i,'front',from);this.put(i,'bottom',from);this.put(i,'top',to);this.put(i,'back',to);
-      const options={duration:timing.duration,delay:timing.delay,fill:'both'};
-      const animations=[
-        p.leaf.animate([{transform:'rotateX(0deg)'},{transform:'rotateX(-180deg)'}],{...options,easing:'cubic-bezier(.65,0,.35,1)'}),
-        p.frontShade.animate([{opacity:0},{opacity:.55,offset:.5},{opacity:0}],options),
-        p.backShade.animate([{opacity:.55},{opacity:0}],options),
-        p.cast.animate([{opacity:0},{opacity:.32,offset:.5},{opacity:0}],options)
-      ];
-      const job={animations,from,to,timing};this.jobs.set(i,job);
-      return Promise.all(animations.map(a=>a.finished)).then(()=>{
+      const from=this.current[i];if(equal(from,to))return;
+      if(this.reduced()||timing.duration===0){this.paint(i,to);return;}
+      const frames=C.flipFrames(from,to,transition),p=this.cells[i],deadline=performance.now()+timing.delay+timing.duration;
+      const job={animations:[],from,to,timing};this.jobs.set(i,job);
+      for(let step=0;step<frames.length;step++){
+        const target=frames[step],source=this.current[i];
+        const duration=step===0?timing.duration/frames.length:Math.max(0,deadline-performance.now())/(frames.length-step);
+        if(duration===0){this.paint(i,to);break;}
+        job.from=source;job.to=target;job.timing={duration,delay:step===0?timing.delay:0};
+        this.put(i,'front',source);this.put(i,'bottom',source);this.put(i,'top',target);this.put(i,'back',target);
+        const options={...job.timing,fill:'both'};
+        job.animations=[
+          p.leaf.animate([{transform:'rotateX(0deg)'},{transform:'rotateX(-180deg)'}],{...options,easing:'cubic-bezier(.65,0,.35,1)'}),
+          p.frontShade.animate([{opacity:0},{opacity:.55,offset:.5},{opacity:0}],options),
+          p.backShade.animate([{opacity:.55},{opacity:0}],options),
+          p.cast.animate([{opacity:0},{opacity:.32,offset:.5},{opacity:0}],options)
+        ];
+        try{await Promise.all(job.animations.map(a=>a.finished));}catch{return;}
         if(this.jobs.get(i)!==job)return;
-        this.paint(i,to);animations.forEach(a=>a.cancel());this.jobs.delete(i);
-      }).catch(()=>{});
+        this.paint(i,target);job.animations.forEach(a=>a.cancel());
+      }
+      this.jobs.delete(i);
     }
     cancel(reason='superseded'){
       this.generation++;for(const timer of this.timers)clearTimeout(timer);this.timers.clear();
@@ -63,8 +73,8 @@
       let step=0;const total=effect.repeat===null?Infinity:effect.repeat*effect.frames.length;
       const tick=()=>{
         if(this.destroyed||generation!==this.generation)return;
-        if(step===total){this.animate(effect.index,this.base[effect.index],{delay:0,duration:effect.transition.durationMs});return;}
-        this.animate(effect.index,effect.frames[step%effect.frames.length],{delay:0,duration:effect.transition.durationMs});step++;
+        if(step===total){this.animate(effect.index,this.base[effect.index],{delay:0,duration:effect.transition.durationMs},effect.transition);return;}
+        this.animate(effect.index,effect.frames[step%effect.frames.length],{delay:0,duration:effect.transition.durationMs},effect.transition);step++;
         this.later(tick,effect.intervalMs);
       };tick();
     }
@@ -72,7 +82,7 @@
       this.assertLive();let m;try{m=C.message(input,this.config);}catch(error){return {accepted:false,errors:[{code:'INVALID_MESSAGE',message:error.message}]};}
       this.cancel();const generation=this.generation;this.messageId=m.id;this.base=C.clone(m.base);this.label();
       let resolve;const finished=new Promise(r=>resolve=r);this.finish=resolve;
-      const work=this.current.map((face,i)=>this.animate(i,m.base[i],C.timing(i,this.config,m.transition)));
+      const work=this.current.map((face,i)=>this.animate(i,m.base[i],C.timing(i,this.config,m.transition),m.transition));
       // Preserve the requested total time even when the last columns are unchanged.
       const clock=new Promise(r=>this.later(r,this.reduced()?0:m.transition.durationMs));
       Promise.all([...work,clock]).then(()=>{

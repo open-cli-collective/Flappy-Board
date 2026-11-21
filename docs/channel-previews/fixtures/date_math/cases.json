@@ -1,0 +1,632 @@
+[
+  {
+    "date": "2026-10-13",
+    "now": "2026-10-13T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-10-13T16:00:00Z"
+    },
+    "expected": "card",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-10-14",
+    "now": "2026-10-14T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-10-14T16:00:00Z"
+    },
+    "expected": "empty",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-10-15",
+    "now": "2026-10-15T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-10-15T16:00:00Z"
+    },
+    "expected": "empty",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-10-16",
+    "now": "2026-10-16T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-10-16T16:00:00Z"
+    },
+    "expected": "card",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-10-17",
+    "now": "2026-10-17T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-10-17T16:00:00Z"
+    },
+    "expected": "empty",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-10-18",
+    "now": "2026-10-18T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-10-18T16:00:00Z"
+    },
+    "expected": "empty",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-10-19",
+    "now": "2026-10-19T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-10-19T16:00:00Z"
+    },
+    "expected": "card",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-10-20",
+    "now": "2026-10-20T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-10-20T16:00:00Z"
+    },
+    "expected": "card",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-10-21",
+    "now": "2026-10-21T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-10-21T16:00:00Z"
+    },
+    "expected": "card",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-10-22",
+    "now": "2026-10-22T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-10-22T16:00:00Z"
+    },
+    "expected": "empty",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-10-23",
+    "now": "2026-10-23T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-10-23T16:00:00Z"
+    },
+    "expected": "empty",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-10-24",
+    "now": "2026-10-24T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-10-24T16:00:00Z"
+    },
+    "expected": "card",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-10-25",
+    "now": "2026-10-25T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-10-25T16:00:00Z"
+    },
+    "expected": "empty",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-10-26",
+    "now": "2026-10-26T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-10-26T16:00:00Z"
+    },
+    "expected": "empty",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-10-27",
+    "now": "2026-10-27T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-10-27T16:00:00Z"
+    },
+    "expected": "card",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-10-28",
+    "now": "2026-10-28T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-10-28T16:00:00Z"
+    },
+    "expected": "empty",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-10-29",
+    "now": "2026-10-29T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-10-29T16:00:00Z"
+    },
+    "expected": "empty",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-10-30",
+    "now": "2026-10-30T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-10-30T16:00:00Z"
+    },
+    "expected": "card",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-10-31",
+    "now": "2026-10-31T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-10-31T16:00:00Z"
+    },
+    "expected": "card",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-11-01",
+    "now": "2026-11-01T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-11-01T16:00:00Z"
+    },
+    "expected": "empty",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-11-02",
+    "now": "2026-11-02T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-11-02T16:00:00Z"
+    },
+    "expected": "empty",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-11-03",
+    "now": "2026-11-03T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-11-03T16:00:00Z"
+    },
+    "expected": "card",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-11-04",
+    "now": "2026-11-04T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-11-04T16:00:00Z"
+    },
+    "expected": "empty",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-11-05",
+    "now": "2026-11-05T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-11-05T16:00:00Z"
+    },
+    "expected": "empty",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-11-06",
+    "now": "2026-11-06T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-11-06T16:00:00Z"
+    },
+    "expected": "empty",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-11-07",
+    "now": "2026-11-07T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-11-07T16:00:00Z"
+    },
+    "expected": "card",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-11-08",
+    "now": "2026-11-08T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-11-08T16:00:00Z"
+    },
+    "expected": "empty",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-11-09",
+    "now": "2026-11-09T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-11-09T16:00:00Z"
+    },
+    "expected": "card",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-11-10",
+    "now": "2026-11-10T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-11-10T16:00:00Z"
+    },
+    "expected": "empty",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  },
+  {
+    "date": "2026-11-11",
+    "now": "2026-11-11T16:00:00Z",
+    "label": "Exact look-ahead calculation",
+    "provenance": "static calculation",
+    "note": "Real DateMath adapter for this date; a date with no selected mathematical fact correctly has no card.",
+    "input": {
+      "location": {
+        "elevation": 0.0,
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "postal_code": "02108",
+        "timezone": "America/New_York"
+      },
+      "now": "2026-11-11T16:00:00Z"
+    },
+    "expected": "card",
+    "proposalLines": [],
+    "sourceUrls": [],
+    "listedRoutes": {}
+  }
+]

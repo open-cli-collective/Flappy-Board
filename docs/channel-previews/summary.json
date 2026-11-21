@@ -1,0 +1,285 @@
+[
+  {
+    "cards": 24,
+    "cases": 30,
+    "emptyDates": 3,
+    "id": "home_weather",
+    "implemented": true,
+    "maxPages": 3,
+    "multiPageCards": 24,
+    "name": "Home weather",
+    "pages": 53,
+    "proposalPages": 0,
+    "provenance": {
+      "historical-replay; retrospective model values with shifted timestamps": 2,
+      "real capture replay": 1,
+      "synthetic": 27
+    },
+    "rejectedDates": 3
+  },
+  {
+    "cards": 26,
+    "cases": 30,
+    "emptyDates": 4,
+    "id": "nws_alerts",
+    "implemented": true,
+    "maxPages": 1,
+    "multiPageCards": 0,
+    "name": "Weather alerts",
+    "pages": 26,
+    "proposalPages": 0,
+    "provenance": {
+      "real public alert replay": 1,
+      "synthetic": 29
+    },
+    "rejectedDates": 2
+  },
+  {
+    "cards": 0,
+    "cases": 30,
+    "emptyDates": 0,
+    "id": "city_weather",
+    "implemented": false,
+    "maxPages": 0,
+    "multiPageCards": 0,
+    "name": "City weather",
+    "pages": 0,
+    "proposalPages": 90,
+    "provenance": {
+      "Synthetic design proposal; no production adapter or verified prediction": 30
+    },
+    "rejectedDates": 0
+  },
+  {
+    "cards": 0,
+    "cases": 30,
+    "emptyDates": 0,
+    "id": "daylight_ledger",
+    "implemented": false,
+    "maxPages": 0,
+    "multiPageCards": 0,
+    "name": "Daylight ledger",
+    "pages": 0,
+    "proposalPages": 58,
+    "provenance": {
+      "Synthetic design proposal; no production adapter or verified prediction": 30
+    },
+    "rejectedDates": 0
+  },
+  {
+    "cards": 0,
+    "cases": 30,
+    "emptyDates": 0,
+    "id": "daylight_twin_shadow",
+    "implemented": false,
+    "maxPages": 0,
+    "multiPageCards": 0,
+    "name": "Daylight twin & shadow",
+    "pages": 0,
+    "proposalPages": 60,
+    "provenance": {
+      "Synthetic design proposal; no production adapter or verified prediction": 30
+    },
+    "rejectedDates": 0
+  },
+  {
+    "cards": 26,
+    "cases": 30,
+    "emptyDates": 4,
+    "id": "earthquakes",
+    "implemented": true,
+    "maxPages": 3,
+    "multiPageCards": 1,
+    "name": "Earthquakes",
+    "pages": 28,
+    "proposalPages": 0,
+    "provenance": {
+      "historical-replay; timestamps shifted": 2,
+      "synthetic": 28
+    },
+    "rejectedDates": 2
+  },
+  {
+    "cards": 0,
+    "cases": 30,
+    "emptyDates": 0,
+    "id": "natural_events",
+    "implemented": false,
+    "maxPages": 0,
+    "multiPageCards": 0,
+    "name": "Natural events",
+    "pages": 0,
+    "proposalPages": 27,
+    "provenance": {
+      "Synthetic design proposal; no production adapter or verified prediction": 30
+    },
+    "rejectedDates": 0
+  },
+  {
+    "cards": 0,
+    "cases": 30,
+    "emptyDates": 0,
+    "id": "planetary_vitals",
+    "implemented": false,
+    "maxPages": 0,
+    "multiPageCards": 0,
+    "name": "Planetary vitals",
+    "pages": 0,
+    "proposalPages": 30,
+    "provenance": {
+      "Synthetic design proposal; no production adapter or verified prediction": 30
+    },
+    "rejectedDates": 0
+  },
+  {
+    "cards": 30,
+    "cases": 30,
+    "emptyDates": 0,
+    "id": "science_history",
+    "implemented": true,
+    "maxPages": 2,
+    "multiPageCards": 27,
+    "name": "Science history",
+    "pages": 57,
+    "proposalPages": 0,
+    "provenance": {
+      "Real historical anniversary; exact date and display facts checked 2026-10-13 against linked institutional sources.": 4,
+      "SYNTHETIC LAYOUT FIXTURE - not factual or publishable": 26
+    },
+    "rejectedDates": 0
+  },
+  {
+    "cards": 30,
+    "cases": 30,
+    "emptyDates": 0,
+    "id": "century_history",
+    "implemented": true,
+    "maxPages": 2,
+    "multiPageCards": 27,
+    "name": "A century ago",
+    "pages": 57,
+    "proposalPages": 0,
+    "provenance": {
+      "Real historical anniversary; exact date and display facts checked 2026-10-13 against linked institutional sources.": 3,
+      "SYNTHETIC LAYOUT FIXTURE - not factual or publishable": 27
+    },
+    "rejectedDates": 0
+  },
+  {
+    "cards": 30,
+    "cases": 30,
+    "emptyDates": 0,
+    "id": "met_object",
+    "implemented": true,
+    "maxPages": 3,
+    "multiPageCards": 30,
+    "name": "Museum object",
+    "pages": 66,
+    "proposalPages": 0,
+    "provenance": {
+      "Real Met collection object; official catalogue checked 2026-10-13.": 6,
+      "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.": 21,
+      "Unchanged content/seed.json baseline; prior verification retained.": 3
+    },
+    "rejectedDates": 0
+  },
+  {
+    "cards": 30,
+    "cases": 30,
+    "emptyDates": 0,
+    "id": "word_of_day",
+    "implemented": true,
+    "maxPages": 3,
+    "multiPageCards": 28,
+    "name": "Word of the day",
+    "pages": 60,
+    "proposalPages": 0,
+    "provenance": {
+      "Real word; official Merriam-Webster entry checked 2026-10-13. Original display paraphrase.": 26,
+      "Unchanged content/seed.json baseline; prior verification retained.": 4
+    },
+    "rejectedDates": 0
+  },
+  {
+    "cards": 13,
+    "cases": 30,
+    "emptyDates": 17,
+    "id": "date_math",
+    "implemented": true,
+    "maxPages": 2,
+    "multiPageCards": 8,
+    "name": "Today's number",
+    "pages": 21,
+    "proposalPages": 0,
+    "provenance": {
+      "static calculation": 30
+    },
+    "rejectedDates": 0
+  },
+  {
+    "cards": 0,
+    "cases": 30,
+    "emptyDates": 0,
+    "id": "solar_darkness",
+    "implemented": false,
+    "maxPages": 0,
+    "multiPageCards": 0,
+    "name": "Sun & darkness",
+    "pages": 0,
+    "proposalPages": 31,
+    "provenance": {
+      "synthetic proposal": 30
+    },
+    "rejectedDates": 0
+  },
+  {
+    "cards": 0,
+    "cases": 30,
+    "emptyDates": 0,
+    "id": "motion_celestial",
+    "implemented": false,
+    "maxPages": 0,
+    "multiPageCards": 0,
+    "name": "Celestial motion",
+    "pages": 0,
+    "proposalPages": 30,
+    "provenance": {
+      "synthetic proposal": 30
+    },
+    "rejectedDates": 0
+  },
+  {
+    "cards": 24,
+    "cases": 30,
+    "emptyDates": 4,
+    "id": "aircraft",
+    "implemented": true,
+    "maxPages": 2,
+    "multiPageCards": 3,
+    "name": "Aircraft",
+    "pages": 27,
+    "proposalPages": 0,
+    "provenance": {
+      "Synthetic ADSB.lol v2 boundary fixture for the existing production parser": 6,
+      "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight": 20,
+      "Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight; includes a synthetic normalized VRS cache result, not a live flight plan": 4
+    },
+    "rejectedDates": 2
+  },
+  {
+    "cards": 0,
+    "cases": 30,
+    "emptyDates": 0,
+    "id": "space",
+    "implemented": false,
+    "maxPages": 0,
+    "multiPageCards": 0,
+    "name": "Space passes",
+    "pages": 0,
+    "proposalPages": 24,
+    "provenance": {
+      "Synthetic design proposal; no production adapter or verified prediction": 30
+    },
+    "rejectedDates": 0
+  }
+]

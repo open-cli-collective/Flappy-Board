@@ -1,0 +1,5132 @@
+[
+  {
+    "date": "2026-10-13",
+    "now": "2026-10-13T16:00:00Z",
+    "label": "Warm Miami / cool Maine",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 11,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1791907200,
+              "interval": 900,
+              "temperature_2m": 24,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1791907200,
+              "interval": 900,
+              "temperature_2m": 8,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1791907200,
+              "interval": 900,
+              "temperature_2m": 6,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1791907200,
+              "interval": 900,
+              "temperature_2m": 14,
+              "weather_code": 61,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1791907200,
+              "interval": 900,
+              "temperature_2m": 23,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1791907200,
+              "interval": 900,
+              "temperature_2m": 10,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 12:00",
+      "☀ 75F/24C +23F",
+      "AUBURN 12:00",
+      "⛅ 46F/8C -5F",
+      "REYKJAVÍK 16:00",
+      "☁ 43F/6C -9F",
+      "COPENHAGEN 18:00",
+      "🌧 57F/14C +5F",
+      "GREEN VALLEY 09:00",
+      "☀ 73F/23C +22F",
+      "BERLIN 18:00",
+      "☁ 50F/10C -2F"
+    ]
+  },
+  {
+    "date": "2026-10-14",
+    "now": "2026-10-14T16:00:00Z",
+    "label": "Reykjavík fog",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 12,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1791993600,
+              "interval": 900,
+              "temperature_2m": 25,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1791993600,
+              "interval": 900,
+              "temperature_2m": 9,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1791993600,
+              "interval": 900,
+              "temperature_2m": 5,
+              "weather_code": 45,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1791993600,
+              "interval": 900,
+              "temperature_2m": 8,
+              "weather_code": 61,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1791993600,
+              "interval": 900,
+              "temperature_2m": 24,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1791993600,
+              "interval": 900,
+              "temperature_2m": 11,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 12:00",
+      "☀ 77F/25C +23F",
+      "AUBURN 12:00",
+      "⛅ 48F/9C -5F",
+      "REYKJAVÍK 16:00",
+      "🌫 41F/5C -13F",
+      "COPENHAGEN 18:00",
+      "🌧 46F/8C -7F",
+      "GREEN VALLEY 09:00",
+      "☀ 75F/24C +22F",
+      "BERLIN 18:00",
+      "☁ 52F/11C -2F"
+    ]
+  },
+  {
+    "date": "2026-10-15",
+    "now": "2026-10-15T16:00:00Z",
+    "label": "Copenhagen rain",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 13,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792080000,
+              "interval": 900,
+              "temperature_2m": 26,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792080000,
+              "interval": 900,
+              "temperature_2m": 10,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792080000,
+              "interval": 900,
+              "temperature_2m": 8,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792080000,
+              "interval": 900,
+              "temperature_2m": 9,
+              "weather_code": 63,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792080000,
+              "interval": 900,
+              "temperature_2m": 25,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792080000,
+              "interval": 900,
+              "temperature_2m": 12,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 12:00",
+      "☀ 79F/26C +23F",
+      "AUBURN 12:00",
+      "⛅ 50F/10C -5F",
+      "REYKJAVÍK 16:00",
+      "☁ 46F/8C -9F",
+      "COPENHAGEN 18:00",
+      "🌧 48F/9C -7F",
+      "GREEN VALLEY 09:00",
+      "☀ 77F/25C +22F",
+      "BERLIN 18:00",
+      "☁ 54F/12C -2F"
+    ]
+  },
+  {
+    "date": "2026-10-16",
+    "now": "2026-10-16T16:00:00Z",
+    "label": "Clear desert morning",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 14,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792166400,
+              "interval": 900,
+              "temperature_2m": 27,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792166400,
+              "interval": 900,
+              "temperature_2m": 11,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792166400,
+              "interval": 900,
+              "temperature_2m": 2,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792166400,
+              "interval": 900,
+              "temperature_2m": 10,
+              "weather_code": 61,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792166400,
+              "interval": 900,
+              "temperature_2m": 26,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792166400,
+              "interval": 900,
+              "temperature_2m": 13,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 12:00",
+      "☀ 81F/27C +23F",
+      "AUBURN 12:00",
+      "⛅ 52F/11C -5F",
+      "REYKJAVÍK 16:00",
+      "☁ 36F/2C -22F",
+      "COPENHAGEN 18:00",
+      "🌧 50F/10C -7F",
+      "GREEN VALLEY 09:00",
+      "☀ 79F/26C +22F",
+      "BERLIN 18:00",
+      "☁ 55F/13C -2F"
+    ]
+  },
+  {
+    "date": "2026-10-17",
+    "now": "2026-10-17T16:00:00Z",
+    "label": "Berlin overcast",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 15,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792252800,
+              "interval": 900,
+              "temperature_2m": 28,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792252800,
+              "interval": 900,
+              "temperature_2m": 12,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792252800,
+              "interval": 900,
+              "temperature_2m": 3,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792252800,
+              "interval": 900,
+              "temperature_2m": 11,
+              "weather_code": 61,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792252800,
+              "interval": 900,
+              "temperature_2m": 27,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792252800,
+              "interval": 900,
+              "temperature_2m": 7,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 12:00",
+      "☀ 82F/28C +23F",
+      "AUBURN 12:00",
+      "⛅ 54F/12C -5F",
+      "REYKJAVÍK 16:00",
+      "☁ 37F/3C -22F",
+      "COPENHAGEN 18:00",
+      "🌧 52F/11C -7F",
+      "GREEN VALLEY 09:00",
+      "☀ 81F/27C +22F",
+      "BERLIN 18:00",
+      "☁ 45F/7C -14F"
+    ]
+  },
+  {
+    "date": "2026-10-18",
+    "now": "2026-10-18T16:00:00Z",
+    "label": "Light snow in Iceland",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 11,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792339200,
+              "interval": 900,
+              "temperature_2m": 29,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792339200,
+              "interval": 900,
+              "temperature_2m": 6,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792339200,
+              "interval": 900,
+              "temperature_2m": 0,
+              "weather_code": 71,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792339200,
+              "interval": 900,
+              "temperature_2m": 12,
+              "weather_code": 61,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792339200,
+              "interval": 900,
+              "temperature_2m": 28,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792339200,
+              "interval": 900,
+              "temperature_2m": 8,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 12:00",
+      "☀ 84F/29C +32F",
+      "AUBURN 12:00",
+      "⛅ 43F/6C -9F",
+      "REYKJAVÍK 16:00",
+      "❄ 32F/0C -20F",
+      "COPENHAGEN 18:00",
+      "🌧 54F/12C +2F",
+      "GREEN VALLEY 09:00",
+      "☀ 82F/28C +31F",
+      "BERLIN 18:00",
+      "☁ 46F/8C -5F"
+    ]
+  },
+  {
+    "date": "2026-10-19",
+    "now": "2026-10-19T16:00:00Z",
+    "label": "Home comparison unavailable",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": null,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792425600,
+              "interval": 900,
+              "temperature_2m": 30,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792425600,
+              "interval": 900,
+              "temperature_2m": 7,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792425600,
+              "interval": 900,
+              "temperature_2m": 5,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792425600,
+              "interval": 900,
+              "temperature_2m": 13,
+              "weather_code": 61,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792425600,
+              "interval": 900,
+              "temperature_2m": 22,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792425600,
+              "interval": 900,
+              "temperature_2m": 9,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 12:00",
+      "☀ 86F/30C",
+      "AUBURN 12:00",
+      "⛅ 45F/7C",
+      "REYKJAVÍK 16:00",
+      "☁ 41F/5C",
+      "COPENHAGEN 18:00",
+      "🌧 55F/13C",
+      "GREEN VALLEY 09:00",
+      "☀ 72F/22C",
+      "BERLIN 18:00",
+      "☁ 48F/9C"
+    ]
+  },
+  {
+    "date": "2026-10-20",
+    "now": "2026-10-20T16:00:00Z",
+    "label": "All six temperatures close",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 13,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792512000,
+              "interval": 900,
+              "temperature_2m": 14,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792512000,
+              "interval": 900,
+              "temperature_2m": 15,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792512000,
+              "interval": 900,
+              "temperature_2m": 16,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792512000,
+              "interval": 900,
+              "temperature_2m": 14,
+              "weather_code": 61,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792512000,
+              "interval": 900,
+              "temperature_2m": 15,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792512000,
+              "interval": 900,
+              "temperature_2m": 16,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 12:00",
+      "☀ 57F/14C +2F",
+      "AUBURN 12:00",
+      "⛅ 59F/15C +4F",
+      "REYKJAVÍK 16:00",
+      "☁ 61F/16C +5F",
+      "COPENHAGEN 18:00",
+      "🌧 57F/14C +2F",
+      "GREEN VALLEY 09:00",
+      "☀ 59F/15C +4F",
+      "BERLIN 18:00",
+      "☁ 61F/16C +5F"
+    ]
+  },
+  {
+    "date": "2026-10-21",
+    "now": "2026-10-21T16:00:00Z",
+    "label": "Drizzle across northern cities",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 14,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792598400,
+              "interval": 900,
+              "temperature_2m": 25,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792598400,
+              "interval": 900,
+              "temperature_2m": 9,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792598400,
+              "interval": 900,
+              "temperature_2m": 7,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792598400,
+              "interval": 900,
+              "temperature_2m": 8,
+              "weather_code": 53,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792598400,
+              "interval": 900,
+              "temperature_2m": 24,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792598400,
+              "interval": 900,
+              "temperature_2m": 11,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 12:00",
+      "☀ 77F/25C +20F",
+      "AUBURN 12:00",
+      "⛅ 48F/9C -9F",
+      "REYKJAVÍK 16:00",
+      "☁ 45F/7C -13F",
+      "COPENHAGEN 18:00",
+      "🌧 46F/8C -11F",
+      "GREEN VALLEY 09:00",
+      "☀ 75F/24C +18F",
+      "BERLIN 18:00",
+      "☁ 52F/11C -5F"
+    ]
+  },
+  {
+    "date": "2026-10-22",
+    "now": "2026-10-22T16:00:00Z",
+    "label": "Unknown city condition",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 15,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792684800,
+              "interval": 900,
+              "temperature_2m": 26,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792684800,
+              "interval": 900,
+              "temperature_2m": 10,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792684800,
+              "interval": 900,
+              "temperature_2m": 8,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792684800,
+              "interval": 900,
+              "temperature_2m": 9,
+              "weather_code": 61,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792684800,
+              "interval": 900,
+              "temperature_2m": 25,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792684800,
+              "interval": 900,
+              "temperature_2m": 10,
+              "weather_code": 999,
+              "is_day": 1
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 12:00",
+      "☀ 79F/26C +20F",
+      "AUBURN 12:00",
+      "⛅ 50F/10C -9F",
+      "REYKJAVÍK 16:00",
+      "☁ 46F/8C -13F",
+      "COPENHAGEN 18:00",
+      "🌧 48F/9C -11F",
+      "GREEN VALLEY 09:00",
+      "☀ 77F/25C +18F",
+      "BERLIN 18:00",
+      "? 50F/10C -9F"
+    ]
+  },
+  {
+    "date": "2026-10-23",
+    "now": "2026-10-23T16:00:00Z",
+    "label": "Auburn below freezing",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 11,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792771200,
+              "interval": 900,
+              "temperature_2m": 27,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792771200,
+              "interval": 900,
+              "temperature_2m": -2,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792771200,
+              "interval": 900,
+              "temperature_2m": 2,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792771200,
+              "interval": 900,
+              "temperature_2m": 10,
+              "weather_code": 61,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792771200,
+              "interval": 900,
+              "temperature_2m": 26,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792771200,
+              "interval": 900,
+              "temperature_2m": 13,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 12:00",
+      "☀ 81F/27C +29F",
+      "AUBURN 12:00",
+      "☀ 28F/-2C -23F",
+      "REYKJAVÍK 16:00",
+      "☁ 36F/2C -16F",
+      "COPENHAGEN 18:00",
+      "🌧 50F/10C -2F",
+      "GREEN VALLEY 09:00",
+      "☀ 79F/26C +27F",
+      "BERLIN 18:00",
+      "☁ 55F/13C +4F"
+    ]
+  },
+  {
+    "date": "2026-10-24",
+    "now": "2026-10-24T16:00:00Z",
+    "label": "European clock-change eve",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 12,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792857600,
+              "interval": 900,
+              "temperature_2m": 28,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792857600,
+              "interval": 900,
+              "temperature_2m": 12,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792857600,
+              "interval": 900,
+              "temperature_2m": 3,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792857600,
+              "interval": 900,
+              "temperature_2m": 11,
+              "weather_code": 61,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792857600,
+              "interval": 900,
+              "temperature_2m": 27,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792857600,
+              "interval": 900,
+              "temperature_2m": 7,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 12:00",
+      "☀ 82F/28C +29F",
+      "AUBURN 12:00",
+      "⛅ 54F/12C +0F",
+      "REYKJAVÍK 16:00",
+      "☁ 37F/3C -16F",
+      "COPENHAGEN 18:00",
+      "🌧 52F/11C -2F",
+      "GREEN VALLEY 09:00",
+      "☀ 81F/27C +27F",
+      "BERLIN 18:00",
+      "☁ 45F/7C -9F"
+    ]
+  },
+  {
+    "date": "2026-10-25",
+    "now": "2026-10-25T16:00:00Z",
+    "label": "Europe returns to standard time",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 13,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792944000,
+              "interval": 900,
+              "temperature_2m": 29,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792944000,
+              "interval": 900,
+              "temperature_2m": 6,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792944000,
+              "interval": 900,
+              "temperature_2m": 4,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792944000,
+              "interval": 900,
+              "temperature_2m": 12,
+              "weather_code": 61,
+              "is_day": 0
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792944000,
+              "interval": 900,
+              "temperature_2m": 28,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1792944000,
+              "interval": 900,
+              "temperature_2m": 8,
+              "weather_code": 3,
+              "is_day": 0
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 12:00",
+      "☀ 84F/29C +29F",
+      "AUBURN 12:00",
+      "⛅ 43F/6C -13F",
+      "REYKJAVÍK 16:00",
+      "☁ 39F/4C -16F",
+      "COPENHAGEN 17:00",
+      "🌧 54F/12C -2F",
+      "GREEN VALLEY 09:00",
+      "☀ 82F/28C +27F",
+      "BERLIN 17:00",
+      "☁ 46F/8C -9F"
+    ]
+  },
+  {
+    "date": "2026-10-26",
+    "now": "2026-10-26T16:00:00Z",
+    "label": "Green Valley stays on MST",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 14,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793030400,
+              "interval": 900,
+              "temperature_2m": 30,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793030400,
+              "interval": 900,
+              "temperature_2m": 7,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793030400,
+              "interval": 900,
+              "temperature_2m": 5,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793030400,
+              "interval": 900,
+              "temperature_2m": 13,
+              "weather_code": 61,
+              "is_day": 0
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793030400,
+              "interval": 900,
+              "temperature_2m": 22,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793030400,
+              "interval": 900,
+              "temperature_2m": 9,
+              "weather_code": 3,
+              "is_day": 0
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 12:00",
+      "☀ 86F/30C +29F",
+      "AUBURN 12:00",
+      "⛅ 45F/7C -13F",
+      "REYKJAVÍK 16:00",
+      "☁ 41F/5C -16F",
+      "COPENHAGEN 17:00",
+      "🌧 55F/13C -2F",
+      "GREEN VALLEY 09:00",
+      "☀ 72F/22C +14F",
+      "BERLIN 17:00",
+      "☁ 48F/9C -9F"
+    ]
+  },
+  {
+    "date": "2026-10-27",
+    "now": "2026-10-27T16:00:00Z",
+    "label": "Heavy Icelandic snow",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 15,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793116800,
+              "interval": 900,
+              "temperature_2m": 24,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793116800,
+              "interval": 900,
+              "temperature_2m": 8,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793116800,
+              "interval": 900,
+              "temperature_2m": -3,
+              "weather_code": 75,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793116800,
+              "interval": 900,
+              "temperature_2m": 14,
+              "weather_code": 61,
+              "is_day": 0
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793116800,
+              "interval": 900,
+              "temperature_2m": 23,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793116800,
+              "interval": 900,
+              "temperature_2m": 10,
+              "weather_code": 3,
+              "is_day": 0
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 12:00",
+      "☀ 75F/24C +16F",
+      "AUBURN 12:00",
+      "⛅ 46F/8C -13F",
+      "REYKJAVÍK 16:00",
+      "❄ 27F/-3C -32F",
+      "COPENHAGEN 17:00",
+      "🌧 57F/14C -2F",
+      "GREEN VALLEY 09:00",
+      "☀ 73F/23C +14F",
+      "BERLIN 17:00",
+      "☁ 50F/10C -9F"
+    ]
+  },
+  {
+    "date": "2026-10-28",
+    "now": "2026-10-28T16:00:00Z",
+    "label": "Miami thunderstorms",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 11,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793203200,
+              "interval": 900,
+              "temperature_2m": 28,
+              "weather_code": 95,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793203200,
+              "interval": 900,
+              "temperature_2m": 9,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793203200,
+              "interval": 900,
+              "temperature_2m": 7,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793203200,
+              "interval": 900,
+              "temperature_2m": 8,
+              "weather_code": 61,
+              "is_day": 0
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793203200,
+              "interval": 900,
+              "temperature_2m": 24,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793203200,
+              "interval": 900,
+              "temperature_2m": 11,
+              "weather_code": 3,
+              "is_day": 0
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 12:00",
+      "⛈ 82F/28C +31F",
+      "AUBURN 12:00",
+      "⛅ 48F/9C -4F",
+      "REYKJAVÍK 16:00",
+      "☁ 45F/7C -7F",
+      "COPENHAGEN 17:00",
+      "🌧 46F/8C -5F",
+      "GREEN VALLEY 09:00",
+      "☀ 75F/24C +23F",
+      "BERLIN 17:00",
+      "☁ 52F/11C +0F"
+    ]
+  },
+  {
+    "date": "2026-10-29",
+    "now": "2026-10-29T16:00:00Z",
+    "label": "Equal-to-home comparison",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 12,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793289600,
+              "interval": 900,
+              "temperature_2m": 26,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793289600,
+              "interval": 900,
+              "temperature_2m": 12,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793289600,
+              "interval": 900,
+              "temperature_2m": 8,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793289600,
+              "interval": 900,
+              "temperature_2m": 9,
+              "weather_code": 61,
+              "is_day": 0
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793289600,
+              "interval": 900,
+              "temperature_2m": 25,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793289600,
+              "interval": 900,
+              "temperature_2m": 12,
+              "weather_code": 3,
+              "is_day": 0
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 12:00",
+      "☀ 79F/26C +25F",
+      "AUBURN 12:00",
+      "⛅ 54F/12C +0F",
+      "REYKJAVÍK 16:00",
+      "☁ 46F/8C -7F",
+      "COPENHAGEN 17:00",
+      "🌧 48F/9C -5F",
+      "GREEN VALLEY 09:00",
+      "☀ 77F/25C +23F",
+      "BERLIN 17:00",
+      "☁ 54F/12C +0F"
+    ]
+  },
+  {
+    "date": "2026-10-30",
+    "now": "2026-10-30T16:00:00Z",
+    "label": "Negative Reykjavik temperature",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 13,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793376000,
+              "interval": 900,
+              "temperature_2m": 27,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793376000,
+              "interval": 900,
+              "temperature_2m": 11,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793376000,
+              "interval": 900,
+              "temperature_2m": -6,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793376000,
+              "interval": 900,
+              "temperature_2m": 10,
+              "weather_code": 61,
+              "is_day": 0
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793376000,
+              "interval": 900,
+              "temperature_2m": 26,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793376000,
+              "interval": 900,
+              "temperature_2m": 13,
+              "weather_code": 3,
+              "is_day": 0
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 12:00",
+      "☀ 81F/27C +25F",
+      "AUBURN 12:00",
+      "⛅ 52F/11C -4F",
+      "REYKJAVÍK 16:00",
+      "☁ 21F/-6C -34F",
+      "COPENHAGEN 17:00",
+      "🌧 50F/10C -5F",
+      "GREEN VALLEY 09:00",
+      "☀ 79F/26C +23F",
+      "BERLIN 17:00",
+      "☁ 55F/13C +0F"
+    ]
+  },
+  {
+    "date": "2026-10-31",
+    "now": "2026-10-31T16:00:00Z",
+    "label": "US clock-change eve",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 14,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793462400,
+              "interval": 900,
+              "temperature_2m": 28,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793462400,
+              "interval": 900,
+              "temperature_2m": 12,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793462400,
+              "interval": 900,
+              "temperature_2m": 3,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793462400,
+              "interval": 900,
+              "temperature_2m": 11,
+              "weather_code": 61,
+              "is_day": 0
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793462400,
+              "interval": 900,
+              "temperature_2m": 27,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793462400,
+              "interval": 900,
+              "temperature_2m": 7,
+              "weather_code": 3,
+              "is_day": 0
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 12:00",
+      "☀ 82F/28C +25F",
+      "AUBURN 12:00",
+      "⛅ 54F/12C -4F",
+      "REYKJAVÍK 16:00",
+      "☁ 37F/3C -20F",
+      "COPENHAGEN 17:00",
+      "🌧 52F/11C -5F",
+      "GREEN VALLEY 09:00",
+      "☀ 81F/27C +23F",
+      "BERLIN 17:00",
+      "☁ 45F/7C -13F"
+    ]
+  },
+  {
+    "date": "2026-11-01",
+    "now": "2026-11-01T16:00:00Z",
+    "label": "US returns to standard time",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 15,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793548800,
+              "interval": 900,
+              "temperature_2m": 29,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793548800,
+              "interval": 900,
+              "temperature_2m": 6,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793548800,
+              "interval": 900,
+              "temperature_2m": 4,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793548800,
+              "interval": 900,
+              "temperature_2m": 12,
+              "weather_code": 61,
+              "is_day": 0
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793548800,
+              "interval": 900,
+              "temperature_2m": 28,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793548800,
+              "interval": 900,
+              "temperature_2m": 8,
+              "weather_code": 3,
+              "is_day": 0
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 11:00",
+      "☀ 84F/29C +25F",
+      "AUBURN 11:00",
+      "⛅ 43F/6C -16F",
+      "REYKJAVÍK 16:00",
+      "☁ 39F/4C -20F",
+      "COPENHAGEN 17:00",
+      "🌧 54F/12C -5F",
+      "GREEN VALLEY 09:00",
+      "☀ 82F/28C +23F",
+      "BERLIN 17:00",
+      "☁ 46F/8C -13F"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "now": "2026-11-02T16:00:00Z",
+    "label": "Missing Auburn temperature",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 11,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793635200,
+              "interval": 900,
+              "temperature_2m": 30,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793635200,
+              "interval": 900,
+              "temperature_2m": null,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793635200,
+              "interval": 900,
+              "temperature_2m": 5,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793635200,
+              "interval": 900,
+              "temperature_2m": 13,
+              "weather_code": 61,
+              "is_day": 0
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793635200,
+              "interval": 900,
+              "temperature_2m": 22,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793635200,
+              "interval": 900,
+              "temperature_2m": 9,
+              "weather_code": 3,
+              "is_day": 0
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 11:00",
+      "☀ 86F/30C +34F",
+      "AUBURN 11:00",
+      "☁ TEMP UNAVAILABLE",
+      "REYKJAVÍK 16:00",
+      "☁ 41F/5C -11F",
+      "COPENHAGEN 17:00",
+      "🌧 55F/13C +4F",
+      "GREEN VALLEY 09:00",
+      "☀ 72F/22C +20F",
+      "BERLIN 17:00",
+      "☁ 48F/9C -4F"
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "now": "2026-11-03T16:00:00Z",
+    "label": "Freezing rain in Maine",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 12,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793721600,
+              "interval": 900,
+              "temperature_2m": 24,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793721600,
+              "interval": 900,
+              "temperature_2m": -1,
+              "weather_code": 66,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793721600,
+              "interval": 900,
+              "temperature_2m": 6,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793721600,
+              "interval": 900,
+              "temperature_2m": 14,
+              "weather_code": 61,
+              "is_day": 0
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793721600,
+              "interval": 900,
+              "temperature_2m": 23,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793721600,
+              "interval": 900,
+              "temperature_2m": 10,
+              "weather_code": 3,
+              "is_day": 0
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 11:00",
+      "☀ 75F/24C +22F",
+      "AUBURN 11:00",
+      "🌧 30F/-1C -23F",
+      "REYKJAVÍK 16:00",
+      "☁ 43F/6C -11F",
+      "COPENHAGEN 17:00",
+      "🌧 57F/14C +4F",
+      "GREEN VALLEY 09:00",
+      "☀ 73F/23C +20F",
+      "BERLIN 17:00",
+      "☁ 50F/10C -4F"
+    ]
+  },
+  {
+    "date": "2026-11-04",
+    "now": "2026-11-04T16:00:00Z",
+    "label": "Ice grains in Iceland",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 13,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793808000,
+              "interval": 900,
+              "temperature_2m": 25,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793808000,
+              "interval": 900,
+              "temperature_2m": 9,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793808000,
+              "interval": 900,
+              "temperature_2m": -2,
+              "weather_code": 77,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793808000,
+              "interval": 900,
+              "temperature_2m": 8,
+              "weather_code": 61,
+              "is_day": 0
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793808000,
+              "interval": 900,
+              "temperature_2m": 24,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793808000,
+              "interval": 900,
+              "temperature_2m": 11,
+              "weather_code": 3,
+              "is_day": 0
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 11:00",
+      "☀ 77F/25C +22F",
+      "AUBURN 11:00",
+      "⛅ 48F/9C -7F",
+      "REYKJAVÍK 16:00",
+      "❄ 28F/-2C -27F",
+      "COPENHAGEN 17:00",
+      "🌧 46F/8C -9F",
+      "GREEN VALLEY 09:00",
+      "☀ 75F/24C +20F",
+      "BERLIN 17:00",
+      "☁ 52F/11C -4F"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "now": "2026-11-05T16:00:00Z",
+    "label": "Copenhagen light showers",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 14,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793894400,
+              "interval": 900,
+              "temperature_2m": 26,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793894400,
+              "interval": 900,
+              "temperature_2m": 10,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793894400,
+              "interval": 900,
+              "temperature_2m": 8,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793894400,
+              "interval": 900,
+              "temperature_2m": 9,
+              "weather_code": 80,
+              "is_day": 0
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793894400,
+              "interval": 900,
+              "temperature_2m": 25,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793894400,
+              "interval": 900,
+              "temperature_2m": 12,
+              "weather_code": 3,
+              "is_day": 0
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 11:00",
+      "☀ 79F/26C +22F",
+      "AUBURN 11:00",
+      "⛅ 50F/10C -7F",
+      "REYKJAVÍK 16:00",
+      "☁ 46F/8C -11F",
+      "COPENHAGEN 17:00",
+      "🌦 48F/9C -9F",
+      "GREEN VALLEY 09:00",
+      "☀ 77F/25C +20F",
+      "BERLIN 17:00",
+      "☁ 54F/12C -4F"
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "now": "2026-11-06T16:00:00Z",
+    "label": "Miami humid warmth",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 15,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793980800,
+              "interval": 900,
+              "temperature_2m": 31,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793980800,
+              "interval": 900,
+              "temperature_2m": 11,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793980800,
+              "interval": 900,
+              "temperature_2m": 2,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793980800,
+              "interval": 900,
+              "temperature_2m": 10,
+              "weather_code": 61,
+              "is_day": 0
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793980800,
+              "interval": 900,
+              "temperature_2m": 26,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1793980800,
+              "interval": 900,
+              "temperature_2m": 13,
+              "weather_code": 3,
+              "is_day": 0
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 11:00",
+      "⛅ 88F/31C +29F",
+      "AUBURN 11:00",
+      "⛅ 52F/11C -7F",
+      "REYKJAVÍK 16:00",
+      "☁ 36F/2C -23F",
+      "COPENHAGEN 17:00",
+      "🌧 50F/10C -9F",
+      "GREEN VALLEY 09:00",
+      "☀ 79F/26C +20F",
+      "BERLIN 17:00",
+      "☁ 55F/13C -4F"
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "now": "2026-11-07T16:00:00Z",
+    "label": "Berlin rain showers",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 11,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794067200,
+              "interval": 900,
+              "temperature_2m": 28,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794067200,
+              "interval": 900,
+              "temperature_2m": 12,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794067200,
+              "interval": 900,
+              "temperature_2m": 3,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794067200,
+              "interval": 900,
+              "temperature_2m": 11,
+              "weather_code": 61,
+              "is_day": 0
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794067200,
+              "interval": 900,
+              "temperature_2m": 27,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794067200,
+              "interval": 900,
+              "temperature_2m": 8,
+              "weather_code": 81,
+              "is_day": 0
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 11:00",
+      "☀ 82F/28C +31F",
+      "AUBURN 11:00",
+      "⛅ 54F/12C +2F",
+      "REYKJAVÍK 16:00",
+      "☁ 37F/3C -14F",
+      "COPENHAGEN 17:00",
+      "🌧 52F/11C +0F",
+      "GREEN VALLEY 09:00",
+      "☀ 81F/27C +29F",
+      "BERLIN 17:00",
+      "🌦 46F/8C -5F"
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "now": "2026-11-08T16:00:00Z",
+    "label": "Rime fog in Iceland",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 12,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794153600,
+              "interval": 900,
+              "temperature_2m": 29,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794153600,
+              "interval": 900,
+              "temperature_2m": 6,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794153600,
+              "interval": 900,
+              "temperature_2m": -2,
+              "weather_code": 48,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794153600,
+              "interval": 900,
+              "temperature_2m": 12,
+              "weather_code": 61,
+              "is_day": 0
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794153600,
+              "interval": 900,
+              "temperature_2m": 28,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794153600,
+              "interval": 900,
+              "temperature_2m": 8,
+              "weather_code": 3,
+              "is_day": 0
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 11:00",
+      "☀ 84F/29C +31F",
+      "AUBURN 11:00",
+      "⛅ 43F/6C -11F",
+      "REYKJAVÍK 16:00",
+      "🌫 28F/-2C -25F",
+      "COPENHAGEN 17:00",
+      "🌧 54F/12C +0F",
+      "GREEN VALLEY 09:00",
+      "☀ 82F/28C +29F",
+      "BERLIN 17:00",
+      "☁ 46F/8C -7F"
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "now": "2026-11-09T16:00:00Z",
+    "label": "Hail reported in Miami model code",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 13,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794240000,
+              "interval": 900,
+              "temperature_2m": 27,
+              "weather_code": 96,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794240000,
+              "interval": 900,
+              "temperature_2m": 7,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794240000,
+              "interval": 900,
+              "temperature_2m": 5,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794240000,
+              "interval": 900,
+              "temperature_2m": 13,
+              "weather_code": 61,
+              "is_day": 0
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794240000,
+              "interval": 900,
+              "temperature_2m": 22,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794240000,
+              "interval": 900,
+              "temperature_2m": 9,
+              "weather_code": 3,
+              "is_day": 0
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 11:00",
+      "⛈ 81F/27C +25F",
+      "AUBURN 11:00",
+      "⛅ 45F/7C -11F",
+      "REYKJAVÍK 16:00",
+      "☁ 41F/5C -14F",
+      "COPENHAGEN 17:00",
+      "🌧 55F/13C +0F",
+      "GREEN VALLEY 09:00",
+      "☀ 72F/22C +16F",
+      "BERLIN 17:00",
+      "☁ 48F/9C -7F"
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "now": "2026-11-10T16:00:00Z",
+    "label": "All city temperatures available / home absent",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": null,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794326400,
+              "interval": 900,
+              "temperature_2m": 24,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794326400,
+              "interval": 900,
+              "temperature_2m": 8,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794326400,
+              "interval": 900,
+              "temperature_2m": 6,
+              "weather_code": 3,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794326400,
+              "interval": 900,
+              "temperature_2m": 14,
+              "weather_code": 61,
+              "is_day": 0
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794326400,
+              "interval": 900,
+              "temperature_2m": 23,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794326400,
+              "interval": 900,
+              "temperature_2m": 10,
+              "weather_code": 3,
+              "is_day": 0
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 11:00",
+      "☀ 75F/24C",
+      "AUBURN 11:00",
+      "⛅ 46F/8C",
+      "REYKJAVÍK 16:00",
+      "☁ 43F/6C",
+      "COPENHAGEN 17:00",
+      "🌧 57F/14C",
+      "GREEN VALLEY 09:00",
+      "☀ 73F/23C",
+      "BERLIN 17:00",
+      "☁ 50F/10C"
+    ]
+  },
+  {
+    "date": "2026-11-11",
+    "now": "2026-11-11T16:00:00Z",
+    "label": "Large north-south contrast",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Open-Meteo-shaped city responses in a proposed aggregate wrapper; all six fixed identities are retained. Generic fitting deliberately exposes whether the comparison needs a designed 3+3 layout.",
+    "input": {
+      "schema": "proposed.city_weather.aggregate.v1",
+      "synthetic": true,
+      "homeTemperatureC": 15,
+      "cities": [
+        {
+          "label": "MIAMI",
+          "identity": "Miami, Florida, United States",
+          "response": {
+            "latitude": 25.77,
+            "longitude": -80.19,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794412800,
+              "interval": 900,
+              "temperature_2m": 25,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "AUBURN",
+          "identity": "Auburn, Maine, United States",
+          "response": {
+            "latitude": 44.1,
+            "longitude": -70.23,
+            "timezone": "America/New_York",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794412800,
+              "interval": 900,
+              "temperature_2m": 9,
+              "weather_code": 2,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "REYKJAVÍK",
+          "identity": "Reykjavík, Iceland",
+          "response": {
+            "latitude": 64.15,
+            "longitude": -21.94,
+            "timezone": "Atlantic/Reykjavik",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794412800,
+              "interval": 900,
+              "temperature_2m": -7,
+              "weather_code": 73,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "COPENHAGEN",
+          "identity": "Copenhagen, Denmark",
+          "response": {
+            "latitude": 55.68,
+            "longitude": 12.57,
+            "timezone": "Europe/Copenhagen",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794412800,
+              "interval": 900,
+              "temperature_2m": 8,
+              "weather_code": 61,
+              "is_day": 0
+            }
+          }
+        },
+        {
+          "label": "GREEN VALLEY",
+          "identity": "Green Valley, Arizona, United States",
+          "response": {
+            "latitude": 31.85,
+            "longitude": -110.99,
+            "timezone": "America/Phoenix",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794412800,
+              "interval": 900,
+              "temperature_2m": 24,
+              "weather_code": 0,
+              "is_day": 1
+            }
+          }
+        },
+        {
+          "label": "BERLIN",
+          "identity": "Berlin, Germany",
+          "response": {
+            "latitude": 52.52,
+            "longitude": 13.4,
+            "timezone": "Europe/Berlin",
+            "current_units": {
+              "time": "unixtime",
+              "interval": "seconds",
+              "temperature_2m": "°C",
+              "weather_code": "wmo code",
+              "is_day": ""
+            },
+            "current": {
+              "time": 1794412800,
+              "interval": 900,
+              "temperature_2m": 11,
+              "weather_code": 3,
+              "is_day": 0
+            }
+          }
+        }
+      ]
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://open-meteo.com/en/docs"
+    ],
+    "proposalLines": [
+      "ELSEWHERE",
+      "MIAMI 11:00",
+      "☀ 77F/25C +18F",
+      "AUBURN 11:00",
+      "⛅ 48F/9C -11F",
+      "REYKJAVÍK 16:00",
+      "❄ 19F/-7C -40F",
+      "COPENHAGEN 17:00",
+      "🌧 46F/8C -13F",
+      "GREEN VALLEY 09:00",
+      "☀ 75F/24C +16F",
+      "BERLIN 17:00",
+      "☁ 52F/11C -7F"
+    ]
+  }
+]

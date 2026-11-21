@@ -1,0 +1,36 @@
+[
+  {
+    "itemId": "preview-century-1926-pooh",
+    "eventDate": "1926-10-14",
+    "sourceUrls": [
+      "https://www.hayfestival.com/news/blog.aspx?post=1812",
+      "https://my.surrey.ac.uk/events/2026-10-14-winnie-pooh-archive-visit",
+      "https://old-digitalcollections.nypl.org/items/e15bff60-426c-013f-7154-0242ac110003"
+    ],
+    "checked": "2026-10-13",
+    "method": "Institutional source pages read through browser search tool",
+    "factsParaphrased": "Hay Festival's announcement with publisher Farshore explicitly dates first publication to October 14, 1926. The University of Surrey's Shepard archive independently marks the exact centenary. NYPL's physical-book catalogue verifies the author and illustrator. Publication of the book is distinguished from the character's earlier appearances."
+  },
+  {
+    "itemId": "preview-century-1926-houdini",
+    "eventDate": "1926-10-31",
+    "sourceUrls": [
+      "https://www.loc.gov/resource/varshoud.hs051/",
+      "https://www.loc.gov/item/today-in-history/june-22/"
+    ],
+    "checked": "2026-10-13",
+    "method": "Institutional source pages read through browser search tool",
+    "factsParaphrased": "Library of Congress catalogue metadata for contemporary obituary clippings gives October 31, 1926. Its historical essay verifies age 52 and his work exposing fraudulent mediums. The card avoids the simplified punch/appendicitis causal story and adds no supernatural claim."
+  },
+  {
+    "itemId": "preview-century-1926-numbered-roads",
+    "eventDate": "1926-11-11",
+    "sourceUrls": [
+      "https://www.fhwa.dot.gov/candc/timeline.cfm",
+      "https://www.fhwa.dot.gov/infrastructure/not4f.cfm"
+    ],
+    "checked": "2026-10-13",
+    "method": "Institutional source pages read through browser search tool",
+    "factsParaphrased": "FHWA dates AASHO approval of the U.S. numbered-highway plan to November 11, 1926, followed by implementation by the states. Its historical chapter explains the continuous-number purpose. The card describes approval of a numbering system, not construction or opening of every road that day."
+  }
+]

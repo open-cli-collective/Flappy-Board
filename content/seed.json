@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "id": "word-petrichor",
+      "kind": "word_of_day",
+      "emphasis": "PETRICHOR",
+      "lines": [
+        "WORD OF THE DAY/NOUN",
+        "✨ PETRICHOR ✨",
+        "",
+        "RAIN'S EARTHY SCENT AFTER A DRY SPELL",
+        "",
+        "BEAR & THOMAS COINED THE WORD IN 1964",
+        "ITS ROOTS JOIN STONE WITH ICHOR",
+        "THE MYTHICAL FLUID IN THE VEINS OF GREEK GODS"
+      ],
+      "eventDate": null,
+      "sourceUrls": [
+        "https://www.merriam-webster.com/dictionary/petrichor",
+        "https://www.dictionary.com/browse/petrichor"
+      ],
+      "verification": "Checked 2026-10-12. Merriam-Webster confirms the rain-associated meaning and the 1964 coinage by Isabel Joy Bear and Richard Grenfell Thomas; Dictionary.com confirms the Greek stone/ichor roots. Display copy prepared 2026-10-12 as an original concise paraphrase.",
+      "reuse": "Original display wording summarizing factual meaning and etymology. Dictionary definitions, example sentences, audio, and images are not reproduced; the linked source entries retain their publishers' copyrights.",
+      "ready": true
+    },
+    {
+      "id": "word-crepuscular",
+      "kind": "word_of_day",
+      "emphasis": "CREPUSCULAR",
+      "lines": [
+        "WORD OF THE DAY/ADJ",
+        "✨ CREPUSCULAR ✨",
+        "",
+        "MOST ACTIVE WHEN DAY MEETS NIGHT",
+        "AROUND DAWN OR DUSK",
+        "",
+        "FROM LATIN CREPUSCULUM - TWILIGHT",
+        "THE ANIMAL SENSE DEVELOPED IN THE 1800S"
+      ],
+      "eventDate": null,
+      "sourceUrls": [
+        "https://www.merriam-webster.com/dictionary/crepuscular"
+      ],
+      "verification": "Checked 2026-10-12 against Merriam-Webster's zoological definition, Latin etymology, and note dating that sense to the nineteenth century. The card deliberately presents the animal-activity sense, not every meaning. Original display copy prepared 2026-10-12.",
+      "reuse": "Original display wording summarizing factual meaning and etymology. Dictionary definitions, example sentences, audio, and images are not reproduced; the linked source entry remains copyright Merriam-Webster.",
+      "ready": true
+    },
+    {
+      "id": "word-palimpsest",
+      "kind": "word_of_day",
+      "emphasis": "PALIMPSEST",
+      "lines": [
+        "WORD OF THE DAY/NOUN",
+        "✨ PALIMPSEST ✨",
+        "",
+        "A WRITING SURFACE ERASED & USED AGAIN",
+        "TRACES OF THE OLD WORDS MAY STILL SURVIVE",
+        "",
+        "THE GREEK ROOT MEANS SCRAPED AGAIN",
+        "ALSO USED FOR THINGS WITH VISIBLE OLDER LAYERS"
+      ],
+      "eventDate": null,
+      "sourceUrls": [
+        "https://www.merriam-webster.com/dictionary/palimpsest"
+      ],
+      "verification": "Checked 2026-10-12 against Merriam-Webster's two definitions, explanation of recoverable earlier writing, and etymology through Latin from Greek palimpsestos. Original display copy prepared 2026-10-12; no particular manuscript or recovery date is asserted.",
+      "reuse": "Original display wording summarizing factual meanings and etymology. Dictionary definitions, example sentences, audio, and images are not reproduced; the linked source entry remains copyright Merriam-Webster.",
+      "ready": true
+    },
+    {
+      "id": "word-sesquipedalian",
+      "kind": "word_of_day",
+      "emphasis": "SESQUIPEDALIAN",
+      "lines": [
+        "WORD OF THE DAY/ADJ",
+        "✨ SESQUIPEDALIAN ✨",
+        "",
+        "FOND OF WORDS WITH PLENTY OF SYLLABLES",
+        "",
+        "LATIN SESQUIPEDALIS MEANT 1.5 FEET LONG",
+        "HORACE USED THE IMAGE TO TEASE LONG WORDS",
+        "A RATHER FITTING WORD FOR LONG WORDS"
+      ],
+      "eventDate": null,
+      "sourceUrls": [
+        "https://www.merriam-webster.com/dictionary/sesquipedalian"
+      ],
+      "verification": "Checked 2026-10-12 against Merriam-Webster's long-word senses, Latin sesquipedalis etymology, and explanation of Horace's use in Ars poetica. The final line is original wordplay. Original display copy prepared 2026-10-12.",
+      "reuse": "Original display wording summarizing factual meaning and etymology, with original closing wordplay. Dictionary definitions, example sentences, audio, and images are not reproduced; the linked source entry remains copyright Merriam-Webster.",
+      "ready": true
+    },
+    {
+      "id": "met-544227-william",
+      "kind": "met_object",
+      "lines": [
+        "THE MET/WILLIAM THE HIPPO",
+        "EGYPT/CIRCA 1961-1878 BCE",
+        "FAIENCE - GLAZED QUARTZ-BASED CERAMIC",
+        "",
+        "THREE LEGS WERE PROBABLY BROKEN IN ANTIQUITY",
+        "TO KEEP THE FIGURE FROM HARMING THE DEAD",
+        "ACCORDING TO ANCIENT EGYPTIAN BELIEF",
+        "THE MISSING LEGS HAVE SINCE BEEN RESTORED"
+      ],
+      "eventDate": null,
+      "sourceUrls": [
+        "https://www.metmuseum.org/art/collection/search/544227",
+        "https://www.metmuseum.org/hubs/open-access"
+      ],
+      "verification": "Checked 2026-10-12 against The Met catalog, object 544227, accession 17.9.1. Confirmed Egypt, faience, circa 1961-1878 B.C., and three restored legs. The catalog's uncertainty about purposeful breakage is retained with 'probably', and the protective purpose is explicitly framed as ancient belief. Original display copy prepared 2026-10-12.",
+      "reuse": "Basic object metadata is available under The Met Open Access CC0 policy. Interpretive facts are originally worded paraphrases of the linked catalog entry; no catalog prose or artwork image is reproduced. Credit: The Metropolitan Museum of Art, Gift of Edward S. Harkness, 1917.",
+      "ready": true
+    },
+    {
+      "id": "met-193606-clockwork-globe",
+      "kind": "met_object",
+      "lines": [
+        "THE MET/CELESTIAL GLOBE WITH CLOCKWORK",
+        "GERHARD EMMOSER/VIENNA/1579",
+        "",
+        "PEGASUS HOLDS A SILVER MAP OF THE STARS",
+        "ITS CLOCKWORK ONCE TURNED THE GLOBE",
+        "& MOVED A SMALL SUN ALONG ITS YEARLY PATH",
+        "",
+        "AN IMPERIAL CLOCK THAT MODELED THE HEAVENS"
+      ],
+      "eventDate": null,
+      "sourceUrls": [
+        "https://www.metmuseum.org/art/collection/search/193606",
+        "https://www.metmuseum.org/hubs/open-access"
+      ],
+      "verification": "Checked 2026-10-12 against The Met catalog, object 193606, accession 17.190.636. Confirmed maker Gerhard Emmoser, Vienna, 1579, silver globe on Pegasus, imperial ownership, and the original globe/sun clockwork. Past tense preserves the catalog's statement that the drive connection is now missing. Original display copy prepared 2026-10-12.",
+      "reuse": "Basic object metadata is available under The Met Open Access CC0 policy. Interpretive facts are originally worded paraphrases of the linked catalog entry; no catalog prose or artwork image is reproduced. Credit: The Metropolitan Museum of Art, Gift of J. Pierpont Morgan, 1917.",
+      "ready": true
+    },
+    {
+      "id": "met-461365-lion-aquamanile",
+      "kind": "met_object",
+      "lines": [
+        "THE MET/A LION FOR HANDWASHING",
+        "BRONZE AQUAMANILE/NORTH GERMANY",
+        "CIRCA 1230 OR EARLY 19TH CENTURY",
+        "",
+        "THIS LION IS A VESSEL FOR WASHING HANDS",
+        "BUT ITS AGE REMAINS AN OPEN QUESTION",
+        "MEDIEVAL CRAFT OR A MUCH LATER REVIVAL?",
+        "TECHNICAL CLUES SUGGEST THE LATER DATE"
+      ],
+      "eventDate": null,
+      "sourceUrls": [
+        "https://www.metmuseum.org/art/collection/search/461365",
+        "https://www.metmuseum.org/hubs/open-access"
+      ],
+      "verification": "Checked 2026-10-12 against The Met catalog, object 461365, accession 1975.1.1410. Confirmed bronze, northern German attribution, handwashing function, and the explicitly disputed date: circa 1230 or early nineteenth century. No exact year or certain medieval origin is asserted. Original display copy prepared 2026-10-12.",
+      "reuse": "Basic object metadata is available under The Met Open Access CC0 policy. Interpretive facts are originally worded paraphrases of the linked catalog entry; no catalog prose or artwork image is reproduced. Credit: The Metropolitan Museum of Art, Robert Lehman Collection, 1975.",
+      "ready": true
+    }
+  ]
+}

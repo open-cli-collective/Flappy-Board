@@ -1,0 +1,16 @@
+{
+  "source": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-09-13T00%3A00%3A00&endtime=2026-10-13T00%3A00%3A00&minmagnitude=6&orderby=time&limit=200",
+  "original_generated_ms": 1791889751000,
+  "original_feature_count": 9,
+  "original_sha256": "4808626edd931ff88f4dd3a3bbc9e32add441973a1cee577dc977ec9dac5151a",
+  "preserved_subset": "usgs-selected-original.json",
+  "preview_location": {
+    "postal_code": "02108",
+    "latitude": 42.36,
+    "longitude": -71.06,
+    "timezone": "America/New_York",
+    "elevation": 0.0
+  },
+  "replay_caveat": "Only timestamps are shifted together; magnitude, place and geometry remain original. Synthetic cases are separately labeled.",
+  "documentation": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php"
+}

@@ -1,0 +1,1270 @@
+[
+  {
+    "date": "2026-10-13",
+    "now": "2026-10-13T16:00:00Z",
+    "label": "Early autumn ledger",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-10-13T10:55:00Z",
+        "sunsetUtc": "2026-10-13T22:07:00Z",
+        "solarNoonUtc": "2026-10-13T16:31:00Z",
+        "daylightSeconds": 40320,
+        "yesterdayDaylightSeconds": 40482,
+        "sevenDaysAgoDaylightSeconds": 41454,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 06:55",
+      "SUNSET 18:07",
+      "SOLAR NOON 12:31",
+      "DAYLIGHT 11H 12M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-10-14",
+    "now": "2026-10-14T16:00:00Z",
+    "label": "Civil dawn variant",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-10-14T10:56:12Z",
+        "sunsetUtc": "2026-10-14T22:05:30Z",
+        "solarNoonUtc": "2026-10-14T16:30:51Z",
+        "daylightSeconds": 40158,
+        "yesterdayDaylightSeconds": 40320,
+        "sevenDaysAgoDaylightSeconds": 41292,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null,
+        "civilDawnUtc": "2026-10-14T10:27:12Z",
+        "civilDuskUtc": "2026-10-14T22:34:30Z"
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 06:56",
+      "SUNSET 18:05",
+      "SOLAR NOON 12:30",
+      "DAYLIGHT 11H 09M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK",
+      "CIVIL DAWN 06:27",
+      "CIVIL DUSK 18:34"
+    ]
+  },
+  {
+    "date": "2026-10-15",
+    "now": "2026-10-15T16:00:00Z",
+    "label": "Sunset countdown",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-10-15T10:57:24Z",
+        "sunsetUtc": "2026-10-15T22:04:00Z",
+        "solarNoonUtc": "2026-10-15T16:30:42Z",
+        "daylightSeconds": 39996,
+        "yesterdayDaylightSeconds": 40158,
+        "sevenDaysAgoDaylightSeconds": 41130,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 06:57",
+      "SUNSET 18:04",
+      "SOLAR NOON 12:30",
+      "DAYLIGHT 11H 07M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK",
+      "SUNSET IN ~6H 04M"
+    ]
+  },
+  {
+    "date": "2026-10-16",
+    "now": "2026-10-16T16:00:00Z",
+    "label": "Longer yesterday",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-10-16T10:58:36Z",
+        "sunsetUtc": "2026-10-16T22:02:30Z",
+        "solarNoonUtc": "2026-10-16T16:30:33Z",
+        "daylightSeconds": 39834,
+        "yesterdayDaylightSeconds": 39996,
+        "sevenDaysAgoDaylightSeconds": 40968,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 06:58",
+      "SUNSET 18:02",
+      "SOLAR NOON 12:30",
+      "DAYLIGHT 11H 04M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-10-17",
+    "now": "2026-10-17T16:00:00Z",
+    "label": "A week of shortening",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-10-17T10:59:48Z",
+        "sunsetUtc": "2026-10-17T22:01:00Z",
+        "solarNoonUtc": "2026-10-17T16:30:24Z",
+        "daylightSeconds": 39672,
+        "yesterdayDaylightSeconds": 39834,
+        "sevenDaysAgoDaylightSeconds": 40806,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 06:59",
+      "SUNSET 18:01",
+      "SOLAR NOON 12:30",
+      "DAYLIGHT 11H 01M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-10-18",
+    "now": "2026-10-18T16:00:00Z",
+    "label": "Solar noon off the clock hour",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-10-18T11:01:00Z",
+        "sunsetUtc": "2026-10-18T21:59:30Z",
+        "solarNoonUtc": "2026-10-18T16:30:15Z",
+        "daylightSeconds": 39510,
+        "yesterdayDaylightSeconds": 39672,
+        "sevenDaysAgoDaylightSeconds": 40644,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 07:01",
+      "SUNSET 17:59",
+      "SOLAR NOON 12:30",
+      "DAYLIGHT 10H 58M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-10-19",
+    "now": "2026-10-19T16:00:00Z",
+    "label": "Minute rounding",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-10-19T11:02:12Z",
+        "sunsetUtc": "2026-10-19T21:58:00Z",
+        "solarNoonUtc": "2026-10-19T16:30:06Z",
+        "daylightSeconds": 39348,
+        "yesterdayDaylightSeconds": 39510,
+        "sevenDaysAgoDaylightSeconds": 40482,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 07:02",
+      "SUNSET 17:58",
+      "SOLAR NOON 12:30",
+      "DAYLIGHT 10H 56M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-10-20",
+    "now": "2026-10-20T16:00:00Z",
+    "label": "Seconds retained in change",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-10-20T11:03:24Z",
+        "sunsetUtc": "2026-10-20T21:56:30Z",
+        "solarNoonUtc": "2026-10-20T16:29:57Z",
+        "daylightSeconds": 39186,
+        "yesterdayDaylightSeconds": 39348,
+        "sevenDaysAgoDaylightSeconds": 40320,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 07:03",
+      "SUNSET 17:56",
+      "SOLAR NOON 12:29",
+      "DAYLIGHT 10H 53M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-10-21",
+    "now": "2026-10-21T16:00:00Z",
+    "label": "Wide weekly difference",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-10-21T11:04:36Z",
+        "sunsetUtc": "2026-10-21T21:55:00Z",
+        "solarNoonUtc": "2026-10-21T16:29:48Z",
+        "daylightSeconds": 39024,
+        "yesterdayDaylightSeconds": 39186,
+        "sevenDaysAgoDaylightSeconds": 40158,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 07:04",
+      "SUNSET 17:55",
+      "SOLAR NOON 12:29",
+      "DAYLIGHT 10H 50M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-10-22",
+    "now": "2026-10-22T16:00:00Z",
+    "label": "Dawn and dusk comparison",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-10-22T11:05:48Z",
+        "sunsetUtc": "2026-10-22T21:53:30Z",
+        "solarNoonUtc": "2026-10-22T16:29:39Z",
+        "daylightSeconds": 38862,
+        "yesterdayDaylightSeconds": 39024,
+        "sevenDaysAgoDaylightSeconds": 39996,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null,
+        "civilDawnUtc": "2026-10-22T10:36:48Z",
+        "civilDuskUtc": "2026-10-22T22:22:30Z"
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 07:05",
+      "SUNSET 17:53",
+      "SOLAR NOON 12:29",
+      "DAYLIGHT 10H 48M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK",
+      "CIVIL DAWN 06:36",
+      "CIVIL DUSK 18:22"
+    ]
+  },
+  {
+    "date": "2026-10-23",
+    "now": "2026-10-23T16:00:00Z",
+    "label": "Late October ledger",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-10-23T11:07:00Z",
+        "sunsetUtc": "2026-10-23T21:52:00Z",
+        "solarNoonUtc": "2026-10-23T16:29:30Z",
+        "daylightSeconds": 38700,
+        "yesterdayDaylightSeconds": 38862,
+        "sevenDaysAgoDaylightSeconds": 39834,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 07:07",
+      "SUNSET 17:52",
+      "SOLAR NOON 12:29",
+      "DAYLIGHT 10H 45M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-10-24",
+    "now": "2026-10-24T16:00:00Z",
+    "label": "European DST has no effect here",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-10-24T11:08:12Z",
+        "sunsetUtc": "2026-10-24T21:50:30Z",
+        "solarNoonUtc": "2026-10-24T16:29:21Z",
+        "daylightSeconds": 38538,
+        "yesterdayDaylightSeconds": 38700,
+        "sevenDaysAgoDaylightSeconds": 39672,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 07:08",
+      "SUNSET 17:50",
+      "SOLAR NOON 12:29",
+      "DAYLIGHT 10H 42M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-10-25",
+    "now": "2026-10-25T16:00:00Z",
+    "label": "US zone remains daylight time",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-10-25T11:09:24Z",
+        "sunsetUtc": "2026-10-25T21:49:00Z",
+        "solarNoonUtc": "2026-10-25T16:29:12Z",
+        "daylightSeconds": 38376,
+        "yesterdayDaylightSeconds": 38538,
+        "sevenDaysAgoDaylightSeconds": 39510,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 07:09",
+      "SUNSET 17:49",
+      "SOLAR NOON 12:29",
+      "DAYLIGHT 10H 40M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-10-26",
+    "now": "2026-10-26T16:00:00Z",
+    "label": "Compact total daylight",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-10-26T11:10:36Z",
+        "sunsetUtc": "2026-10-26T21:47:30Z",
+        "solarNoonUtc": "2026-10-26T16:29:03Z",
+        "daylightSeconds": 38214,
+        "yesterdayDaylightSeconds": 38376,
+        "sevenDaysAgoDaylightSeconds": 39348,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 07:10",
+      "SUNSET 17:47",
+      "SOLAR NOON 12:29",
+      "DAYLIGHT 10H 37M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-10-27",
+    "now": "2026-10-27T16:00:00Z",
+    "label": "Theoretical sunrise label",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-10-27T11:11:48Z",
+        "sunsetUtc": "2026-10-27T21:46:00Z",
+        "solarNoonUtc": "2026-10-27T16:28:54Z",
+        "daylightSeconds": 38052,
+        "yesterdayDaylightSeconds": 38214,
+        "sevenDaysAgoDaylightSeconds": 39186,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 07:11",
+      "SUNSET 17:46",
+      "SOLAR NOON 12:28",
+      "DAYLIGHT 10H 34M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-10-28",
+    "now": "2026-10-28T16:00:00Z",
+    "label": "Ten-hour threshold approaching",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-10-28T11:13:00Z",
+        "sunsetUtc": "2026-10-28T21:44:30Z",
+        "solarNoonUtc": "2026-10-28T16:28:45Z",
+        "daylightSeconds": 37890,
+        "yesterdayDaylightSeconds": 38052,
+        "sevenDaysAgoDaylightSeconds": 39024,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 07:13",
+      "SUNSET 17:44",
+      "SOLAR NOON 12:28",
+      "DAYLIGHT 10H 32M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-10-29",
+    "now": "2026-10-29T16:00:00Z",
+    "label": "Week comparison survives month end",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-10-29T11:14:12Z",
+        "sunsetUtc": "2026-10-29T21:43:00Z",
+        "solarNoonUtc": "2026-10-29T16:28:36Z",
+        "daylightSeconds": 37728,
+        "yesterdayDaylightSeconds": 37890,
+        "sevenDaysAgoDaylightSeconds": 38862,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 07:14",
+      "SUNSET 17:43",
+      "SOLAR NOON 12:28",
+      "DAYLIGHT 10H 29M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-10-30",
+    "now": "2026-10-30T16:00:00Z",
+    "label": "One date / one deterministic ledger",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-10-30T11:15:24Z",
+        "sunsetUtc": "2026-10-30T21:41:30Z",
+        "solarNoonUtc": "2026-10-30T16:28:27Z",
+        "daylightSeconds": 37566,
+        "yesterdayDaylightSeconds": 37728,
+        "sevenDaysAgoDaylightSeconds": 38700,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 07:15",
+      "SUNSET 17:41",
+      "SOLAR NOON 12:28",
+      "DAYLIGHT 10H 26M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-10-31",
+    "now": "2026-10-31T16:00:00Z",
+    "label": "Last day before US fallback",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-10-31T11:16:36Z",
+        "sunsetUtc": "2026-10-31T21:40:00Z",
+        "solarNoonUtc": "2026-10-31T16:28:18Z",
+        "daylightSeconds": 37404,
+        "yesterdayDaylightSeconds": 37566,
+        "sevenDaysAgoDaylightSeconds": 38538,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 07:16",
+      "SUNSET 17:40",
+      "SOLAR NOON 12:28",
+      "DAYLIGHT 10H 23M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-11-01",
+    "now": "2026-11-01T16:00:00Z",
+    "label": "Fallback does not create daylight",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-11-01T11:17:48Z",
+        "sunsetUtc": "2026-11-01T21:38:30Z",
+        "solarNoonUtc": "2026-11-01T16:28:09Z",
+        "daylightSeconds": 37242,
+        "yesterdayDaylightSeconds": 37404,
+        "sevenDaysAgoDaylightSeconds": 38376,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 06:17",
+      "SUNSET 16:38",
+      "SOLAR NOON 11:28",
+      "DAYLIGHT 10H 21M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "now": "2026-11-02T16:00:00Z",
+    "label": "Solar noon now reads before twelve",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-11-02T11:19:00Z",
+        "sunsetUtc": "2026-11-02T21:37:00Z",
+        "solarNoonUtc": "2026-11-02T16:28:00Z",
+        "daylightSeconds": 37080,
+        "yesterdayDaylightSeconds": 37242,
+        "sevenDaysAgoDaylightSeconds": 38214,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 06:19",
+      "SUNSET 16:37",
+      "SOLAR NOON 11:28",
+      "DAYLIGHT 10H 18M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "now": "2026-11-03T16:00:00Z",
+    "label": "Early sunset clock",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-11-03T11:20:12Z",
+        "sunsetUtc": "2026-11-03T21:35:30Z",
+        "solarNoonUtc": "2026-11-03T16:27:51Z",
+        "daylightSeconds": 36918,
+        "yesterdayDaylightSeconds": 37080,
+        "sevenDaysAgoDaylightSeconds": 38052,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 06:20",
+      "SUNSET 16:35",
+      "SOLAR NOON 11:27",
+      "DAYLIGHT 10H 15M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-11-04",
+    "now": "2026-11-04T16:00:00Z",
+    "label": "Civil twilight adds usable light",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-11-04T11:21:24Z",
+        "sunsetUtc": "2026-11-04T21:34:00Z",
+        "solarNoonUtc": "2026-11-04T16:27:42Z",
+        "daylightSeconds": 36756,
+        "yesterdayDaylightSeconds": 36918,
+        "sevenDaysAgoDaylightSeconds": 37890,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null,
+        "civilDawnUtc": "2026-11-04T10:52:24Z",
+        "civilDuskUtc": "2026-11-04T22:03:00Z"
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 06:21",
+      "SUNSET 16:34",
+      "SOLAR NOON 11:27",
+      "DAYLIGHT 10H 13M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK",
+      "CIVIL DAWN 05:52",
+      "CIVIL DUSK 17:03"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "now": "2026-11-05T16:00:00Z",
+    "label": "Steady shrinking day",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-11-05T11:22:36Z",
+        "sunsetUtc": "2026-11-05T21:32:30Z",
+        "solarNoonUtc": "2026-11-05T16:27:33Z",
+        "daylightSeconds": 36594,
+        "yesterdayDaylightSeconds": 36756,
+        "sevenDaysAgoDaylightSeconds": 37728,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 06:22",
+      "SUNSET 16:32",
+      "SOLAR NOON 11:27",
+      "DAYLIGHT 10H 10M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "now": "2026-11-06T16:00:00Z",
+    "label": "Long nights approaching",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-11-06T11:23:48Z",
+        "sunsetUtc": "2026-11-06T21:31:00Z",
+        "solarNoonUtc": "2026-11-06T16:27:24Z",
+        "daylightSeconds": 36432,
+        "yesterdayDaylightSeconds": 36594,
+        "sevenDaysAgoDaylightSeconds": 37566,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 06:23",
+      "SUNSET 16:31",
+      "SOLAR NOON 11:27",
+      "DAYLIGHT 10H 07M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-11-07",
+    "now": "2026-11-07T16:00:00Z",
+    "label": "Rounded sunset countdown",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "02108",
+        "latitude": 42.36,
+        "longitude": -71.06,
+        "elevation": 0.0,
+        "timezone": "America/New_York"
+      },
+      "derived": {
+        "sunriseUtc": "2026-11-07T11:25:00Z",
+        "sunsetUtc": "2026-11-07T21:29:30Z",
+        "solarNoonUtc": "2026-11-07T16:27:15Z",
+        "daylightSeconds": 36270,
+        "yesterdayDaylightSeconds": 36432,
+        "sevenDaysAgoDaylightSeconds": 37404,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 06:25",
+      "SUNSET 16:29",
+      "SOLAR NOON 11:27",
+      "DAYLIGHT 10H 04M",
+      "-2M 42S TODAY",
+      "-18M 54S THIS WEEK",
+      "SUNSET IN ~5H 30M"
+    ]
+  },
+  {
+    "date": "2026-11-08",
+    "now": "2026-11-08T16:00:00Z",
+    "label": "Near-equatorial short change",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "00000",
+        "latitude": 0.0,
+        "longitude": -78.5,
+        "elevation": 0.0,
+        "timezone": "America/Guayaquil"
+      },
+      "derived": {
+        "sunriseUtc": "2026-11-08T11:58:00Z",
+        "sunsetUtc": "2026-11-09T00:07:00Z",
+        "solarNoonUtc": "2026-11-08T18:02:30Z",
+        "daylightSeconds": 43740,
+        "yesterdayDaylightSeconds": 43739,
+        "sevenDaysAgoDaylightSeconds": 43732,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 06:58",
+      "SUNSET 19:07",
+      "SOLAR NOON 13:02",
+      "DAYLIGHT 12H 09M",
+      "+0M 01S TODAY",
+      "+0M 08S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "now": "2026-11-09T16:00:00Z",
+    "label": "Southern growing daylight",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "00000",
+        "latitude": -33.87,
+        "longitude": 151.21,
+        "elevation": 0.0,
+        "timezone": "Australia/Sydney"
+      },
+      "derived": {
+        "sunriseUtc": "2026-11-09T18:48:00Z",
+        "sunsetUtc": "2026-11-10T08:33:00Z",
+        "solarNoonUtc": "2026-11-10T01:40:30Z",
+        "daylightSeconds": 49500,
+        "yesterdayDaylightSeconds": 49388,
+        "sevenDaysAgoDaylightSeconds": 48680,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": null
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "SUNRISE 05:48",
+      "SUNSET 19:33",
+      "SOLAR NOON 12:40",
+      "DAYLIGHT 13H 45M",
+      "+1M 52S TODAY",
+      "+13M 40S THIS WEEK"
+    ]
+  },
+  {
+    "date": "2026-11-10",
+    "now": "2026-11-10T16:00:00Z",
+    "label": "Polar night / no sunrise",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "00000",
+        "latitude": 89,
+        "longitude": 0,
+        "elevation": 0.0,
+        "timezone": "UTC"
+      },
+      "derived": {
+        "sunriseUtc": null,
+        "sunsetUtc": null,
+        "solarNoonUtc": "2026-11-10T12:00:00Z",
+        "daylightSeconds": 0,
+        "yesterdayDaylightSeconds": 0,
+        "sevenDaysAgoDaylightSeconds": 0,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": "night"
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "THE SUN STAYS BELOW",
+      "THE HORIZON TODAY",
+      "DAYLIGHT 0H 00M"
+    ]
+  },
+  {
+    "date": "2026-11-11",
+    "now": "2026-11-11T16:00:00Z",
+    "label": "Polar day / no sunset",
+    "provenance": "Synthetic design proposal; no production adapter or verified prediction",
+    "note": "Derived times are invented but internally consistent layout inputs, not an ephemeris calculation. UTC elapsed intervals govern duration and changes; polar/hemisphere scenarios explicitly override the observer.",
+    "input": {
+      "schema": "proposed.local.daylight_ledger.v1",
+      "synthetic": true,
+      "observer": {
+        "postal_code": "00000",
+        "latitude": -89,
+        "longitude": 0,
+        "elevation": 0.0,
+        "timezone": "UTC"
+      },
+      "derived": {
+        "sunriseUtc": null,
+        "sunsetUtc": null,
+        "solarNoonUtc": "2026-11-11T12:00:00Z",
+        "daylightSeconds": 86400,
+        "yesterdayDaylightSeconds": 86400,
+        "sevenDaysAgoDaylightSeconds": 86400,
+        "definition": "conventional apparent sunrise/sunset at solar center -0.833 degrees",
+        "polarState": "day"
+      }
+    },
+    "expected": "unimplemented",
+    "sourceUrls": [
+      "https://rhodesmill.org/skyfield/almanac.html",
+      "https://gml.noaa.gov/grad/solcalc/calcdetails.html"
+    ],
+    "proposalLines": [
+      "THE DAYLIGHT LEDGER",
+      "THE SUN STAYS ABOVE",
+      "THE HORIZON TODAY",
+      "DAYLIGHT 24H 00M"
+    ]
+  }
+]

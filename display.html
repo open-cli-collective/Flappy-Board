@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flappy Board</title>
+<style>
+  :root{color-scheme:dark;background:#000;color:#eee;font:16px system-ui}
+  html,body{margin:0;width:100%;height:100%;overflow:hidden;cursor:none}
+  [hidden]{display:none!important}
+  #stage{position:absolute;left:50%;top:calc((100% - var(--credit-space,0px))/2);transform:translate(-50%,-50%) scale(var(--scale,1))}
+  #display{width:100vw}
+  #demo{position:fixed;top:16px;right:16px;padding:8px 12px;border:1px solid #ffcb69;border-radius:5px;background:#322100;color:#ffdc94;font-size:13px;font-weight:700;letter-spacing:.1em}
+  #credit{position:fixed;bottom:8px;left:12px;right:12px;text-align:center;color:#9aa3ab;font-size:11px}
+  #status{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  html.controls-visible,html.controls-visible body,html:has(#transport :focus-visible),html:has(#transport :focus-visible) body,html:has(#transport:hover),html:has(#transport:hover) body{cursor:auto}
+  #transport{position:fixed;bottom:calc(var(--credit-space,0px) + 14px);left:50%;transform:translate(-50%,8px);display:flex;flex-direction:column;align-items:center;gap:8px;max-width:calc(100% - 24px);opacity:0;pointer-events:none;transition:opacity .16s,transform .16s}
+  .controls-visible #transport,#transport:has(:focus-visible),#transport:hover{opacity:1;pointer-events:auto;transform:translate(-50%,0)}
+  .transport-buttons{display:flex;gap:4px;padding:6px;border:1px solid #444a50;border-radius:14px;background:#15181cf2;box-shadow:0 3px 14px #0008}
+  #transport button{width:48px;min-height:44px;padding:4px;border:0;border-radius:8px;background:transparent;color:#fff;font:22px system-ui;cursor:pointer}
+  #transport #channels{width:auto;padding:4px 12px;font-size:14px;font-weight:600}
+  #transport button:hover{background:#353b43}
+  #transport button:focus-visible{outline:2px solid #ffcb69;outline-offset:1px;background:#353b43}
+  #transport button:disabled,#transport button[aria-disabled="true"]{opacity:.45;cursor:wait}
+  #playback-error,#controls-error{max-width:400px;margin:0;padding:8px 12px;border-radius:8px;background:#3b2018;color:#ffddd0;font-size:13px;text-align:center;overflow-wrap:anywhere}
+  @media(hover:none),(pointer:coarse){#transport{opacity:1;pointer-events:auto;transform:translate(-50%,0)}}
+  @media(prefers-reduced-motion:reduce){#transport{transition:none}}
+</style>
+<main id="stage"><div id="display" hidden></div></main>
+<aside id="demo" hidden>DEMO · SAMPLE CONTENT</aside>
+<footer id="credit" hidden></footer>
+<nav id="transport" aria-label="Board controls">
+  <p id="playback-error" role="alert" hidden></p>
+  <p id="controls-error" role="alert" hidden></p>
+  <div class="transport-buttons">
+    <button id="previous" type="button" aria-label="Previous message" title="Previous message" disabled>⬅️</button>
+    <button id="pause" type="button" aria-label="Pause playback" title="Pause playback" disabled>⏸️</button>
+    <button id="next" type="button" aria-label="Next message" title="Next message" disabled>➡️</button>
+    <button id="channels" type="button" aria-label="Open Channels (C)" aria-keyshortcuts="C" title="Open Channels (C)">Channels</button>
+  </div>
+</nav>
+<p id="status" role="status">Starting Flappy Board</p>
+<script src="visuals.js"></script>
+<script src="core.js"></script>
+<script src="board.js"></script>
+<script src="display.js"></script>
+</html>

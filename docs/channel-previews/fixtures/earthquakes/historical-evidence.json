@@ -1,0 +1,9 @@
+{
+  "source": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-09-13T00%3A00%3A00&endtime=2026-10-13T00%3A00%3A00&minmagnitude=6&orderby=time&limit=200",
+  "attempted_at": "2026-10-13T11:09:01.921641+00:00",
+  "context": "Bounded historical lookup for public-data lineage in previews; no home coordinates.",
+  "status": "success",
+  "bytes": 7885,
+  "record_count": 9,
+  "original_file": "usgs-fdsn-sep13-oct12-original.json"
+}

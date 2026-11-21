@@ -1,0 +1,27 @@
+{
+  "context": "Public point derived from official alert polygon; synthetic postal code and UTC for isolated QA, not configured home.",
+  "alert_id": "urn:oid:2.49.0.1.840.0.e911d7d8f4e808cb649a251567412476cb9a1b85.002.1",
+  "event": "Flood Warning",
+  "source": "https://api.weather.gov/alerts/active",
+  "point": {
+    "postal_code": "00000",
+    "latitude": 33.88495,
+    "longitude": -80.98656,
+    "timezone": "UTC",
+    "elevation": 0.0
+  },
+  "point_source": "https://api.weather.gov/alerts/active?point=33.88495%2C-80.98656",
+  "fetched_at": "2026-10-13T10:52:44.400830+00:00",
+  "point_events": [
+    "Flood Warning"
+  ],
+  "preview_location": {
+    "postal_code": "02108",
+    "latitude": 42.36,
+    "longitude": -71.06,
+    "timezone": "America/New_York",
+    "elevation": 0.0
+  },
+  "replay_caveat": "South Carolina source reused only for formatting; not a Boston warning.",
+  "documentation": "https://www.weather.gov/documentation/services-web-alerts"
+}

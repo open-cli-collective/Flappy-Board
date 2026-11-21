@@ -1,0 +1,50 @@
+{
+  "location": {
+    "postalCode": ""
+  },
+  "database": "almanac.sqlite3",
+  "contentPack": null,
+  "demo": false,
+  "interrupts": {
+    "aircraft": true,
+    "space": true
+  },
+  "providers": {
+    "location": {
+      "intervalSeconds": 1800,
+      "maxRequestsPerDay": 4
+    },
+    "weather": {
+      "intervalSeconds": 1800,
+      "maxRequestsPerDay": 48
+    },
+    "aircraft": {
+      "intervalSeconds": 60,
+      "maxRequestsPerDay": 1440
+    },
+    "routes": {
+      "intervalSeconds": 21600,
+      "maxRequestsPerDay": 12
+    },
+    "alerts": {
+      "intervalSeconds": 600,
+      "maxRequestsPerDay": 144
+    },
+    "earthquakes": {
+      "intervalSeconds": 900,
+      "maxRequestsPerDay": 96
+    }
+  },
+  "display": {
+    "columns": 22,
+    "rows": 6,
+    "transition": {
+      "type": "wave",
+      "direction": "left-to-right",
+      "durationMs": 1200,
+      "sweepMs": 400,
+      "maxFlips": 6,
+      "glyphCycle": " ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.,!?-:/"
+    }
+  }
+}

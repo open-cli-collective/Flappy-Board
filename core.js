@@ -3,7 +3,7 @@
   'use strict';
   const segmenter=new Intl.Segmenter(undefined,{granularity:'grapheme'});
   const graphemes=text=>Array.from(segmenter.segment(text),item=>item.segment);
-  const defaults={columns:22,rows:6,aspectRatio:.525,characterScale:1,faceColor:'#2a2f37',textColor:'#f0f0e9',frameColor:null,fontFamily:'"Helvetica Neue",Arial,sans-serif',reducedMotion:'system',transition:{type:'wave',direction:'left-to-right',durationMs:1800,sweepMs:900}};
+  const defaults={aspectRatio:.525,characterScale:1,faceColor:'#2a2f37',textColor:'#f0f0e9',frameColor:null,fontFamily:'"Helvetica Neue",Arial,sans-serif',reducedMotion:'system',transition:{type:'wave',direction:'left-to-right',durationMs:1800,sweepMs:900,maxFlips:1,glyphCycle:' ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.,!?-:/'}};
   const clone=value=>JSON.parse(JSON.stringify(value));
   const object=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);
   function fail(message){throw new TypeError(message);}
@@ -11,17 +11,21 @@
   function number(value,min,max,path,integer=false){if(!Number.isFinite(value)||value<min||value>max||(integer&&!Number.isInteger(value)))fail(`${path} must be ${integer?'an integer':'a number'} between ${min} and ${max}`);return value;}
   function color(value,path){if(typeof value!=='string'||!/^#[\da-f]{6}$/i.test(value))fail(path+' must be #RRGGBB');return value;}
   function transition(value={},base=defaults.transition,cell=false){
-    keys(value,['type','direction','durationMs','sweepMs'],'transition');
-    const t={...base,...value};
+    keys(value,['type','direction','durationMs','sweepMs','maxFlips','glyphCycle'],'transition');
+    const t={...defaults.transition,...base,...value};
     if(!['instant','flip','wave'].includes(t.type)||(cell&&t.type==='wave'))fail('Unsupported transition type');
     if(!['left-to-right','right-to-left','top-to-bottom','bottom-to-top'].includes(t.direction))fail('Unsupported transition direction');
     number(t.durationMs,0,60000,'durationMs');number(t.sweepMs,0,60000,'sweepMs');
+    number(t.maxFlips,1,10,'maxFlips',true);
+    if(typeof t.glyphCycle!=='string'||/[\t\r\n]/.test(t.glyphCycle))fail('glyphCycle must be a string without tabs or newlines');
+    const glyphs=graphemes(t.glyphCycle);if(glyphs.length<2||glyphs.length>256||new Set(glyphs).size!==glyphs.length)fail('glyphCycle must contain 2–256 unique graphemes');
     if(t.type==='instant'){t.durationMs=0;t.sweepMs=0;}
     else {if(t.durationMs===0)fail('Animated durationMs must be greater than zero');if(t.type==='flip')t.sweepMs=0;else if(t.sweepMs>=t.durationMs)fail('sweepMs must be less than durationMs');}
     return t;
   }
   function config(patch={},previous=defaults){
-    keys(patch,Object.keys(defaults),'config');const c={...previous,...patch};
+    keys(patch,['columns','rows',...Object.keys(defaults)],'config');const c={...previous,...patch};
+    if(c.columns===undefined||c.rows===undefined)fail('Initial configuration requires explicit columns and rows');
     number(c.columns,1,64,'columns',true);number(c.rows,1,32,'rows',true);if(c.columns*c.rows>1024)fail('Maximum board size is 1024 cells');
     number(c.aspectRatio,.25,2,'aspectRatio');number(c.characterScale,.25,2,'characterScale');
     color(c.faceColor,'faceColor');color(c.textColor,'textColor');if(c.frameColor!==null)color(c.frameColor,'frameColor');
@@ -31,6 +35,11 @@
   }
   function face(value,path){
     if(typeof value==='string'){if(/[\t\r\n]/.test(value)||graphemes(value).length!==1)fail(path+' must contain exactly one grapheme');return {text:value,color:null};}
+    keys(value,['text','textColor','color'],path);
+    if('text' in value){
+      keys(value,['text','textColor'],path);if(typeof value.text!=='string')fail(path+'.text must be a string');
+      const glyph=face(value.text,path+'.text');if(value.textColor!==undefined)glyph.textColor=color(value.textColor,path+'.textColor');return glyph;
+    }
     keys(value,['color'],path);return {text:'',color:color(value.color,path+'.color')};
   }
   function position(at,c,path){keys(at,['x','y'],path);number(at.x,0,1000000,path+'.x',true);number(at.y,0,1000000,path+'.y',true);return at.x<c.columns&&at.y<c.rows;}
@@ -66,5 +75,12 @@
     if(t.direction==='right-to-left'||t.direction==='bottom-to-top')axis=count-1-axis;
     return {delay:count===1?0:axis/(count-1)*t.sweepMs,duration:count===1?t.durationMs:t.durationMs-t.sweepMs};
   }
-  return {defaults,config,message,graphemes,timing,clone};
+  function flipFrames(from,to,t){
+    if(t.maxFlips===1||from.color!==null||to.color!==null)return [to];
+    const glyphs=graphemes(t.glyphCycle),start=glyphs.indexOf(from.text),end=glyphs.indexOf(to.text);
+    if(start<0||end<0||start===end)return [to];
+    const count=Math.min((end-start+glyphs.length)%glyphs.length,t.maxFlips);
+    return Array.from({length:count},(_,i)=>i===count-1?to:{...to,text:glyphs[(start+i+1)%glyphs.length]});
+  }
+  return {defaults,config,message,graphemes,timing,flipFrames,clone};
 });

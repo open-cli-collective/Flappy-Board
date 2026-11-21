@@ -1,0 +1,9 @@
+{
+  "source": "https://archive-api.open-meteo.com/v1/archive?latitude=42.36&longitude=-71.06&start_date=2026-09-13&end_date=2026-10-12&hourly=temperature_2m%2Cweather_code&temperature_unit=celsius&timeformat=unixtime&timezone=UTC",
+  "attempted_at": "2026-10-13T11:09:01.921196+00:00",
+  "context": "Bounded historical lookup for public-data lineage in previews; no home coordinates.",
+  "status": "success",
+  "bytes": 13356,
+  "record_count": 720,
+  "original_file": "open-meteo-boston-archive-original.json"
+}

@@ -1,0 +1,1369 @@
+[
+  {
+    "date": "2026-10-13",
+    "now": "2026-10-13T16:00:00Z",
+    "label": "Historical public M6.1 replay",
+    "provenance": "historical-replay; timestamps shifted",
+    "note": "Actual USGS event us6000u1wn originally at 2026-10-12T23:20:36.003000Z. Magnitude, place and coordinates are unchanged; event/updated/feed timestamps are shifted together to preserve source age at the preview clock. Not a new earthquake prediction. Original subset and source evidence are adjacent.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1791907200000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "mag": 6.1,
+            "place": "17 km W of Río Grande, Panama",
+            "time": 1791864685003,
+            "updated": 1791904170020,
+            "tz": null,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u1wn",
+            "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u1wn&format=geojson",
+            "felt": 68,
+            "cdi": 5.4,
+            "mmi": 7.401,
+            "alert": "green",
+            "status": "reviewed",
+            "tsunami": 0,
+            "sig": 609,
+            "net": "us",
+            "code": "6000u1wn",
+            "ids": ",us6000u1wn,usauto6000u1wn,attmti6g,",
+            "sources": ",us,usauto,at,",
+            "types": ",dyfi,ground-failure,internal-moment-tensor,internal-origin,losspager,moment-tensor,origin,phase-data,shakemap,",
+            "nst": 119,
+            "dmin": 2.197,
+            "rms": 0.86,
+            "gap": 51,
+            "magType": "mww",
+            "type": "earthquake",
+            "title": "M 6.1 - 17 km W of Río Grande, Panama"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -81.4896,
+              7.6896,
+              11
+            ]
+          },
+          "id": "us6000u1wn"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-14",
+    "now": "2026-10-14T16:00:00Z",
+    "label": "Historical public M6.2 replay",
+    "provenance": "historical-replay; timestamps shifted",
+    "note": "Actual USGS event us6000u1kv originally at 2026-10-11T14:07:23.188000Z. Magnitude, place and coordinates are unchanged; event/updated/feed timestamps are shifted together to preserve source age at the preview clock. Not a new earthquake prediction. Original subset and source evidence are adjacent.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1791993600000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "properties": {
+            "mag": 6.2,
+            "place": "79 km SSE of Panguna, Papua New Guinea",
+            "time": 1791831492188,
+            "updated": 1791918337549,
+            "tz": null,
+            "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u1kv",
+            "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000u1kv&format=geojson",
+            "felt": null,
+            "cdi": null,
+            "mmi": 5.229,
+            "alert": "green",
+            "status": "reviewed",
+            "tsunami": 0,
+            "sig": 591,
+            "net": "us",
+            "code": "6000u1kv",
+            "ids": ",us6000u1kv,usauto6000u1kv,attmqxwf,",
+            "sources": ",us,usauto,at,",
+            "types": ",ground-failure,internal-moment-tensor,internal-origin,losspager,moment-tensor,origin,phase-data,shakemap,",
+            "nst": 102,
+            "dmin": 4.496,
+            "rms": 1.06,
+            "gap": 25,
+            "magType": "mww",
+            "type": "earthquake",
+            "title": "M 6.2 - 79 km SSE of Panguna, Papua New Guinea"
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              155.7021,
+              -7.0062,
+              53.473
+            ]
+          },
+          "id": "us6000u1kv"
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-15",
+    "now": "2026-10-15T16:00:00Z",
+    "label": "Local minimum magnitude",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1792080000000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-10-15-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 2.0,
+            "place": "3 km NE of Boston, Massachusetts",
+            "time": 1792076400000,
+            "updated": 1792079700000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.04,
+              42.38,
+              4.2
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-16",
+    "now": "2026-10-16T16:00:00Z",
+    "label": "Local offshore tremor",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1792166400000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-10-16-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 3.1,
+            "place": "24 km E of Gloucester, Massachusetts",
+            "time": 1792152000000,
+            "updated": 1792166100000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -70.39,
+              42.61,
+              12.7
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-17",
+    "now": "2026-10-17T16:00:00Z",
+    "label": "Nearby New Hampshire",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1792252800000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-10-17-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 2.8,
+            "place": "7 km NNW of Concord, New Hampshire",
+            "time": 1792180800000,
+            "updated": 1792252500000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.57,
+              43.27,
+              6.8
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-18",
+    "now": "2026-10-18T16:00:00Z",
+    "label": "Regional New York",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1792339200000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-10-18-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 4.5,
+            "place": "12 km WNW of Plattsburgh, New York",
+            "time": 1792317600000,
+            "updated": 1792338900000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -73.6,
+              44.74,
+              15.4
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-19",
+    "now": "2026-10-19T16:00:00Z",
+    "label": "Regional Quebec",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1792425600000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-10-19-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 5.1,
+            "place": "18 km ENE of Quebec City, Canada",
+            "time": 1792281600000,
+            "updated": 1792425300000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.0,
+              46.87,
+              22.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-20",
+    "now": "2026-10-20T16:00:00Z",
+    "label": "Worldwide Pacific",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1792512000000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-10-20-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 6.0,
+            "place": "52 km E of Kimbe, Papua New Guinea",
+            "time": 1792501200000,
+            "updated": 1792511700000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              150.61,
+              -5.55,
+              72.6
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-21",
+    "now": "2026-10-21T16:00:00Z",
+    "label": "Long offshore place",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1792598400000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-10-21-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 6.4,
+            "place": "156 km SSE of Neiafu, Tonga",
+            "time": 1792400400000,
+            "updated": 1792598100000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -173.38,
+              -19.99,
+              35.2
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-22",
+    "now": "2026-10-22T16:00:00Z",
+    "label": "Missing depth",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction. Null depth is deliberately omitted from the card, without dropping the earthquake.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1792684800000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-10-22-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 4.7,
+            "place": "9 km S of Ottawa, Canada",
+            "time": 1792652400000,
+            "updated": 1792684500000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -75.7,
+              45.34,
+              null
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-23",
+    "now": "2026-10-23T16:00:00Z",
+    "label": "Negative reported depth",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1792771200000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-10-23-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 2.4,
+            "place": "2 km E of Portsmouth, New Hampshire",
+            "time": 1792764000000,
+            "updated": 1792770900000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -70.73,
+              43.08,
+              -1.5
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-24",
+    "now": "2026-10-24T16:00:00Z",
+    "label": "Deep global event",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1792857600000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-10-24-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 6.6,
+            "place": "Fiji region",
+            "time": 1792828800000,
+            "updated": 1792857300000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -178.74,
+              -20.55,
+              643.8
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-25",
+    "now": "2026-10-25T16:00:00Z",
+    "label": "Small distance wording",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1792944000000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-10-25-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 2.1,
+            "place": "Boston, Massachusetts",
+            "time": 1792940400000,
+            "updated": 1792943700000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.06,
+              42.36,
+              3.4
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-26",
+    "now": "2026-10-26T16:00:00Z",
+    "label": "South Sandwich long label",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1793030400000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-10-26-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 7.2,
+            "place": "South Sandwich Islands region",
+            "time": 1792756800000,
+            "updated": 1793030100000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -25.73,
+              -57.54,
+              34.6
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-27",
+    "now": "2026-10-27T16:00:00Z",
+    "label": "Regional Appalachian event",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1793116800000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-10-27-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 4.8,
+            "place": "14 km WSW of Roanoke, Virginia",
+            "time": 1793037600000,
+            "updated": 1793116500000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -80.06,
+              37.2,
+              11.1
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-28",
+    "now": "2026-10-28T16:00:00Z",
+    "label": "Previous local day",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1793203200000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-10-28-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 2.6,
+            "place": "6 km E of Worcester, Massachusetts",
+            "time": 1793138400000,
+            "updated": 1793202900000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.73,
+              42.27,
+              8.5
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-29",
+    "now": "2026-10-29T16:00:00Z",
+    "label": "Near seven-day boundary",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction. Event is one minute inside the seven-day limit and should receive the correspondingly short expiry.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1793289600000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-10-29-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 6.1,
+            "place": "Vanuatu region",
+            "time": 1792684860001,
+            "updated": 1793289300000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              167.87,
+              -16.35,
+              120.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-30",
+    "now": "2026-10-30T16:00:00Z",
+    "label": "Very long but valid place",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction. Deliberately extreme magnitude/place/depth scenario stays within parser bounds and stresses multi-part wrapping.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1793376000000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-10-30-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 8.9,
+            "place": "188 km east-southeast of the remote northern coast of the South Sandwich Islands, southern Atlantic Ocean",
+            "time": 1793282400000,
+            "updated": 1793375700000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -24.15,
+              -56.94,
+              16.3
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-31",
+    "now": "2026-10-31T16:00:00Z",
+    "label": "Magnitude upper boundary",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction. Deliberately extreme magnitude/place/depth scenario stays within parser bounds and stresses multi-part wrapping.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1793462400000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-10-31-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 10.0,
+            "place": "South of the Fiji Islands",
+            "time": 1793451600000,
+            "updated": 1793462100000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              179.04,
+              -25.81,
+              999.9
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-01",
+    "now": "2026-11-01T16:00:00Z",
+    "label": "Shallow local plus long precision",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1793548800000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-11-01-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 3.299,
+            "place": "5 km W of Haverhill, Massachusetts",
+            "time": 1793523600000,
+            "updated": 1793548500000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.14,
+              42.78,
+              0.04
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-02",
+    "now": "2026-11-02T16:00:00Z",
+    "label": "Unicode source place",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1793635200000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-11-02-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 6.2,
+            "place": "19 km WSW of San José, Costa Rica",
+            "time": 1793588400000,
+            "updated": 1793634900000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -84.24,
+              9.88,
+              19.8
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-03",
+    "now": "2026-11-03T16:00:00Z",
+    "label": "Distant Alaska event",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1793721600000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-11-03-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 6.7,
+            "place": "112 km SSE of Sand Point, Alaska",
+            "time": 1793613600000,
+            "updated": 1793721300000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -159.67,
+              54.42,
+              47.3
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-04",
+    "now": "2026-11-04T16:00:00Z",
+    "label": "Non-event records mixed with real shape",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction. Quarry blast and null-magnitude records must be ignored while the primary earthquake remains.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1793808000000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 3
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-11-04-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 2.7,
+            "place": "4 km N of Lowell, Massachusetts",
+            "time": 1793800800000,
+            "updated": 1793807700000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.31,
+              42.68,
+              5.0
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "id": "preview-2026-11-04-blast",
+          "properties": {
+            "type": "quarry blast",
+            "mag": 4.0,
+            "place": "Quarry near Concord, New Hampshire",
+            "time": 1793800800000,
+            "updated": 1793807700000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.5,
+              43.2,
+              10.0
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "id": "preview-2026-11-04-primary-bad",
+          "properties": {
+            "type": "earthquake",
+            "mag": null,
+            "place": "4 km N of Lowell, Massachusetts",
+            "time": 1793800800000,
+            "updated": 1793807700000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.31,
+              42.68,
+              5.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-05",
+    "now": "2026-11-05T16:00:00Z",
+    "label": "Multiple eligible regions",
+    "provenance": "synthetic",
+    "note": "Synthetic USGS-shaped event for fixed Boston distance, local-calendar age and typography checks; not an actual event or prediction. Three candidates should remain, sorted by recency rather than severity.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1793894400000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 3
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-11-05-primary",
+          "properties": {
+            "type": "earthquake",
+            "mag": 4.6,
+            "place": "11 km SE of Montreal, Canada",
+            "time": 1793890800000,
+            "updated": 1793894100000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -73.46,
+              45.43,
+              17.2
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "id": "preview-2026-11-05-local",
+          "properties": {
+            "type": "earthquake",
+            "mag": 2.2,
+            "place": "3 km NE of Boston, Massachusetts",
+            "time": 1793883600000,
+            "updated": 1793894100000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.04,
+              42.38,
+              4.0
+            ]
+          }
+        },
+        {
+          "type": "Feature",
+          "id": "preview-2026-11-05-global",
+          "properties": {
+            "type": "earthquake",
+            "mag": 6.3,
+            "place": "Kermadec Islands region",
+            "time": 1793876400000,
+            "updated": 1793894100000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -177.4,
+              -29.1,
+              34.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-06",
+    "now": "2026-11-06T16:00:00Z",
+    "label": "Empty successful USGS collection",
+    "provenance": "synthetic",
+    "note": "Fresh successful feed with no records skips the channel.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1793980800000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 0
+      },
+      "features": []
+    },
+    "expected": "empty"
+  },
+  {
+    "date": "2026-11-07",
+    "now": "2026-11-07T16:00:00Z",
+    "label": "Far-away event below global threshold",
+    "provenance": "synthetic",
+    "note": "The event parses but is over 1500 km from Boston and below worldwide M6.0 eligibility.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1794067200000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-11-07-far",
+          "properties": {
+            "type": "earthquake",
+            "mag": 5.9,
+            "place": "Fiji region",
+            "time": 1794060000000,
+            "updated": 1794066900000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -178.7,
+              -20.5,
+              10.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "empty"
+  },
+  {
+    "date": "2026-11-08",
+    "now": "2026-11-08T16:00:00Z",
+    "label": "Exactly seven days old",
+    "provenance": "synthetic",
+    "note": "The seven-day lower bound is exclusive; no stale event is carried forward.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1794153600000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-11-08-old",
+          "properties": {
+            "type": "earthquake",
+            "mag": 7.1,
+            "place": "Vanuatu region",
+            "time": 1793548800000,
+            "updated": 1794153300000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              167.8,
+              -16.3,
+              10.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "empty"
+  },
+  {
+    "date": "2026-11-09",
+    "now": "2026-11-09T16:00:00Z",
+    "label": "Malformed individual geometry",
+    "provenance": "synthetic",
+    "note": "A two-coordinate point lacks the required third depth slot; the record is ignored. Null in a three-coordinate point remains allowed.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1794240000000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-11-09-broken",
+          "properties": {
+            "type": "earthquake",
+            "mag": 4.5,
+            "place": "Boston, Massachusetts",
+            "time": 1794232800000,
+            "updated": 1794239700000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -71.06,
+              42.36
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "empty"
+  },
+  {
+    "date": "2026-11-10",
+    "now": "2026-11-10T16:00:00Z",
+    "label": "Feed generation exactly one hour old",
+    "provenance": "synthetic",
+    "note": "The provider envelope is stale at the one-hour boundary and must fail before content selection.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1794322800000,
+        "status": 200,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 1
+      },
+      "features": [
+        {
+          "type": "Feature",
+          "id": "preview-2026-11-10-stale",
+          "properties": {
+            "type": "earthquake",
+            "mag": 6.5,
+            "place": "Fiji region",
+            "time": 1794319200000,
+            "updated": 1794326100000,
+            "status": "reviewed",
+            "magType": "mw",
+            "tsunami": 0,
+            "felt": null
+          },
+          "geometry": {
+            "type": "Point",
+            "coordinates": [
+              -178.7,
+              -20.5,
+              10.0
+            ]
+          }
+        }
+      ]
+    },
+    "expected": "error"
+  },
+  {
+    "date": "2026-11-11",
+    "now": "2026-11-11T16:00:00Z",
+    "label": "Upstream service-error envelope",
+    "provenance": "synthetic",
+    "note": "A non-success metadata status is an error, not an empty earthquake day.",
+    "input": {
+      "type": "FeatureCollection",
+      "metadata": {
+        "generated": 1794412800000,
+        "status": 503,
+        "title": "USGS All Earthquakes, Past Week",
+        "api": "1.14.1",
+        "count": 0
+      },
+      "features": []
+    },
+    "expected": "error"
+  }
+]

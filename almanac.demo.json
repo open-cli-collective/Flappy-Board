@@ -1,0 +1,9 @@
+{
+  "demo": true,
+  "display": { "columns": 22, "rows": 6 },
+  "channels": [
+    { "id": "home_weather", "enabled": true, "dwellMs": 45000 },
+    { "id": "word_of_day", "enabled": true, "dwellMs": 45000 },
+    { "id": "date_math", "enabled": true, "dwellMs": 45000 }
+  ]
+}

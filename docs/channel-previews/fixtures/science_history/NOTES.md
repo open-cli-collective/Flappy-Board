@@ -1,0 +1,15 @@
+# Science history preview inputs
+
+This directory contains thirty dated scenarios for October 13–November 11, 2026: four real, source-verified anniversaries and 26 explicitly fictional layout cases. The production seed pack currently has no science-history records. These fixtures demonstrate the actual curated adapter and its anniversary filter; they are not installed in the production pack.
+
+Every scenario supplies the current `Pack`/`Record` JSON shape. Its exact `eventDate` has the preview's month/day and a varied earlier year. Each isolated one-record pack should therefore produce a card through `Pack.cards` for that date.
+
+The four real anchors are Yeager's supersonic flight (October 14, 1947), the Cassini-Huygens launch (October 15, 1997), Venera 4's atmospheric entry (October 18, 1967), and Lassell's discoveries of Ariel and Umbriel (October 24, 1851). NASA's mission/history pages verify every date and displayed fact. `evidence.json` preserves the primary URLs and checks in original paraphrase. The Venera card explicitly keeps the loss of signal above the surface; it does not repeat the original incorrect landing report. The Cassini card distinguishes launch from its nearly seven-year journey. The real cards also offer compact controls against the longer fictional scenarios.
+
+All 26 invented records begin with `FICTIONAL FIXTURE`, use an `https://example.invalid/fixtures/...` source URL, and carry the verification value `SYNTHETIC LAYOUT FIXTURE - not factual or publishable`. Case provenance and narrative wording repeat that the event is fictional or imagined. Their years, researchers, institutions, experiments and anecdotes are invented, including plausible-seeming experiments. `ready: true` is required only for isolated fixture admission; these invented records are not publishable and must not be copied into the production pack.
+
+The source corpus varies short and long headlines, people versus apparatus, a single observation versus a two-step experiment, dates from 1806 to 2001, and small visual payoffs. It deliberately includes long sentences that will need multiple board parts. This is useful pacing evidence, not proof that real historical copy should be equally long.
+
+Regenerate with `../word_of_day/generate_curated.py`. Its date and source-bound assertions are independent of the report harness, which must use the real `Pack.validate → Pack.cards → Card.fit(6, 22)` path. No network, production database or configuration is used.
+
+Editorial observations: name the real experiment, say what changed, then offer one concrete detail. A date and a person's name alone are rarely enough. Avoid making a discovery sound final when the source describes an early experiment, disputed priority or unsuccessful trial. The fictional examples cannot establish any such claim; the remaining dates need primary-source research before a real thirty-day calendar could be released. The fixture label is not automatically repeated by the current fitter on later pages.

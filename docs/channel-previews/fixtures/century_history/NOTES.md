@@ -1,0 +1,15 @@
+# A century ago preview inputs
+
+Thirty 1926 scenarios exercise the current century-history adapter for October 13–November 11, 2026: three real anniversaries and 27 fictional vignettes. The production seed pack currently has no century-history records; these previews do not change it.
+
+Each `input` is an actual curated `Pack` with one `Record`, an exact `1926-MM-DD` event date matching its 2026 preview day, and the full provenance/reuse fields required by validation. This checks the real rolling-century filter. It does not stand in for a newspaper archive or event-feed adapter.
+
+The factual dates are October 14 (publication of *Winnie-the-Pooh*), October 31 (Houdini's death), and November 11 (approval of the U.S. numbered-highway plan). `evidence.json` records the sources and checks. The Pooh date is explicit in Hay Festival's announcement with publisher Farshore and independently marked by Surrey's Shepard archive; NYPL's physical-book catalogue verifies author and illustrator. Library of Congress contemporary-clipping metadata and historical material support Houdini. FHWA supports the highway vote and its purpose. The road card describes approval, not an overnight construction project; the Pooh card concerns publication of the book, not the bear's first appearance anywhere. No historical prose or quotations are copied.
+
+Every one of the 27 invented cards begins `FICTIONAL FIXTURE`; its source URL is under `https://example.invalid/fixtures/`; its verification field is exactly `SYNTHETIC LAYOUT FIXTURE - not factual or publishable`. The case provenance and narrative also identify the scene as fictional, imagined or made up. `ready: true` exists only to admit the isolated test record. Do not install the invented records into production content.
+
+The invented scenes explore radio, train stations, domestic electricity, mechanical signs, cameras and small promised futures. They vary title width, punctuation and sentence length while keeping the voice concrete. They attach no invented events or quotations to real people or businesses. The point is to test the appeal and pacing of an idea, not claim that an invention debuted on a particular day in 1926.
+
+Regenerate all four curated sets with `../word_of_day/generate_curated.py`. Its assertions check exact dates and the source-card bound; the report harness must create the actual fitted 6×22 output. No production content, location, configuration or database is changed.
+
+Editorial observations: retrofuturist appeal comes from the specific promise and the ordinary person encountering it. A real item should retain the period's own uncertainty rather than announce inevitable progress. An archive headline could be paired with a surprising detail, but every added date and quotation needs primary evidence. The three verified compact cards help distinguish content potential from the extra pagination caused by fiction labels. The current fitter does not repeat those labels on later parts, so the report's visible provenance remains important.

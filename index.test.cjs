@@ -4,6 +4,27 @@ const fs=require('node:fs');
 const vm=require('node:vm');
 const C=require('./core.js');
 
+test('live display creates its board only after receiving explicit server dimensions',async()=>{
+  const html=fs.readFileSync(__dirname+'/live.html','utf8'),elements=Object.fromEntries(['display','status','token','connection'].map(id=>['#'+id,{value:''}]));
+  const boards=[],shown=[];let deliver;
+  class Board {
+    constructor(host,config){this.config=C.config(config);boards.push(this);}
+    configure(patch){this.config=C.config(patch,this.config);}
+    show(message){shown.push(message);}
+  }
+  vm.runInNewContext(html.match(/<script>([\s\S]*?)<\/script>/)[1],{
+    document:{querySelector:id=>elements[id]},SplitFlapBoard:Board,AbortController,TextDecoder,
+    fetch:async()=>({ok:true,body:{getReader:()=>({read:()=>new Promise(resolve=>deliver=resolve)})}})
+  });
+  const flush=async()=>{for(let i=0;i<5;i++)await Promise.resolve();};await flush();assert.equal(boards.length,0);
+  const send=async(type,data)=>{deliver({done:false,value:new TextEncoder().encode(`event: ${type}\ndata: ${JSON.stringify(data)}\n\n`)});await flush();};
+  await send('snapshot',{config:{columns:7,rows:3},message:{lines:['READY']}});
+  assert.equal(boards.length,1);assert.equal(boards[0].config.columns,7);assert.equal(boards[0].config.rows,3);assert.equal(shown[0].lines[0],'READY');
+  await send('config',{characterScale:1.5});assert.equal(boards[0].config.columns,7);assert.equal(boards[0].config.rows,3);
+  await send('snapshot',{config:{columns:4,rows:2},message:{lines:['NEW']}});
+  assert.equal(boards.length,1);assert.equal(boards[0].config.columns,4);assert.equal(boards[0].config.rows,2);assert.equal(shown.at(-1).lines[0],'NEW');
+});
+
 test('playground examples and rotation respect manual controls',async()=>{
   const html=fs.readFileSync(__dirname+'/index.html','utf8');
   const options=Array.from(html.matchAll(/<option value="([^"]+)">/g),m=>m[1]);

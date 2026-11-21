@@ -1,0 +1,978 @@
+[
+  {
+    "date": "2026-10-13",
+    "now": "2026-10-13T16:00:00Z",
+    "label": "WILLIAM THE HIPPO",
+    "provenance": "Unchanged content/seed.json baseline; prior verification retained.",
+    "note": "Baseline copy is unchanged.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "met-544227-william",
+          "kind": "met_object",
+          "lines": [
+            "THE MET/WILLIAM THE HIPPO",
+            "EGYPT/CIRCA 1961-1878 BCE",
+            "FAIENCE - GLAZED QUARTZ-BASED CERAMIC",
+            "",
+            "THREE LEGS WERE PROBABLY BROKEN IN ANTIQUITY",
+            "TO KEEP THE FIGURE FROM HARMING THE DEAD",
+            "ACCORDING TO ANCIENT EGYPTIAN BELIEF",
+            "THE MISSING LEGS HAVE SINCE BEEN RESTORED"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.metmuseum.org/art/collection/search/544227",
+            "https://www.metmuseum.org/hubs/open-access"
+          ],
+          "verification": "Checked 2026-10-12 against The Met catalog, object 544227, accession 17.9.1. Confirmed Egypt, faience, circa 1961-1878 B.C., and three restored legs. The catalog's uncertainty about purposeful breakage is retained with 'probably', and the protective purpose is explicitly framed as ancient belief. Original display copy prepared 2026-10-12.",
+          "reuse": "Basic object metadata is available under The Met Open Access CC0 policy. Interpretive facts are originally worded paraphrases of the linked catalog entry; no catalog prose or artwork image is reproduced. Credit: The Metropolitan Museum of Art, Gift of Edward S. Harkness, 1917.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-14",
+    "now": "2026-10-14T16:00:00Z",
+    "label": "CELESTIAL GLOBE WITH CLOCKWORK",
+    "provenance": "Unchanged content/seed.json baseline; prior verification retained.",
+    "note": "Baseline copy is unchanged.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "met-193606-clockwork-globe",
+          "kind": "met_object",
+          "lines": [
+            "THE MET/CELESTIAL GLOBE WITH CLOCKWORK",
+            "GERHARD EMMOSER/VIENNA/1579",
+            "",
+            "PEGASUS HOLDS A SILVER MAP OF THE STARS",
+            "ITS CLOCKWORK ONCE TURNED THE GLOBE",
+            "& MOVED A SMALL SUN ALONG ITS YEARLY PATH",
+            "",
+            "AN IMPERIAL CLOCK THAT MODELED THE HEAVENS"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.metmuseum.org/art/collection/search/193606",
+            "https://www.metmuseum.org/hubs/open-access"
+          ],
+          "verification": "Checked 2026-10-12 against The Met catalog, object 193606, accession 17.190.636. Confirmed maker Gerhard Emmoser, Vienna, 1579, silver globe on Pegasus, imperial ownership, and the original globe/sun clockwork. Past tense preserves the catalog's statement that the drive connection is now missing. Original display copy prepared 2026-10-12.",
+          "reuse": "Basic object metadata is available under The Met Open Access CC0 policy. Interpretive facts are originally worded paraphrases of the linked catalog entry; no catalog prose or artwork image is reproduced. Credit: The Metropolitan Museum of Art, Gift of J. Pierpont Morgan, 1917.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-15",
+    "now": "2026-10-15T16:00:00Z",
+    "label": "A LION FOR HANDWASHING",
+    "provenance": "Unchanged content/seed.json baseline; prior verification retained.",
+    "note": "Baseline copy is unchanged.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "met-461365-lion-aquamanile",
+          "kind": "met_object",
+          "lines": [
+            "THE MET/A LION FOR HANDWASHING",
+            "BRONZE AQUAMANILE/NORTH GERMANY",
+            "CIRCA 1230 OR EARLY 19TH CENTURY",
+            "",
+            "THIS LION IS A VESSEL FOR WASHING HANDS",
+            "BUT ITS AGE REMAINS AN OPEN QUESTION",
+            "MEDIEVAL CRAFT OR A MUCH LATER REVIVAL?",
+            "TECHNICAL CLUES SUGGEST THE LATER DATE"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.metmuseum.org/art/collection/search/461365",
+            "https://www.metmuseum.org/hubs/open-access"
+          ],
+          "verification": "Checked 2026-10-12 against The Met catalog, object 461365, accession 1975.1.1410. Confirmed bronze, northern German attribution, handwashing function, and the explicitly disputed date: circa 1230 or early nineteenth century. No exact year or certain medieval origin is asserted. Original display copy prepared 2026-10-12.",
+          "reuse": "Basic object metadata is available under The Met Open Access CC0 policy. Interpretive facts are originally worded paraphrases of the linked catalog entry; no catalog prose or artwork image is reproduced. Credit: The Metropolitan Museum of Art, Robert Lehman Collection, 1975.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-16",
+    "now": "2026-10-16T16:00:00Z",
+    "label": "A CHARIOT THAT WALKS",
+    "provenance": "Real Met collection object; official catalogue checked 2026-10-13.",
+    "note": "Original catalogue paraphrase. Uncertain dates, attribution, and missing components stay qualified.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-met-207038",
+          "kind": "met_object",
+          "lines": [
+            "THE MET/A CHARIOT THAT WALKS",
+            "BRITAIN/CIRCA 1760-70",
+            "",
+            "A SPRING DROVE THE WHEELS & BOBBING HORSES",
+            "TURN THE LEAD PAIR TO STEER THE CHARIOT",
+            "GILT BRONZE & BRILLIANTS"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.metmuseum.org/art/collection/search/207038",
+            "https://www.metmuseum.org/hubs/open-access"
+          ],
+          "verification": "Checked 2026-10-13 against The Met official object page. Catalogue confirms circa 1760-70, British, gilt bronze and brilliants; spring propulsion, bobbing pairs of horses and steering by the lead pair. No maker is asserted.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-17",
+    "now": "2026-10-17T16:00:00Z",
+    "label": "AN EAGLE WITH CLOCKWORK",
+    "provenance": "Real Met collection object; official catalogue checked 2026-10-13.",
+    "note": "Original catalogue paraphrase. Uncertain dates, attribution, and missing components stay qualified.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-met-196403",
+          "kind": "met_object",
+          "lines": [
+            "THE MET/AN EAGLE WITH CLOCKWORK",
+            "AUGSBURG/CIRCA 1630",
+            "",
+            "AN AUTOMATON CLOCK IN THE SHAPE OF AN EAGLE",
+            "GILDED BRASS ABOVE AN EBONY-VENEERED BASE",
+            "INSIDE: BRASS & IRON"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.metmuseum.org/art/collection/search/196403",
+            "https://www.metmuseum.org/hubs/open-access"
+          ],
+          "verification": "Checked 2026-10-13 against The Met official object page. Catalogue confirms an eagle-form automaton clock, German/Augsburg, circa 1630; gilded brass case, ebony and ebony veneer on fruitwood, brass and iron movement. No movement claim beyond classification is added.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-18",
+    "now": "2026-10-18T16:00:00Z",
+    "label": "A POCKET-SIZED SKY",
+    "provenance": "Real Met collection object; official catalogue checked 2026-10-13.",
+    "note": "Original catalogue paraphrase. Uncertain dates, attribution, and missing components stay qualified.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-met-923639",
+          "kind": "met_object",
+          "lines": [
+            "THE MET/A POCKET-SIZED SKY",
+            "ASTROLABE/1462",
+            "",
+            "A STAR MAP ON ONE SIDE; AN ANGEL ON THE OTHER",
+            "ITS MAKER JOHN MAY HAVE BEEN REGIOMONTANUS",
+            "COPPER ALLOY/GERMAN OR ITALIAN"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.metmuseum.org/art/collection/search/923639",
+            "https://www.metmuseum.org/hubs/open-access"
+          ],
+          "verification": "Checked 2026-10-13 against The Met official object page. Catalogue confirms 1462, copper alloy, German or Italian, front star map and reverse angel. Attributing the inscribed maker John to Regiomontanus remains qualified. Height with ring is 13.5 cm, supporting the original compact-size headline.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-19",
+    "now": "2026-10-19T16:00:00Z",
+    "label": "A TINY GRAND ENTRANCE",
+    "provenance": "Real Met collection object; official catalogue checked 2026-10-13.",
+    "note": "Original catalogue paraphrase. Uncertain dates, attribution, and missing components stay qualified.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-met-207039",
+          "kind": "met_object",
+          "lines": [
+            "THE MET/A TINY GRAND ENTRANCE",
+            "JAMES COX/LONDON/1766",
+            "",
+            "THIS JEWELED CHARIOT CARRIES A CLOCK",
+            "A HIDDEN SPRING PROPELLED THE WHOLE THING",
+            "TWO BIRDS ON SPRINGS ARE NOW MISSING"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.metmuseum.org/art/collection/search/207039",
+            "https://www.metmuseum.org/hubs/open-access"
+          ],
+          "verification": "Checked 2026-10-13 against The Met official object page. Catalogue confirms James Cox, British/London, 1766, jewelled chariot with clock, spring and fusee propulsion, and missing birds on spiral springs. The European depiction of a Chinese attendant is not presented as a Chinese-made object.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-20",
+    "now": "2026-10-20T16:00:00Z",
+    "label": "TIME WRITTEN IN BRASS",
+    "provenance": "Real Met collection object; official catalogue checked 2026-10-13.",
+    "note": "Original catalogue paraphrase. Uncertain dates, attribution, and missing components stay qualified.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-met-451699",
+          "kind": "met_object",
+          "lines": [
+            "THE MET/TIME WRITTEN IN BRASS",
+            "PLANISPHERIC ASTROLABE/1654-55",
+            "",
+            "MUHAMMAD ZAMAN AL-MUNAJJIM AL-ASTURLABI",
+            "BRASS & STEEL/ATTRIBUTED TO MASHHAD, IRAN",
+            "GOOD FOR TELLING TIME; TOO SMALL FOR",
+            "PRECISE ASTRONOMICAL OBSERVATIONS"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.metmuseum.org/art/collection/search/451699",
+            "https://www.metmuseum.org/hubs/open-access"
+          ],
+          "verification": "Checked 2026-10-13 against The Met official object page. Catalogue confirms maker, dated 1065 AH/1654-55 CE, brass and steel, attribution to Mashhad, and the explicit distinction between time-telling and precise astronomical observation at this size.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-21",
+    "now": "2026-10-21T16:00:00Z",
+    "label": "A STRING-POWERED FIGURE",
+    "provenance": "Real Met collection object; official catalogue checked 2026-10-13.",
+    "note": "Original catalogue paraphrase. Uncertain dates, attribution, and missing components stay qualified.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-met-566713",
+          "kind": "met_object",
+          "lines": [
+            "THE MET/A STRING-POWERED FIGURE",
+            "EGYPT/CIRCA 945-664 BCE",
+            "",
+            "PULLING A STRING ONCE RAISED ITS ARMS",
+            "ONE ARM IS NOW MISSING",
+            "A MECHANICAL FIGURE CARVED FROM BOXWOOD"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://www.metmuseum.org/art/collection/search/566713",
+            "https://www.metmuseum.org/hubs/open-access"
+          ],
+          "verification": "Checked 2026-10-13 against The Met official object page. Catalogue confirms Egypt, Third Intermediate Period, circa 945-664 BCE, boxwood, missing arm and an axle/string mechanism that raised both arms. Original title describes a nude woman; this paraphrase does not invent an identity or purpose.",
+          "reuse": "Original concise display paraphrases of source facts. No images, audio, dictionary examples, or catalogue prose reproduced.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-22",
+    "now": "2026-10-22T16:00:00Z",
+    "label": "THE UMBRELLA CLOCK",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-01",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "THE UMBRELLA CLOCK",
+            "MOSS & FINCH/IMAGINED 1888",
+            "",
+            "ITS HANDS OPEN A TINY CANOPY AT NOON",
+            "EVEN A SMALL MACHINE CAN EXPECT RAIN"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-01"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-23",
+    "now": "2026-10-23T16:00:00Z",
+    "label": "TEACUP ORRERY",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-02",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "TEACUP ORRERY",
+            "GLASS & BRASS/IMAGINED 1902",
+            "",
+            "SEVEN BEADS CIRCLE AN EMPTY SUGAR CUBE",
+            "A SOLAR SYSTEM SIZED FOR A SAUCER"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-02"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-24",
+    "now": "2026-10-24T16:00:00Z",
+    "label": "THE NIGHT-TRAIN RING",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-03",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "THE NIGHT-TRAIN RING",
+            "SILVER/IMAGINED 1911",
+            "",
+            "A HINGED LID HIDES A RAILWAY TIMETABLE",
+            "ONE VERY SMALL PLACE TO MISS A TRAIN"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-03"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-25",
+    "now": "2026-10-25T16:00:00Z",
+    "label": "WIND-UP MOTH",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-04",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "WIND-UP MOTH",
+            "ENAMEL & STEEL/IMAGINED 1794",
+            "",
+            "ITS WINGS MOVE; THE BODY STAYS STILL",
+            "FLIGHT WITHOUT DEPARTURE"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-04"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-26",
+    "now": "2026-10-26T16:00:00Z",
+    "label": "THE SILENT BELL",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-05",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "THE SILENT BELL",
+            "PORCELAIN/IMAGINED 1820",
+            "",
+            "A BELL WITH A SOFT CORK CLAPPER",
+            "AN OBJECT FOR ANNOUNCING ALMOST NOTHING"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-05"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-27",
+    "now": "2026-10-27T16:00:00Z",
+    "label": "POCKET RAINBOW",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-06",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "POCKET RAINBOW",
+            "PRISM & GILT BRASS/IMAGINED 1867",
+            "",
+            "THE CASE HOLDS A PRISM ABOVE A MIRROR",
+            "SUNLIGHT IS THE ONLY MOVING PART"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-06"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-28",
+    "now": "2026-10-28T16:00:00Z",
+    "label": "MAP OF AN EMPTY CITY",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-07",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "MAP OF AN EMPTY CITY",
+            "INK ON VELLUM/IMAGINED 1683",
+            "",
+            "THE STREETS ARE NAMED AFTER TOMORROW'S WEATHER",
+            "NOBODY HAS MOVED IN YET"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-07"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-29",
+    "now": "2026-10-29T16:00:00Z",
+    "label": "MOON-PHASE SPOON",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-08",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "MOON-PHASE SPOON",
+            "TIN/IMAGINED 1930",
+            "",
+            "ITS HANDLE HAS A ROTATING BLACK-AND-WHITE DISC",
+            "A LUNAR CALENDAR AT BREAKFAST"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-08"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-30",
+    "now": "2026-10-30T16:00:00Z",
+    "label": "THE PATIENT PEACOCK",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-09",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "THE PATIENT PEACOCK",
+            "WOOD & WIRE/IMAGINED 1764",
+            "",
+            "ONE FEATHER RISES EACH TIME A DRAWER OPENS",
+            "A CABINET THAT KEEPS COUNT"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-09"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-10-31",
+    "now": "2026-10-31T16:00:00Z",
+    "label": "TRAVELING INKWELL",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-10",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "TRAVELING INKWELL",
+            "LEATHER & PEWTER/IMAGINED 1846",
+            "",
+            "THREE FOLDING FEET KEEP THE BOTTLE LEVEL",
+            "A TINY DESK WITH NOWHERE TO SIT"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-10"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-01",
+    "now": "2026-11-01T16:00:00Z",
+    "label": "THE TELEGRAPH FAN",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-11",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "THE TELEGRAPH FAN",
+            "PAPER & BAMBOO/IMAGINED 1891",
+            "",
+            "DOTS AND DASHES FOLLOW THE FOLDS",
+            "A MESSAGE THAT DISAPPEARS WHEN CLOSED"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-11"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-02",
+    "now": "2026-11-02T16:00:00Z",
+    "label": "PORTRAIT OF A SHADOW",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-12",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "PORTRAIT OF A SHADOW",
+            "OIL ON PANEL/IMAGINED 1708",
+            "",
+            "ONLY THE SITTER'S SHADOW APPEARS",
+            "THE PERSON REMAINS OUTSIDE THE FRAME"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-12"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-03",
+    "now": "2026-11-03T16:00:00Z",
+    "label": "GLASSHOUSE IN A BUTTON",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-13",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "GLASSHOUSE IN A BUTTON",
+            "GLASS & COPPER/IMAGINED 1919",
+            "",
+            "A MINIATURE FERN SITS UNDER A CLEAR DOME",
+            "A GARDEN THAT FITS THROUGH A BUTTONHOLE"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-13"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-04",
+    "now": "2026-11-04T16:00:00Z",
+    "label": "THE CLOCKWORK OYSTER",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-14",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "THE CLOCKWORK OYSTER",
+            "SILVER & STEEL/IMAGINED 1772",
+            "",
+            "THE SHELL OPENS TO REVEAL A PAINTED PEARL",
+            "A SPRING DOES THE OYSTER'S WORK"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-14"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-05",
+    "now": "2026-11-05T16:00:00Z",
+    "label": "TWO-HANDLED KEY",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-15",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "TWO-HANDLED KEY",
+            "IRON/IMAGINED 1601",
+            "",
+            "EITHER END TURNS THE SAME SMALL LOCK",
+            "A SOLUTION WAITING FOR ITS PROBLEM"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-15"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-06",
+    "now": "2026-11-06T16:00:00Z",
+    "label": "THE SEVEN-MINUTE VASE",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-16",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "THE SEVEN-MINUTE VASE",
+            "CERAMIC & SAND/IMAGINED 1815",
+            "",
+            "A SEALED HOURGLASS RUNS INSIDE ITS STEM",
+            "FLOWERS WITH A DEADLINE"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-16"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-07",
+    "now": "2026-11-07T16:00:00Z",
+    "label": "THERMOMETER FOR A DOLL",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-17",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "THERMOMETER FOR A DOLL",
+            "GLASS & PAPER/IMAGINED 1907",
+            "",
+            "ITS SCALE READS COOL, COZY, AND QUITE WARM",
+            "PRECISION WAS NOT THE POINT"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-17"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-08",
+    "now": "2026-11-08T16:00:00Z",
+    "label": "THE AUTUMN COMB",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-18",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "THE AUTUMN COMB",
+            "CARVED HORN/IMAGINED 1789",
+            "",
+            "EACH TOOTH ENDS IN A DIFFERENT LEAF SHAPE",
+            "A SMALL FOREST FOR YOUR POCKET"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-18"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-09",
+    "now": "2026-11-09T16:00:00Z",
+    "label": "SNUFFBOX OF THE TIDES",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-19",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "SNUFFBOX OF THE TIDES",
+            "ENAMEL & BRASS/IMAGINED 1836",
+            "",
+            "A PAINTED SEA RISES WHEN THE LID LIFTS",
+            "HIGH TIDE ON DEMAND"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-19"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-10",
+    "now": "2026-11-10T16:00:00Z",
+    "label": "THE FOLDING STAIRCASE",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-20",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "THE FOLDING STAIRCASE",
+            "WOOD/IMAGINED 1655",
+            "",
+            "THIRTEEN TINY STEPS PACK INTO A SQUARE",
+            "AN ARCHITECTURAL MODEL OF GOING UP"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-20"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  },
+  {
+    "date": "2026-11-11",
+    "now": "2026-11-11T16:00:00Z",
+    "label": "INSTRUMENT FOR LOST MINUTES",
+    "provenance": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable; an invented object, not part of The Met collection.",
+    "note": "Synthetic editorial input for the existing curated adapter. Fixture status is visible on the board. No fictional claim is attached to a real Met object.",
+    "input": {
+      "version": 1,
+      "records": [
+        {
+          "id": "preview-fiction-object-21",
+          "kind": "met_object",
+          "lines": [
+            "FICTIONAL FIXTURE",
+            "INSTRUMENT FOR LOST MINUTES",
+            "BRASS & IVORY-COLOR RESIN/IMAGINED 2020",
+            "",
+            "ALL SIX DIALS POINT TO A DIFFERENT NOW",
+            "THE TITLE PROMISES MORE THAN IT DELIVERS"
+          ],
+          "eventDate": null,
+          "sourceUrls": [
+            "https://example.invalid/fixtures/met_object/preview-fiction-object-21"
+          ],
+          "verification": "SYNTHETIC LAYOUT FIXTURE - not factual or publishable",
+          "reuse": "Original fictional layout-test prose. Not an actual object or historical event. Do not admit this fixture to production content.",
+          "ready": true
+        }
+      ]
+    },
+    "expected": "card"
+  }
+]

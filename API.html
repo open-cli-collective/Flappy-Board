@@ -32,8 +32,10 @@ No module loader is required. For a bundler, copy
 these three browser assets into its public/static directory and load them in
 order. SplitFlapBoard is exposed on window. core.js additionally supports require().
 Use a dedicated host element that does not already have a shadow root.
-The host width determines tile size; each tile preserves aspectRatio.</pre></section><section><h2>2. Methods and receipts</h2><pre>new SplitFlapBoard(hostElement, options = {})
-  Creates a blank board. Invalid initial configuration throws TypeError.
+The host width determines tile size; each tile preserves aspectRatio.
+This example chooses 22 columns and 6 rows; the renderer has no default grid.</pre></section><section><h2>2. Methods and receipts</h2><pre>new SplitFlapBoard(hostElement, options)
+  Creates a blank board. Both columns and rows are required in options.
+  Missing dimensions or invalid initial configuration throw TypeError.
 
 board.show(message)
   Validates synchronously, then begins rendering. Returns one of:
@@ -51,6 +53,7 @@ board.show(message)
 
 board.configure(patch)
   Merges a partial configuration (including a partial transition object).
+  Omitted columns and rows retain the existing grid dimensions.
   Returns { accepted: true, cleared: boolean, config: fullConfiguration }
   or { accepted: false, errors: [{code:&#x27;INVALID_CONFIG&#x27;, message:&#x27;...&#x27;}] }.
   Invalid patches leave the board untouched.
@@ -66,17 +69,19 @@ board.clear(transition?)
 board.getState()
   Returns a detached snapshot:
     { config, id, base, visible, transitioning }
-  base/visible are row-major arrays of {text, color}; color is null for text.
+  base/visible are row-major arrays of {text, color, textColor?}; color is null
+  for text. Optional textColor overrides the board's text color for one glyph.
   visible tracks stable logical faces, not a composite image during a flip.
   transitioning refers to the base-message transition, not ongoing effects.
 
 board.destroy()
   Stops animations/timers, resolves pending completion, disconnects resize
   observation, and empties the shadow root. Idempotent. Other methods throw
-  after destruction. Use a fresh host element to create another board.</pre></section><section><h2>3. Board configuration</h2><pre>Defaults:
+  after destruction. Use a fresh host element to create another board.</pre></section><section><h2>3. Board configuration</h2><pre>Required on creation: columns and rows. There is no default grid size.
+For example, {&quot;columns&quot;: 22, &quot;rows&quot;: 6} chooses a 6-row, 22-column board.
+
+Defaults for optional appearance and transition settings:
 {
-  &quot;columns&quot;: 22,
-  &quot;rows&quot;: 6,
   &quot;aspectRatio&quot;: 0.525,
   &quot;characterScale&quot;: 1,
   &quot;faceColor&quot;: &quot;#2a2f37&quot;,
@@ -88,7 +93,9 @@ board.destroy()
     &quot;type&quot;: &quot;wave&quot;,
     &quot;direction&quot;: &quot;left-to-right&quot;,
     &quot;durationMs&quot;: 1800,
-    &quot;sweepMs&quot;: 900
+    &quot;sweepMs&quot;: 900,
+    &quot;maxFlips&quot;: 1,
+    &quot;glyphCycle&quot;: &quot; ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.,!?-:/&quot;
   }
 }
 
@@ -111,7 +118,8 @@ text, emoji, or color can appear in an incoming message without enabling a catal
     &quot;            &quot;
   ],
   &quot;cells&quot;: [
-    { &quot;at&quot;: {&quot;x&quot;: 0, &quot;y&quot;: 0}, &quot;value&quot;: {&quot;color&quot;: &quot;#2f9fff&quot;} }
+    { &quot;at&quot;: {&quot;x&quot;: 0, &quot;y&quot;: 0}, &quot;value&quot;: {&quot;color&quot;: &quot;#2f9fff&quot;} },
+    { &quot;at&quot;: {&quot;x&quot;: 2, &quot;y&quot;: 0}, &quot;value&quot;: {&quot;text&quot;: &quot;A&quot;, &quot;textColor&quot;: &quot;#ffcb69&quot;} }
   ],
   &quot;transition&quot;: {
     &quot;type&quot;: &quot;wave&quot;,
@@ -163,30 +171,48 @@ Each cells[].value and effects[].frames[] entry is either:
   &quot;A&quot;                     one grapheme
   &quot; &quot;                     blank charcoal face
   {&quot;color&quot;:&quot;#2f9fff&quot;}     solid-color face, no glyph
+  {&quot;text&quot;:&quot;A&quot;,&quot;textColor&quot;:&quot;#ffcb69&quot;}   one colored grapheme
+
+Glyph objects require text containing exactly one grapheme. textColor is optional
+and defaults to the board's textColor. A glyph object's textColor changes its letters,
+not its flap background. Do not combine text/textColor with solid-face color.
+To highlight a word, send one glyph override per letter at its final coordinates.
+Sparkles such as ✨ remain ordinary graphemes; colored emoji artwork may ignore textColor.
 
 Color faces retain the hinge, shadows, and texture. All other text faces return
-to faceColor; colors do not leak from a prior screen. Emoji such as 🟦 are literal
+to faceColor; colors do not leak from a prior screen. Plain glyphs also return to
+the board's textColor. Emoji such as 🟦 are literal
 emoji, not special color syntax. Empty string is not a valid single-cell value;
 use a space. Colors accept #RRGGBB, not named colors or alpha.
 Duplicate explicit cell overrides are rejected to avoid order-dependent placement.</pre></section><section><h2>6. Transition semantics</h2><pre>type: &#x27;instant&#x27; | &#x27;flip&#x27; | &#x27;wave&#x27;
 direction: &#x27;left-to-right&#x27; | &#x27;right-to-left&#x27; | &#x27;top-to-bottom&#x27; | &#x27;bottom-to-top&#x27;
 durationMs: total base-message transition duration, 0–60000 milliseconds.
 sweepMs: time from first axis position starting to last axis position starting.
+maxFlips: integer 1–10; maximum flips per changed cell, default 1.
+glyphCycle: 2–256 unique graphemes in rotation order, without tabs or newlines.
+  Default: &quot; ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789.,!?-:/&quot;
 
 instant ignores supplied timing and normalizes it to zero.
 flip starts every changed cell together; sweepMs becomes zero.
 wave requires 0 &lt;= sweepMs &lt; durationMs; durationMs must be positive.
 For an N-column left-to-right wave:
   start delay = x / (N - 1) * sweepMs
-  individual flip duration = durationMs - sweepMs
+  individual cell transition duration = durationMs - sweepMs
 For a one-column horizontal wave, delay is zero and the flip uses full durationMs.
 Vertical waves use rows in the same way. Unchanged cells stay still. The base
 completion promise waits the configured total duration even if edge cells did
 not change. Browser frame scheduling can add a small amount of latency; background
 or throttled tabs are not real-time clocks.
 
-This version uses one full old-face → new-face flip per changed cell. It does not
-scramble through intermediate alphabet characters during a message transition.
+The default maxFlips:1 performs one old-face → new-face flip. With a larger cap,
+glyphs advance in glyphCycle order, wrapping at the end. The last flip always lands
+on the destination: A → S with maxFlips:3 uses B, C, S. A → D uses B, C, D.
+Intermediate glyphs use the destination's textColor. A text-color-only change
+still transitions and settles normally, even when the glyph itself is unchanged.
+All intermediate flips share the existing cell duration; extra flips do not add
+extra dwell or extend a wave. Color faces and glyphs absent from the configured
+cycle use one direct flip. Emoji in the cycle remain whole graphemes; the renderer
+never walks the Unicode range. Reduced motion skips all intermediate flips.
 Shading and rotation share the same timeline. Direction affects wave order only.</pre></section><section><h2>7. Ongoing effects</h2><pre>An effect sparsely overrides one cell after the base message settles. Every cell
 may have an effect, but specifying only a few keeps the payload small. Duplicate
 effect coordinates are rejected. Out-of-bounds coordinates generate warnings.
@@ -229,7 +255,11 @@ Example:
     {&quot;code&quot;:&quot;ROW_TRUNCATED&quot;, &quot;y&quot;:1, &quot;received&quot;:24, &quot;rendered&quot;:22}
   ]
 }</pre></section><section><h2>9. Optional HTTP transport</h2><pre>Requires Node 20+. No npm install:
-  node server.cjs
+  node server.cjs config.example.json
+
+Pass a configuration file that explicitly supplies columns and rows.
+config.example.json chooses a 4-row, 16-column example; edit or copy it for your display.
+When embedding the adapter, pass createServer({config: {columns: 22, rows: 6}}).
 
 Default address: http://127.0.0.1:8787
 Open /live.html for the connected display. Multiple open live displays receive
@@ -275,7 +305,7 @@ its effects. Separate displays do not share an exact animation clock. A config
 change stops effects; reconnect snapshots reflect that stopped state.
 Use your application&#x27;s storage, identity, routing, and message delivery if you need
 persistence or multiple named boards. An existing WebSocket client can simply do:
-  socket.addEventListener(&#x27;message&#x27;, event =&gt; board.show(JSON.parse(event.data)));</pre></section><section><h2>10. Tests and portability</h2><pre>node --test core.test.cjs server.test.cjs
+  socket.addEventListener(&#x27;message&#x27;, event =&gt; board.show(JSON.parse(event.data)));</pre></section><section><h2>10. Tests and portability</h2><pre>node --test core.test.cjs index.test.cjs server.test.cjs
   Open browser-tests.html for renderer integration tests.
 
 No build step, package registry dependencies, external assets, analytics, or

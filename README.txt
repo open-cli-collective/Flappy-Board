@@ -11,12 +11,17 @@ START HERE
 EMBED IN AN APPLICATION
   Load visuals.js, core.js, board.js (in that order).
   Create new SplitFlapBoard(hostElement, configuration).
+  Supply both columns and rows; the renderer has no default grid dimensions.
+  Appearance and transition settings have defaults. Later patches retain omitted dimensions.
   Call board.show(message). See API.html for the full example.
   Each board owns its own shadow root, timers, and animation lifecycle.
 
 OPTIONAL HTTP SERVER (Node 20+)
   From this directory:
-    node server.cjs
+    node server.cjs config.example.json
+  A configuration file with explicit columns and rows is required.
+  config.example.json chooses a 4-row, 16-column example; edit or copy it for your display.
+  Embedded adapter: createServer({config: {columns: 22, rows: 6}}).
   Open http://127.0.0.1:8787/live.html to receive HTTP messages.
   Open http://127.0.0.1:8787/ for the local editor/playground.
   The editor is an independent board; it does not publish to the live channel.
@@ -45,7 +50,7 @@ SCOPE
   Independent displays are not frame-synchronized.
 
 TESTS
-  node --test core.test.cjs server.test.cjs
+  node --test core.test.cjs index.test.cjs server.test.cjs
   Open browser-tests.html to run the browser integration checks.
 
 BROWSER REQUIREMENTS
