@@ -12,12 +12,12 @@ October 13–November 11, 2026. Each interior is exactly **6 rows × 22 grapheme
 
 | Date | Scenario | Provenance | Result | Pages |
 |---|---|---|---|---:|
-| [2026-10-13](#day-1--2026-10-13) | Commercial jet / complete identity | Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight; includes a synthetic normalized VRS cache result, not a live flight plan | card | 2 |
+| [2026-10-13](#day-1--2026-10-13) | Commercial jet / complete identity | Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight; includes a synthetic normalized VRS cache result, not a live flight plan | card | 1 |
 | [2026-10-14](#day-2--2026-10-14) | Private piston / low and slow | Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight | card | 1 |
 | [2026-10-15](#day-3--2026-10-15) | Helicopter / neighborhood height | Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight | card | 1 |
 | [2026-10-16](#day-4--2026-10-16) | First-responder profile / supplied identity | Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight | card | 1 |
-| [2026-10-17](#day-5--2026-10-17) | Business jet / fast regional transit | Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight; includes a synthetic normalized VRS cache result, not a live flight plan | card | 2 |
-| [2026-10-18](#day-6--2026-10-18) | Military transport profile | Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight; includes a synthetic normalized VRS cache result, not a live flight plan | card | 2 |
+| [2026-10-17](#day-5--2026-10-17) | Business jet / fast regional transit | Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight; includes a synthetic normalized VRS cache result, not a live flight plan | card | 1 |
+| [2026-10-18](#day-6--2026-10-18) | Military transport profile | Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight; includes a synthetic normalized VRS cache result, not a live flight plan | card | 1 |
 | [2026-10-19](#day-7--2026-10-19) | Glider / no speed field | Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight | card | 1 |
 | [2026-10-20](#day-8--2026-10-20) | Ultralight / compact identity | Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight | card | 1 |
 | [2026-10-21](#day-9--2026-10-21) | Balloon / zero ground speed | Synthetic ADSB.lol v2 fixture for the existing production parser; not a real flight | card | 1 |
@@ -43,7 +43,7 @@ October 13–November 11, 2026. Each interior is exactly **6 rows × 22 grapheme
 | [2026-11-10](#day-29--2026-11-10) | Provider clock too far in the future | Synthetic ADSB.lol v2 boundary fixture for the existing production parser | error | 0 |
 | [2026-11-11](#day-30--2026-11-11) | Provider reports an error | Synthetic ADSB.lol v2 boundary fixture for the existing production parser | error | 0 |
 
-24 rendered candidates · 27 actual pages · maximum 2 pages per candidate · 4 empty dates · 2 rejected dates · 0 proposal pages.
+24 rendered candidates · 24 actual pages · maximum 1 pages per candidate · 4 empty dates · 2 rejected dates · 0 proposal pages.
 
 
 ## Day 1 · 2026-10-13
@@ -61,30 +61,17 @@ Source: <https://github.com/wiedehopf/readsb/blob/dev/README-json.md>
 Source: <https://github.com/adsblol/vrs-standing-data>
 
 
-Candidate 1 · `aircraft:ab0000` · 2 pages · 90 seconds total dwell
+Candidate 1 · `aircraft:ab0000` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|CALL DEMO101          |
+|✈️ DEMO101  A320       |
+|LISTED BOS → LAX      |
+|~32000 FT ~510 MPH ➡️  |
 |REG N101DM            |
-|TYPE A320             |
-|ALT ~32000 FT BARO    |
-|~510 MPH TO E         |
-|OBSERVED 11:59        |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|CALL DEMO101          |
-|LISTED BOS > LAX      |
-|OBSERVED 11:59        |
-|                      |
-|                      |
+|SEEN 11:59            |
 |                      |
 +----------------------+
 ```
@@ -108,12 +95,12 @@ Candidate 1 · `aircraft:ab0001` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
-|CALL N202DM           |
+|✈️ N202DM  C172        |
+|~1600 FT ~100 MPH ↗️   |
 |REG N202DM            |
-|TYPE C172             |
-|ALT ~1600 FT BARO     |
-|~100 MPH TO NE        |
-|OBSERVED 11:59        |
+|SEEN 11:59            |
+|                      |
+|                      |
 +----------------------+
 ```
 
@@ -136,12 +123,12 @@ Candidate 1 · `aircraft:ab0002` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
-|CALL DEMO303          |
+|🚁 DEMO303  R44        |
+|~700 FT ~80 MPH ⬇️     |
 |REG N303DM            |
-|TYPE R44              |
-|ALT ~700 FT BARO      |
-|~80 MPH TO S          |
-|OBSERVED 11:59        |
+|SEEN 11:59            |
+|                      |
+|                      |
 +----------------------+
 ```
 
@@ -164,12 +151,12 @@ Candidate 1 · `aircraft:ab0003` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
-|CALL MEDDEMO4         |
+|🚁 MEDDEMO4  H135      |
+|~1800 FT ~140 MPH ↖️   |
 |REG N404DM            |
-|TYPE H135             |
-|ALT ~1800 FT BARO     |
-|~140 MPH TO NW        |
-|OBSERVED 11:59        |
+|SEEN 11:59            |
+|                      |
+|                      |
 +----------------------+
 ```
 
@@ -188,30 +175,17 @@ Source: <https://github.com/wiedehopf/readsb/blob/dev/README-json.md>
 Source: <https://github.com/adsblol/vrs-standing-data>
 
 
-Candidate 1 · `aircraft:ab0004` · 2 pages · 90 seconds total dwell
+Candidate 1 · `aircraft:ab0004` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|CALL DEMO505          |
+|✈️ DEMO505  C56X       |
+|LISTED BOS → JFK      |
+|~24000 FT ~450 MPH ⬅️  |
 |REG N505DM            |
-|TYPE C56X             |
-|ALT ~24000 FT BARO    |
-|~450 MPH TO W         |
-|OBSERVED 11:59        |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|CALL DEMO505          |
-|LISTED BOS > JFK      |
-|OBSERVED 11:59        |
-|                      |
-|                      |
+|SEEN 11:59            |
 |                      |
 +----------------------+
 ```
@@ -231,30 +205,17 @@ Source: <https://github.com/wiedehopf/readsb/blob/dev/README-json.md>
 Source: <https://github.com/adsblol/vrs-standing-data>
 
 
-Candidate 1 · `aircraft:ab0005` · 2 pages · 90 seconds total dwell
+Candidate 1 · `aircraft:ab0005` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|CALL DEMORCH6         |
+|✈️ DEMORCH6  C130      |
+|LISTED BOS → LHR      |
+|~13500 FT ~310 MPH ↘️  |
 |REG DEMO06            |
-|TYPE C130             |
-|ALT ~13500 FT BARO    |
-|~310 MPH TO SE        |
-|OBSERVED 11:59        |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|CALL DEMORCH6         |
-|LISTED BOS > LHR      |
-|OBSERVED 11:59        |
-|                      |
-|                      |
+|SEEN 11:59            |
 |                      |
 +----------------------+
 ```
@@ -278,11 +239,11 @@ Candidate 1 · `aircraft:ab0006` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
-|REG N707DM            |
-|TYPE GLID             |
-|ALT ~5100 FT BARO     |
-|TRAVELING SW          |
-|OBSERVED 11:59        |
+|✈️ N707DM  GLID        |
+|~5100 FT HEADING ↙️    |
+|SEEN 11:59            |
+|                      |
+|                      |
 |                      |
 +----------------------+
 ```
@@ -306,11 +267,11 @@ Candidate 1 · `aircraft:ab0007` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
-|REG N808DM            |
-|TYPE ULAC             |
-|ALT ~900 FT BARO      |
-|~50 MPH TO N          |
-|OBSERVED 11:59        |
+|✈️ N808DM  ULAC        |
+|~900 FT ~50 MPH ⬆️     |
+|SEEN 11:59            |
+|                      |
+|                      |
 |                      |
 +----------------------+
 ```
@@ -334,11 +295,11 @@ Candidate 1 · `aircraft:ab0008` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
-|CALL DEMO809          |
-|TYPE BALL             |
-|ALT ~2200 FT BARO     |
-|~0 MPH                |
-|OBSERVED 11:59        |
+|🎈 DEMO809  BALL       |
+|~2200 FT ~0 MPH       |
+|SEEN 11:59            |
+|                      |
+|                      |
 |                      |
 +----------------------+
 ```
@@ -362,10 +323,10 @@ Candidate 1 · `aircraft:~abc109` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
-|NEARBY AIRCRAFT       |
-|ALT ~7600 FT BARO     |
-|~180 MPH TO N         |
-|OBSERVED 11:59        |
+|✈️ NEARBY AIRCRAFT     |
+|~7600 FT ~180 MPH ⬆️   |
+|SEEN 11:59            |
+|                      |
 |                      |
 |                      |
 +----------------------+
@@ -390,10 +351,10 @@ Candidate 1 · `aircraft:ab000a` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
-|REG G-DEMO            |
-|ALT ~4100 FT BARO     |
-|~160 MPH TO E         |
-|OBSERVED 11:59        |
+|✈️ G-DEMO              |
+|~4100 FT ~160 MPH ➡️   |
+|SEEN 11:59            |
+|                      |
 |                      |
 |                      |
 +----------------------+
@@ -418,8 +379,8 @@ Candidate 1 · `aircraft:ab000b` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
-|CALL DEMO1112         |
-|OBSERVED 11:59        |
+|✈️ DEMO1112            |
+|SEEN 11:59            |
 |                      |
 |                      |
 |                      |
@@ -446,10 +407,10 @@ Candidate 1 · `aircraft:ab000c` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
+|✈️ NEARBY AIRCRAFT     |
+|~28000 FT ~480 MPH ↖️  |
 |TYPE B738             |
-|ALT ~28000 FT BARO    |
-|~480 MPH TO NW        |
-|OBSERVED 11:59        |
+|SEEN 11:59            |
 |                      |
 |                      |
 +----------------------+
@@ -474,8 +435,8 @@ Candidate 1 · `aircraft:ab000d` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
-|NEARBY AIRCRAFT       |
-|OBSERVED 11:59        |
+|✈️ NEARBY AIRCRAFT     |
+|SEEN 11:59            |
 |                      |
 |                      |
 |                      |
@@ -502,12 +463,12 @@ Candidate 1 · `aircraft:ab000e` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
-|CALL DEMO1515         |
+|✈️ DEMO1515  C172      |
+|~9300 FT GNSS         |
+|~190 MPH ⬇️            |
 |REG N014DM            |
-|TYPE C172             |
-|ALT ~9300 FT GNSS     |
-|~190 MPH TO S         |
-|OBSERVED 11:59        |
+|SEEN 11:59            |
+|                      |
 +----------------------+
 ```
 
@@ -530,11 +491,11 @@ Candidate 1 · `aircraft:ab000f` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
-|CALL DEMO1616         |
+|✈️ DEMO1616  C172      |
+|~240 MPH ⬆️            |
 |REG N015DM            |
-|TYPE C172             |
-|~240 MPH TO N         |
-|OBSERVED 11:59        |
+|SEEN 11:59            |
+|                      |
 |                      |
 +----------------------+
 ```
@@ -558,12 +519,12 @@ Candidate 1 · `aircraft:ab0010` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
-|CALL DEMO1717         |
+|✈️ DEMO1717  C172      |
+|~7000 FT HEADING ➡️    |
 |REG N016DM            |
-|TYPE C172             |
-|ALT ~7000 FT BARO     |
-|TRAVELING E           |
-|OBSERVED 11:59        |
+|SEEN 11:59            |
+|                      |
+|                      |
 +----------------------+
 ```
 
@@ -586,12 +547,12 @@ Candidate 1 · `aircraft:ab0011` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
-|CALL DEMO1818         |
+|✈️ DEMO1818  C172      |
+|~10000 FT ~230 MPH    |
 |REG N017DM            |
-|TYPE C172             |
-|ALT ~10000 FT BARO    |
-|~230 MPH              |
-|OBSERVED 11:59        |
+|SEEN 11:59            |
+|                      |
+|                      |
 +----------------------+
 ```
 
@@ -616,12 +577,12 @@ Candidate 1 · `aircraft:ab0012` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
-|CALL DEMO1919         |
+|✈️ DEMO1919  C172      |
+|~60000 FT ~1730 MPH ⬅️ |
 |REG N018DM            |
-|TYPE C172             |
-|ALT ~60000 FT BARO    |
-|~1730 MPH TO W        |
-|OBSERVED 11:59        |
+|SEEN 11:59            |
+|                      |
+|                      |
 +----------------------+
 ```
 
@@ -644,12 +605,12 @@ Candidate 1 · `aircraft:ab0013` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
-|CALL DEMO2020         |
+|🎈 DEMO2020  BALL      |
+|~100000 FT ~10 MPH ↗️  |
 |REG N019DM            |
-|TYPE BALL             |
-|ALT ~100000 FT BARO   |
-|~10 MPH TO NE         |
-|OBSERVED 10:59        |
+|SEEN 10:59            |
+|                      |
+|                      |
 +----------------------+
 ```
 
@@ -672,12 +633,12 @@ Candidate 1 · `aircraft:ab0014` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
-|CALL DEMO2121         |
+|✈️ DEMO2121  C172      |
+|~-1000 FT ~100 MPH ⬇️  |
 |REG N020DM            |
-|TYPE C172             |
-|ALT ~-1000 FT BARO    |
-|~100 MPH TO S         |
-|OBSERVED 10:59        |
+|SEEN 10:59            |
+|                      |
+|                      |
 +----------------------+
 ```
 
@@ -700,12 +661,12 @@ Candidate 1 · `aircraft:ab0015` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
-|CALL DEMO2222         |
+|✈️ DEMO2222  C172      |
+|~2300 FT ~120 MPH ↙️   |
 |REG N021DM            |
-|TYPE C172             |
-|ALT ~2300 FT BARO     |
-|~120 MPH TO SW        |
-|OBSERVED 10:58        |
+|SEEN 10:58            |
+|                      |
+|                      |
 +----------------------+
 ```
 
@@ -728,12 +689,12 @@ Candidate 1 · `aircraft:ab0016` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
-|CALL DEMO2323         |
+|✈️ DEMO2323  C172      |
+|~36000 FT ~550 MPH ↘️  |
 |REG N022DM            |
-|TYPE C172             |
-|ALT ~36000 FT BARO    |
-|~550 MPH TO SE        |
-|OBSERVED 10:57        |
+|SEEN 10:57            |
+|                      |
+|                      |
 +----------------------+
 ```
 
@@ -756,12 +717,12 @@ Candidate 1 · `aircraft:ab0017` · 1 pages · 45 seconds total dwell
 
 ```text
 +----------------------+
-|CALL SYNTHETICFLT0123 |
-|REG N123456789012345  |
+|✈️ SYNTHETICFLT0123    |
+|~100000 FT ~1730 MPH ↖️|
 |TYPE TESTTYPE         |
-|ALT ~100000 FT BARO   |
-|~1730 MPH TO NW       |
-|OBSERVED 10:59        |
+|REG N123456789012345  |
+|SEEN 10:59            |
+|                      |
 +----------------------+
 ```
 

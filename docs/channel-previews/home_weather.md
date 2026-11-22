@@ -10,30 +10,30 @@ October 13–November 11, 2026. Each interior is exactly **6 rows × 22 grapheme
 
 | Date | Scenario | Provenance | Result | Pages |
 |---|---|---|---|---:|
-| [2026-10-13](#day-1--2026-10-13) | Public Boston model capture | real capture replay | card | 2 |
-| [2026-10-14](#day-2--2026-10-14) | Clear and calm | synthetic | card | 2 |
-| [2026-10-15](#day-3--2026-10-15) | Mostly clear after dark | synthetic | card | 2 |
-| [2026-10-16](#day-4--2026-10-16) | Cloud cover changes | synthetic | card | 2 |
-| [2026-10-17](#day-5--2026-10-17) | Low autumn fog | synthetic | card | 2 |
-| [2026-10-18](#day-6--2026-10-18) | Rime fog and icy drizzle | synthetic | card | 2 |
-| [2026-10-19](#day-7--2026-10-19) | Light drizzle to steady rain | synthetic | card | 2 |
-| [2026-10-20](#day-8--2026-10-20) | Freezing drizzle labels | synthetic | card | 2 |
-| [2026-10-21](#day-9--2026-10-21) | Dense freezing drizzle | synthetic | card | 3 |
-| [2026-10-22](#day-10--2026-10-22) | Heavy rain shower wrapping | synthetic | card | 2 |
-| [2026-10-23](#day-11--2026-10-23) | Freezing rain labels | synthetic | card | 2 |
-| [2026-10-24](#day-12--2026-10-24) | First snow and snow grains | synthetic | card | 2 |
-| [2026-10-25](#day-13--2026-10-25) | Snow showers at dusk | synthetic | card | 2 |
-| [2026-10-26](#day-14--2026-10-26) | Thunderstorm and hail labels | synthetic | card | 3 |
-| [2026-10-27](#day-15--2026-10-27) | Retrospective Boston heavy rain | historical-replay; retrospective model values with shifted timestamps | card | 2 |
-| [2026-10-28](#day-16--2026-10-28) | Retrospective Boston clearing sky | historical-replay; retrospective model values with shifted timestamps | card | 2 |
-| [2026-10-29](#day-17--2026-10-29) | Crossing freezing | synthetic | card | 2 |
-| [2026-10-30](#day-18--2026-10-30) | Very windy cold front | synthetic | card | 2 |
-| [2026-10-31](#day-19--2026-10-31) | Missing feels-like and wind direction | synthetic | card | 2 |
-| [2026-11-01](#day-20--2026-11-01) | Wild cold and storm text stress | synthetic | card | 3 |
-| [2026-11-02](#day-21--2026-11-02) | Parser-limit numerical stress | synthetic | card | 3 |
-| [2026-11-03](#day-22--2026-11-03) | Forecast only with partial measurements | synthetic | card | 2 |
-| [2026-11-04](#day-23--2026-11-04) | Stale current but usable future forecast | synthetic | card | 2 |
-| [2026-11-05](#day-24--2026-11-05) | Unknown code and compatibility fallback | synthetic | card | 3 |
+| [2026-10-13](#day-1--2026-10-13) | Public Boston model capture | real capture replay | card | 1 |
+| [2026-10-14](#day-2--2026-10-14) | Clear and calm | synthetic | card | 1 |
+| [2026-10-15](#day-3--2026-10-15) | Mostly clear after dark | synthetic | card | 1 |
+| [2026-10-16](#day-4--2026-10-16) | Cloud cover changes | synthetic | card | 1 |
+| [2026-10-17](#day-5--2026-10-17) | Low autumn fog | synthetic | card | 1 |
+| [2026-10-18](#day-6--2026-10-18) | Rime fog and icy drizzle | synthetic | card | 1 |
+| [2026-10-19](#day-7--2026-10-19) | Light drizzle to steady rain | synthetic | card | 1 |
+| [2026-10-20](#day-8--2026-10-20) | Freezing drizzle labels | synthetic | card | 1 |
+| [2026-10-21](#day-9--2026-10-21) | Dense freezing drizzle | synthetic | card | 1 |
+| [2026-10-22](#day-10--2026-10-22) | Heavy rain shower wrapping | synthetic | card | 1 |
+| [2026-10-23](#day-11--2026-10-23) | Freezing rain labels | synthetic | card | 1 |
+| [2026-10-24](#day-12--2026-10-24) | First snow and snow grains | synthetic | card | 1 |
+| [2026-10-25](#day-13--2026-10-25) | Snow showers at dusk | synthetic | card | 1 |
+| [2026-10-26](#day-14--2026-10-26) | Thunderstorm and hail labels | synthetic | card | 1 |
+| [2026-10-27](#day-15--2026-10-27) | Retrospective Boston heavy rain | historical-replay; retrospective model values with shifted timestamps | card | 1 |
+| [2026-10-28](#day-16--2026-10-28) | Retrospective Boston clearing sky | historical-replay; retrospective model values with shifted timestamps | card | 1 |
+| [2026-10-29](#day-17--2026-10-29) | Crossing freezing | synthetic | card | 1 |
+| [2026-10-30](#day-18--2026-10-30) | Very windy cold front | synthetic | card | 1 |
+| [2026-10-31](#day-19--2026-10-31) | Missing feels-like and wind direction | synthetic | card | 1 |
+| [2026-11-01](#day-20--2026-11-01) | Wild cold and storm text stress | synthetic | card | 2 |
+| [2026-11-02](#day-21--2026-11-02) | Parser-limit numerical stress | synthetic | card | 2 |
+| [2026-11-03](#day-22--2026-11-03) | Forecast only with partial measurements | synthetic | card | 1 |
+| [2026-11-04](#day-23--2026-11-04) | Stale current but usable future forecast | synthetic | card | 1 |
+| [2026-11-05](#day-24--2026-11-05) | Unknown code and compatibility fallback | synthetic | card | 1 |
 | [2026-11-06](#day-25--2026-11-06) | Everything is stale or already past | synthetic | empty | 0 |
 | [2026-11-07](#day-26--2026-11-07) | Observation has no time | synthetic | error | 0 |
 | [2026-11-08](#day-27--2026-11-08) | Unexpected Fahrenheit source units | synthetic | error | 0 |
@@ -41,7 +41,7 @@ October 13–November 11, 2026. Each interior is exactly **6 rows × 22 grapheme
 | [2026-11-10](#day-29--2026-11-10) | Past-only forecast | synthetic | empty | 0 |
 | [2026-11-11](#day-30--2026-11-11) | Timed observation with all measurements null | synthetic | empty | 0 |
 
-24 rendered candidates · 53 actual pages · maximum 3 pages per candidate · 3 empty dates · 3 rejected dates · 0 proposal pages.
+24 rendered candidates · 26 actual pages · maximum 2 pages per candidate · 3 empty dates · 3 rejected dates · 0 proposal pages.
 
 
 ## Day 1 · 2026-10-13
@@ -53,31 +53,18 @@ Unmodified public Boston Open-Meteo response captured 2026-10-13 at 11:04 UTC; r
 Input: [case 1 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1791907200` · 2 pages · 90 seconds total dwell
+Candidate 1 · `weather:1791907200` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|53F/12C  OVERCAST     |
-|FEELS LIKE 49F/10C    |
-|WIND FROM E  10 MPH   |
-|                      |
-|                      |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|13:00  56F/13C        |
-|OVERCAST              |
-|14:00  57F/14C        |
-|OVERCAST              |
-|15:00  58F/14C        |
-|OVERCAST              |
+|☁️ OVERCAST            |
+|53F/12C AT 07:00      |
+|💨 10 MPH FROM E       |
+|13:00 ☁️ 56F/13C       |
+|14:00 ☁️ 57F/14C       |
+|15:00 ☁️ 58F/14C       |
 +----------------------+
 ```
 
@@ -90,31 +77,18 @@ Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes
 Input: [case 2 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1791993600` · 2 pages · 90 seconds total dwell
+Candidate 1 · `weather:1791993600` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|65F/19C  CLEAR        |
-|FEELS LIKE 61F/16C    |
-|WIND FROM NE  5 MPH   |
-|                      |
-|13:00  67F/19C  CLEAR |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|14:00  64F/18C  MAINLY|
-|CLEAR                 |
-|15:00  63F/17C  PARTLY|
-|CLOUDY                |
-|                      |
-|                      |
+|☀️ CLEAR               |
+|65F/19C FEELS 61F/16C |
+|💨 5 MPH FROM NE       |
+|13:00 ☀️ 67F/19C       |
+|14:00 🌤️ 64F/18C       |
+|15:00 ⛅ 63F/17C       |
 +----------------------+
 ```
 
@@ -127,31 +101,18 @@ Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes
 Input: [case 3 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1792080000` · 2 pages · 90 seconds total dwell
+Candidate 1 · `weather:1792080000` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|64F/18C  MOSTLY CLEAR |
-|NIGHT                 |
-|FEELS LIKE 60F/15C    |
-|WIND FROM E  9 MPH    |
-|                      |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|13:00  65F/19C  CLEAR |
-|NIGHT                 |
-|14:00  63F/17C  MOSTLY|
-|CLEAR NIGHT           |
-|15:00  62F/17C  PARTLY|
-|CLOUDY NIGHT          |
+|🌙 MOSTLY CLEAR NIGHT  |
+|64F/18C FEELS 60F/15C |
+|💨 9 MPH FROM E        |
+|13:00 🌙 65F/19C       |
+|14:00 🌙 63F/17C       |
+|15:00 ☁️ 62F/17C       |
 +----------------------+
 ```
 
@@ -164,31 +125,18 @@ Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes
 Input: [case 4 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1792166400` · 2 pages · 90 seconds total dwell
+Candidate 1 · `weather:1792166400` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|62F/17C  OVERCAST     |
-|FEELS LIKE 58F/14C    |
-|WIND FROM SE  14 MPH  |
-|                      |
-|                      |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|13:00  64F/18C  PARTLY|
-|CLOUDY                |
-|14:00  61F/16C        |
-|OVERCAST              |
-|15:00  60F/16C  MAINLY|
-|CLEAR                 |
+|☁️ OVERCAST            |
+|62F/17C FEELS 58F/14C |
+|💨 14 MPH FROM SE      |
+|13:00 ⛅ 64F/18C       |
+|14:00 ☁️ 61F/16C       |
+|15:00 🌤️ 60F/16C       |
 +----------------------+
 ```
 
@@ -201,31 +149,18 @@ Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes
 Input: [case 5 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1792252800` · 2 pages · 90 seconds total dwell
+Candidate 1 · `weather:1792252800` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|61F/16C  FOG          |
-|FEELS LIKE 56F/14C    |
-|WIND FROM S  18 MPH   |
-|                      |
-|13:00  62F/17C  FOG   |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|14:00  60F/16C        |
-|OVERCAST              |
-|15:00  59F/15C  PARTLY|
-|CLOUDY                |
-|                      |
-|                      |
+|🌫️ FOG                 |
+|61F/16C FEELS 56F/14C |
+|💨 18 MPH FROM S       |
+|13:00 🌫️ 62F/17C       |
+|14:00 ☁️ 60F/16C       |
+|15:00 ⛅ 59F/15C       |
 +----------------------+
 ```
 
@@ -238,31 +173,18 @@ Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes
 Input: [case 6 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1792339200` · 2 pages · 90 seconds total dwell
+Candidate 1 · `weather:1792339200` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|26F/-3C  RIME FOG     |
-|FEELS LIKE 22F/-6C    |
-|WIND FROM SW  23 MPH  |
-|                      |
-|                      |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|13:00  28F/-2C  LIGHT |
-|FREEZING DRIZZLE      |
-|14:00  25F/-4C  DENSE |
-|FREEZING DRIZZLE      |
-|15:00  24F/-4C  HEAVY |
-|FREEZING RAIN         |
+|🌫️ RIME FOG            |
+|26F/-3C FEELS 22F/-6C |
+|💨 23 MPH FROM SW      |
+|13:00 🧊 28F/-2C       |
+|14:00 🧊 25F/-4C       |
+|15:00 🧊 24F/-4C       |
 +----------------------+
 ```
 
@@ -275,31 +197,18 @@ Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes
 Input: [case 7 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1792425600` · 2 pages · 90 seconds total dwell
+Candidate 1 · `weather:1792425600` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|58F/14C  LIGHT DRIZZLE|
-|FEELS LIKE 53F/12C    |
-|WIND FROM W  28 MPH   |
-|                      |
-|                      |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|13:00  59F/15C        |
-|DRIZZLE               |
-|14:00  57F/14C  DENSE |
-|DRIZZLE               |
-|15:00  56F/13C  LIGHT |
-|RAIN                  |
+|🌦️ LIGHT DRIZZLE       |
+|58F/14C FEELS 53F/12C |
+|💨 28 MPH FROM W       |
+|13:00 🌦️ 59F/15C       |
+|14:00 🌦️ 57F/14C       |
+|15:00 🌧️ 56F/13C       |
 +----------------------+
 ```
 
@@ -312,31 +221,18 @@ Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes
 Input: [case 8 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1792512000` · 2 pages · 90 seconds total dwell
+Candidate 1 · `weather:1792512000` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|29F/-2C  LIGHT        |
-|FREEZING DRIZZLE      |
-|FEELS LIKE 25F/-4C    |
-|WIND FROM NW  32 MPH  |
-|                      |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|13:00  31F/-1C  LIGHT |
-|FREEZING DRIZZLE      |
-|14:00  28F/-2C  DENSE |
-|FREEZING DRIZZLE      |
-|15:00  27F/-3C  LIGHT |
-|FREEZING RAIN         |
+|🧊 LIGHT FRZ DRIZZLE   |
+|29F/-2C FEELS 25F/-4C |
+|💨 32 MPH FROM NW      |
+|13:00 🧊 31F/-1C       |
+|14:00 🧊 28F/-2C       |
+|15:00 🧊 27F/-3C       |
 +----------------------+
 ```
 
@@ -349,44 +245,18 @@ Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes
 Input: [case 9 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1792598400` · 3 pages · 135 seconds total dwell
+Candidate 1 · `weather:1792598400` · 1 pages · 45 seconds total dwell
 
-**Page 1/3 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|31F/-1C  DENSE        |
-|FREEZING DRIZZLE      |
-|FEELS LIKE 26F/-3C    |
-|WIND FROM N  37 MPH   |
-|                      |
-+----------------------+
-```
-
-**Page 2/3 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|13:00  32F/0C  DENSE  |
-|FREEZING DRIZZLE      |
-|14:00  30F/-1C  HEAVY |
-|FREEZING RAIN         |
-|                      |
-|                      |
-+----------------------+
-```
-
-**Page 3/3 · 45 seconds after settling**
-
-```text
-+----------------------+
-|15:00  28F/-2C        |
-|THUNDERSTORM WITH     |
-|HEAVY HAIL            |
-|                      |
-|                      |
-|                      |
+|🧊 DENSE FRZ DRIZZLE   |
+|31F/-1C FEELS 26F/-3C |
+|💨 37 MPH FROM N       |
+|13:00 🧊 32F/0C        |
+|14:00 🧊 30F/-1C       |
+|15:00 ⛈️ 28F/-2C       |
 +----------------------+
 ```
 
@@ -399,31 +269,18 @@ Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes
 Input: [case 10 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1792684800` · 2 pages · 90 seconds total dwell
+Candidate 1 · `weather:1792684800` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|53F/12C  HEAVY RAIN   |
-|SHOWERS               |
-|FEELS LIKE 49F/9C     |
-|WIND FROM NE  3 MPH   |
-|                      |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|13:00  55F/13C  LIGHT |
-|RAIN SHOWERS          |
-|14:00  52F/11C  RAIN  |
-|SHOWERS               |
-|15:00  51F/11C  HEAVY |
-|RAIN SHOWERS          |
+|🌦️ HEAVY RAIN SHOWERS  |
+|53F/12C FEELS 49F/9C  |
+|💨 3 MPH FROM NE       |
+|13:00 🌦️ 55F/13C       |
+|14:00 🌦️ 52F/11C       |
+|15:00 🌦️ 51F/11C       |
 +----------------------+
 ```
 
@@ -436,31 +293,18 @@ Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes
 Input: [case 11 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1792771200` · 2 pages · 90 seconds total dwell
+Candidate 1 · `weather:1792771200` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|30F/-1C  HEAVY        |
-|FREEZING RAIN         |
-|FEELS LIKE 26F/-4C    |
-|WIND FROM E  8 MPH    |
-|                      |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|13:00  31F/0C  LIGHT  |
-|FREEZING DRIZZLE      |
-|14:00  29F/-2C  LIGHT |
-|FREEZING RAIN         |
-|15:00  28F/-2C  HEAVY |
-|FREEZING RAIN         |
+|🧊 HEAVY FREEZING RAIN |
+|30F/-1C FEELS 26F/-4C |
+|💨 8 MPH FROM E        |
+|13:00 🧊 31F/0C        |
+|14:00 🧊 29F/-2C       |
+|15:00 🧊 28F/-2C       |
 +----------------------+
 ```
 
@@ -473,31 +317,18 @@ Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes
 Input: [case 12 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1792857600` · 2 pages · 90 seconds total dwell
+Candidate 1 · `weather:1792857600` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|28F/-2C  LIGHT SNOW   |
-|FEELS LIKE 24F/-4C    |
-|WIND FROM SE  13 MPH  |
-|                      |
-|13:00  30F/-1C  SNOW  |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|14:00  28F/-3C  HEAVY |
-|SNOW                  |
-|15:00  26F/-3C  SNOW  |
-|GRAINS                |
-|                      |
-|                      |
+|🌨️ LIGHT SNOW          |
+|28F/-2C FEELS 24F/-4C |
+|💨 13 MPH FROM SE      |
+|13:00 🌨️ 30F/-1C       |
+|14:00 🌨️ 28F/-3C       |
+|15:00 🌨️ 26F/-3C       |
 +----------------------+
 ```
 
@@ -510,31 +341,18 @@ Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes
 Input: [case 13 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1792944000` · 2 pages · 90 seconds total dwell
+Candidate 1 · `weather:1792944000` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|26F/-4C  LIGHT SNOW   |
-|SHOWERS               |
-|FEELS LIKE 21F/-6C    |
-|WIND FROM S  17 MPH   |
-|                      |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|13:00  27F/-3C  LIGHT |
-|SNOW SHOWERS          |
-|14:00  25F/-4C  HEAVY |
-|SNOW SHOWERS          |
-|15:00  24F/-5C  HEAVY |
-|SNOW                  |
+|🌨️ LIGHT SNOW SHOWERS  |
+|26F/-4C FEELS 21F/-6C |
+|💨 17 MPH FROM S       |
+|13:00 🌨️ 27F/-3C       |
+|14:00 🌨️ 25F/-4C       |
+|15:00 🌨️ 24F/-5C       |
 +----------------------+
 ```
 
@@ -547,44 +365,18 @@ Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes
 Input: [case 14 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1793030400` · 3 pages · 135 seconds total dwell
+Candidate 1 · `weather:1793030400` · 1 pages · 45 seconds total dwell
 
-**Page 1/3 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|47F/8C  THUNDERSTORM  |
-|WITH HEAVY HAIL       |
-|FEELS LIKE 43F/6C     |
-|WIND FROM SW  22 MPH  |
-|                      |
-+----------------------+
-```
-
-**Page 2/3 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|13:00  48F/9C         |
-|THUNDERSTORM          |
-|14:00  46F/8C         |
-|THUNDERSTORM WITH HAIL|
-|                      |
-|                      |
-+----------------------+
-```
-
-**Page 3/3 · 45 seconds after settling**
-
-```text
-+----------------------+
-|15:00  45F/7C         |
-|THUNDERSTORM WITH     |
-|HEAVY HAIL            |
-|                      |
-|                      |
-|                      |
+|⛈️ T-STORM + HEAVY HAIL|
+|47F/8C FEELS 43F/6C   |
+|💨 22 MPH FROM SW      |
+|13:00 ⛈️ 48F/9C        |
+|14:00 ⛈️ 46F/8C        |
+|15:00 ⛈️ 45F/7C        |
 +----------------------+
 ```
 
@@ -597,30 +389,17 @@ Actual public Boston Open-Meteo archive values beginning 2026-09-13T17:00:00Z. T
 Input: [case 15 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1793116800` · 2 pages · 90 seconds total dwell
+Candidate 1 · `weather:1793116800` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|68F/20C  HEAVY RAIN   |
-|                      |
-|13:00  67F/20C  RAIN  |
-|14:00  67F/19C  RAIN  |
-|                      |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|15:00  67F/19C  LIGHT |
-|RAIN                  |
-|                      |
-|                      |
-|                      |
+|🌧️ HEAVY RAIN          |
+|68F/20C               |
+|13:00 🌧️ 67F/20C       |
+|14:00 🌧️ 67F/19C       |
+|15:00 🌧️ 67F/19C       |
 |                      |
 +----------------------+
 ```
@@ -634,30 +413,17 @@ Actual public Boston Open-Meteo archive values beginning 2026-09-14T00:00:00Z. T
 Input: [case 16 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1793203200` · 2 pages · 90 seconds total dwell
+Candidate 1 · `weather:1793203200` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|66F/19C  CLEAR        |
-|                      |
-|13:00  66F/19C        |
-|OVERCAST              |
-|                      |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|14:00  66F/19C  MAINLY|
-|CLEAR                 |
-|15:00  65F/18C        |
-|OVERCAST              |
-|                      |
+|☀️ CLEAR               |
+|66F/19C               |
+|13:00 ☁️ 66F/19C       |
+|14:00 🌤️ 66F/19C       |
+|15:00 ☁️ 65F/18C       |
 |                      |
 +----------------------+
 ```
@@ -671,31 +437,18 @@ Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes
 Input: [case 17 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1793289600` · 2 pages · 90 seconds total dwell
+Candidate 1 · `weather:1793289600` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|32F/0C  LIGHT FREEZING|
-|RAIN                  |
-|FEELS LIKE 25F/-4C    |
-|WIND FROM N  36 MPH   |
-|                      |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|13:00  32F/0C  LIGHT  |
-|FREEZING RAIN         |
-|14:00  32F/0C  LIGHT  |
-|SNOW                  |
-|15:00  30F/-1C  SNOW  |
-|GRAINS                |
+|🧊 LIGHT FREEZING RAIN |
+|32F/0C FEELS 25F/-4C  |
+|💨 36 MPH FROM N       |
+|13:00 🧊 32F/0C        |
+|14:00 🌨️ 32F/0C        |
+|15:00 🌨️ 30F/-1C       |
 +----------------------+
 ```
 
@@ -708,31 +461,18 @@ Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes
 Input: [case 18 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1793376000` · 2 pages · 90 seconds total dwell
+Candidate 1 · `weather:1793376000` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|41F/5C  OVERCAST      |
-|FEELS LIKE 37F/3C     |
-|WIND FROM N  68 MPH   |
-|                      |
-|                      |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|13:00  42F/6C  PARTLY |
-|CLOUDY                |
-|14:00  40F/4C  RAIN   |
-|15:00  39F/4C  HEAVY  |
-|RAIN                  |
-|                      |
+|☁️ OVERCAST            |
+|41F/5C FEELS 37F/3C   |
+|💨 68 MPH FROM N       |
+|13:00 ⛅ 42F/6C        |
+|14:00 🌧️ 40F/4C        |
+|15:00 🌧️ 39F/4C        |
 +----------------------+
 ```
 
@@ -745,31 +485,18 @@ Synthetic seasonal display fixture using documented Open-Meteo WMO weather codes
 Input: [case 19 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1793462400` · 2 pages · 90 seconds total dwell
+Candidate 1 · `weather:1793462400` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|39F/4C  PARTLY CLOUDY |
-|WIND 7 MPH            |
-|                      |
-|13:00  41F/5C  PARTLY |
-|CLOUDY                |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|14:00  38F/4C         |
-|OVERCAST              |
-|15:00  37F/3C         |
-|OVERCAST              |
-|                      |
-|                      |
+|⛅ PARTLY CLOUDY       |
+|39F/4C                |
+|💨 7 MPH               |
+|13:00 ⛅ 41F/5C        |
+|14:00 ☁️ 38F/4C        |
+|15:00 ☁️ 37F/3C        |
 +----------------------+
 ```
 
@@ -782,41 +509,28 @@ Deliberately unrealistic Boston scenario: schema-valid -80 C, -110 C feels-like 
 Input: [case 20 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1793548800` · 3 pages · 135 seconds total dwell
+Candidate 1 · `weather:1793548800` · 2 pages · 90 seconds total dwell
 
-**Page 1/3 · 45 seconds after settling**
+**Page 1/2 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|HOME WEATHER          |
-|-112F/-80C            |
-|THUNDERSTORM WITH     |
-|HEAVY HAIL            |
-|FEELS LIKE -166F/-110C|
-|WIND FROM NW  320 MPH |
+|⛈️ T-STORM + HEAVY HAIL|
+|-112F/-80C FEELS      |
+|-166F/-110C           |
+|💨 320 MPH FROM NW     |
+|12:00 🧊 -111F/-79C    |
+|13:00 🧊 -113F/-81C    |
 +----------------------+
 ```
 
-**Page 2/3 · 45 seconds after settling**
+**Page 2/2 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|12:00  -111F/-79C     |
-|DENSE FREEZING DRIZZLE|
-|13:00  -113F/-81C     |
-|HEAVY FREEZING RAIN   |
+|14:00 ⛈️ -114F/-81C    |
 |                      |
 |                      |
-+----------------------+
-```
-
-**Page 3/3 · 45 seconds after settling**
-
-```text
-+----------------------+
-|14:00  -114F/-81C     |
-|THUNDERSTORM WITH     |
-|HEAVY HAIL            |
 |                      |
 |                      |
 |                      |
@@ -832,41 +546,28 @@ Deliberately impossible combination at accepted numeric boundaries: -150 C to +1
 Input: [case 21 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1793635200` · 3 pages · 135 seconds total dwell
+Candidate 1 · `weather:1793635200` · 2 pages · 90 seconds total dwell
 
-**Page 1/3 · 45 seconds after settling**
+**Page 1/2 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|HOME WEATHER          |
-|-238F/-150C  HEAVY    |
-|FREEZING RAIN         |
-|FEELS LIKE 212F/100C  |
-|WIND FROM N  400 MPH  |
-|                      |
+|🧊 HEAVY FREEZING RAIN |
+|-238F/-150C FEELS     |
+|212F/100C             |
+|💨 400 MPH FROM N      |
+|12:00 🧊 -238F/-150C   |
+|13:00 ⛈️ 212F/100C     |
 +----------------------+
 ```
 
-**Page 2/3 · 45 seconds after settling**
+**Page 2/2 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|12:00  -238F/-150C    |
-|DENSE FREEZING DRIZZLE|
-|13:00  212F/100C      |
-|THUNDERSTORM WITH HAIL|
+|14:00 ⛈️ 32F/0C        |
 |                      |
 |                      |
-+----------------------+
-```
-
-**Page 3/3 · 45 seconds after settling**
-
-```text
-+----------------------+
-|14:00  32F/0C         |
-|THUNDERSTORM WITH     |
-|HEAVY HAIL            |
 |                      |
 |                      |
 |                      |
@@ -882,31 +583,18 @@ Current observation absent; three future periods retain whichever temperature or
 Input: [case 22 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1793721600` · 2 pages · 90 seconds total dwell
+Candidate 1 · `weather:1793721600` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|                      |
-|12:00    DENSE        |
-|FREEZING DRIZZLE      |
-|13:00  42F/6C         |
-|CONDITIONS VARY       |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|14:00    THUNDERSTORM |
-|WITH HEAVY HAIL       |
-|                      |
-|                      |
-|                      |
-|                      |
+|HOME FORECAST         |
+|12:00 🧊 DENSE FRZ     |
+|DRIZZLE               |
+|13:00 🌡️ 42F/6C        |
+|14:00 ⛈️ T-STORM +     |
+|HEAVY HAIL            |
 +----------------------+
 ```
 
@@ -919,29 +607,16 @@ Current observation is seven hours old and must disappear. Genuine future fixtur
 Input: [case 23 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1793808000` · 2 pages · 90 seconds total dwell
+Candidate 1 · `weather:1793808000` · 1 pages · 45 seconds total dwell
 
-**Page 1/2 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|                      |
-|12:00  30F/-1C  DENSE |
-|FREEZING DRIZZLE      |
-|13:00  29F/-2C  HEAVY |
-|FREEZING RAIN         |
-+----------------------+
-```
-
-**Page 2/2 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|14:00  36F/2C         |
-|THUNDERSTORM WITH     |
-|HEAVY HAIL            |
-|                      |
+|HOME FORECAST         |
+|12:00 🧊 30F/-1C       |
+|13:00 🧊 29F/-2C       |
+|14:00 ⛈️ 36F/2C        |
 |                      |
 |                      |
 +----------------------+
@@ -956,44 +631,18 @@ Synthetic schema-valid compatibility probe. 65535 is not an official WMO weather
 Input: [case 24 in the raw JSON](fixtures/home_weather/cases.json) · Adapter result: **card**.
 
 
-Candidate 1 · `weather:1793894400` · 3 pages · 135 seconds total dwell
+Candidate 1 · `weather:1793894400` · 1 pages · 45 seconds total dwell
 
-**Page 1/3 · 45 seconds after settling**
-
-```text
-+----------------------+
-|HOME WEATHER          |
-|45F/7C  CONDITIONS    |
-|VARY                  |
-|FEELS LIKE 40F/5C     |
-|WIND FROM W  12 MPH   |
-|                      |
-+----------------------+
-```
-
-**Page 2/3 · 45 seconds after settling**
+**Page 1/1 · 45 seconds after settling**
 
 ```text
 +----------------------+
-|12:00  46F/8C         |
-|CONDITIONS VARY       |
-|13:00  44F/7C  HEAVY  |
-|THUNDERSTORM          |
-|                      |
-|                      |
-+----------------------+
-```
-
-**Page 3/3 · 45 seconds after settling**
-
-```text
-+----------------------+
-|14:00  42F/6C         |
-|THUNDERSTORM WITH     |
-|HEAVY HAIL            |
-|                      |
-|                      |
-|                      |
+|🌡️ CONDITIONS VARY     |
+|45F/7C FEELS 40F/5C   |
+|💨 12 MPH FROM W       |
+|12:00 🌡️ 46F/8C        |
+|13:00 ⛈️ 44F/7C        |
+|14:00 ⛈️ 42F/6C        |
 +----------------------+
 ```
 

@@ -62,7 +62,7 @@ fn compass(degrees: f64) -> &'static str {
     ["N", "NE", "E", "SE", "S", "SW", "W", "NW"][((degrees / 45.0).round() as usize) % 8]
 }
 
-// Text keeps every condition legible before the renderer's icon assets are audited.
+// Labels stay within 20 cells so an icon, a space and the label fit a 22-column row.
 pub fn weather_condition(code: Option<u16>, is_day: Option<bool>) -> &'static str {
     match code {
         Some(0) if is_day == Some(false) => "CLEAR NIGHT",
@@ -77,8 +77,8 @@ pub fn weather_condition(code: Option<u16>, is_day: Option<bool>) -> &'static st
         Some(51) => "LIGHT DRIZZLE",
         Some(53) => "DRIZZLE",
         Some(55) => "DENSE DRIZZLE",
-        Some(56) => "LIGHT FREEZING DRIZZLE",
-        Some(57) => "DENSE FREEZING DRIZZLE",
+        Some(56) => "LIGHT FRZ DRIZZLE",
+        Some(57) => "DENSE FRZ DRIZZLE",
         Some(61) => "LIGHT RAIN",
         Some(63) => "RAIN",
         Some(65) => "HEAVY RAIN",
@@ -94,12 +94,35 @@ pub fn weather_condition(code: Option<u16>, is_day: Option<bool>) -> &'static st
         Some(85) => "LIGHT SNOW SHOWERS",
         Some(86) => "HEAVY SNOW SHOWERS",
         Some(95) => "THUNDERSTORM",
-        Some(96) => "THUNDERSTORM WITH HAIL",
+        Some(96) => "T-STORM WITH HAIL",
         Some(97) => "HEAVY THUNDERSTORM",
-        Some(99) => "THUNDERSTORM WITH HEAVY HAIL",
+        Some(99) => "T-STORM + HEAVY HAIL",
         _ => "CONDITIONS VARY",
     }
 }
+
+/// One board cell per icon; the text label carries distinctions an icon cannot.
+pub fn weather_icon(code: Option<u16>, is_day: Option<bool>) -> &'static str {
+    let night = is_day == Some(false);
+    match code {
+        Some(0) if night => "🌙",
+        Some(0) => "☀️",
+        Some(1) if night => "🌙",
+        Some(1) => "🌤️",
+        Some(2) if night => "☁️",
+        Some(2) => "⛅",
+        Some(3) => "☁️",
+        Some(45 | 48) => "🌫️",
+        Some(56 | 57 | 66 | 67) => "🧊",
+        Some(51 | 53 | 55 | 80 | 81 | 82) => "🌦️",
+        Some(61 | 63 | 65) => "🌧️",
+        Some(71 | 73 | 75 | 77 | 85 | 86) => "🌨️",
+        Some(95..=99) => "⛈️",
+        _ => "🌡️",
+    }
+}
+
+const OBSERVATION_STALE_AFTER_MINUTES: i64 = 60;
 
 impl Channel for HomeWeather {
     fn id(&self) -> &'static str {
@@ -109,32 +132,46 @@ impl Channel for HomeWeather {
     fn compose(&self, context: &Context<'_>) -> Option<Card> {
         let weather = context.weather?;
         let zone = context.location?.timezone.parse::<Tz>().ok()?;
-        let mut lines = vec!["HOME WEATHER".into()];
-        let current = weather.current.as_ref().filter(|_| {
-            weather.observed_at.is_some_and(|at| {
-                context.now.signed_duration_since(at) <= chrono::Duration::hours(6)
-                    && at <= context.now + chrono::Duration::minutes(15)
-            })
-        });
-        if let Some(current) = current {
-            if let Some(celsius) = current.temperature_c {
+        let mut lines: Vec<String> = Vec::new();
+        let current = weather
+            .current
+            .as_ref()
+            .zip(weather.observed_at)
+            .filter(|(_, at)| {
+                context.now.signed_duration_since(*at) <= chrono::Duration::hours(6)
+                    && *at <= context.now + chrono::Duration::minutes(15)
+            });
+        if let Some((current, observed_at)) = current {
+            if current.weather_code.is_some() {
                 lines.push(format!(
-                    "{}  {}",
-                    temperature(celsius),
+                    "{} {}",
+                    weather_icon(current.weather_code, current.is_day),
                     weather_condition(current.weather_code, current.is_day)
                 ));
-            } else if current.weather_code.is_some() {
-                lines.push(weather_condition(current.weather_code, current.is_day).into());
             }
-            if let Some(celsius) = current.apparent_temperature_c {
-                lines.push(format!("FEELS LIKE {}", temperature(celsius)));
+            // An older reading says when it was taken instead of passing for right now.
+            let stale = context.now.signed_duration_since(observed_at)
+                > chrono::Duration::minutes(OBSERVATION_STALE_AFTER_MINUTES);
+            let detail = if stale {
+                Some(format!(
+                    "AT {}",
+                    observed_at.with_timezone(&zone).format("%H:%M")
+                ))
+            } else {
+                current
+                    .apparent_temperature_c
+                    .map(|celsius| format!("FEELS {}", temperature(celsius)))
+            };
+            match (current.temperature_c.map(temperature), detail) {
+                (Some(degrees), Some(detail)) => lines.push(format!("{degrees} {detail}")),
+                (Some(degrees), None) => lines.push(degrees),
+                (None, Some(detail)) => lines.push(detail),
+                (None, None) => {}
             }
             if let Some(speed) = current.wind_speed_mph {
                 lines.push(match current.wind_direction_deg {
-                    Some(direction) => {
-                        format!("WIND FROM {}  {:.0} MPH", compass(direction), speed)
-                    }
-                    None => format!("WIND {:.0} MPH", speed),
+                    Some(direction) => format!("💨 {speed:.0} MPH FROM {}", compass(direction)),
+                    None => format!("💨 {speed:.0} MPH"),
                 });
             }
         }
@@ -146,18 +183,22 @@ impl Channel for HomeWeather {
             .filter(|hour| hour.temperature_c.is_some() || hour.weather_code.is_some())
             .collect();
         if !forecast.is_empty() {
-            lines.push(String::new());
+            if lines.is_empty() {
+                lines.push("HOME FORECAST".into());
+            }
             for hour in forecast {
-                let degrees = hour.temperature_c.map(temperature).unwrap_or_default();
-                lines.push(format!(
-                    "{}  {}  {}",
-                    hour.at.with_timezone(&zone).format("%H:%M"),
-                    degrees,
-                    weather_condition(hour.weather_code, hour.is_day)
-                ));
+                let time = hour.at.with_timezone(&zone).format("%H:%M");
+                let icon = weather_icon(hour.weather_code, hour.is_day);
+                lines.push(match hour.temperature_c {
+                    Some(celsius) => format!("{time} {icon} {}", temperature(celsius)),
+                    None => format!(
+                        "{time} {icon} {}",
+                        weather_condition(hour.weather_code, hour.is_day)
+                    ),
+                });
             }
         }
-        if lines.len() == 1 {
+        if lines.is_empty() {
             return None;
         }
         // shortcut: sunrise, sunset, Moon and precipitation need the local astronomy/interval slice.
@@ -348,10 +389,65 @@ mod tests {
         let card = HomeWeather.compose(&context).unwrap();
         let text = card.parts[0].lines.join("\n");
         assert!(!text.contains("50F"));
-        assert!(text.contains("13:00  54F/12C  HEAVY RAIN"));
+        assert_eq!(text, "HOME FORECAST\n13:00 🌧️ 54F/12C");
         assert!(!text.contains("02108"));
         assert!(!text.contains("42.36"));
         assert!(!text.contains("NaN"));
+    }
+
+    #[test]
+    fn weather_fits_one_page_and_labels_an_old_reading_with_its_time() {
+        let location = location();
+        let now = "2026-10-13T16:00:00Z".parse::<DateTime<Utc>>().unwrap();
+        let mut weather = WeatherSnapshot {
+            fetched_at: now,
+            observed_at: Some(now - chrono::Duration::minutes(15)),
+            current: Some(CurrentWeather {
+                temperature_c: Some(11.7),
+                apparent_temperature_c: Some(9.6),
+                wind_speed_mph: Some(10.2),
+                wind_direction_deg: Some(90.0),
+                weather_code: Some(3),
+                is_day: Some(true),
+            }),
+            hourly: (1..=4)
+                .map(|hour| HourlyWeather {
+                    at: now + chrono::Duration::hours(hour),
+                    temperature_c: Some(12.0 + hour as f64),
+                    weather_code: Some(if hour < 3 { 3 } else { 61 }),
+                    is_day: Some(true),
+                })
+                .collect(),
+        };
+        let compose = |weather: &WeatherSnapshot| {
+            HomeWeather
+                .compose(&Context {
+                    alerts: None,
+                    earthquakes: None,
+                    now,
+                    location: Some(&location),
+                    weather: Some(weather),
+                })
+                .unwrap()
+                .parts[0]
+                .lines
+                .clone()
+        };
+        let lines = compose(&weather);
+        assert_eq!(
+            lines,
+            vec![
+                "☁️ OVERCAST",
+                "53F/12C FEELS 49F/10C",
+                "💨 10 MPH FROM E",
+                "13:00 ☁️ 55F/13C",
+                "14:00 ☁️ 57F/14C",
+                "15:00 🌧️ 59F/15C",
+            ]
+        );
+        assert!(lines.iter().all(|line| line.graphemes(true).count() <= 22));
+        weather.observed_at = Some(now - chrono::Duration::hours(5));
+        assert_eq!(compose(&weather)[1], "53F/12C AT 07:00");
     }
 
     #[test]
@@ -380,6 +476,19 @@ mod tests {
                 .count()
                     <= 56
             );
+        }
+        for code in [
+            0, 1, 2, 3, 45, 48, 51, 53, 55, 56, 57, 61, 63, 65, 66, 67, 71, 73, 75, 77, 80, 81, 82,
+            85, 86, 95, 96, 97, 99, 65535,
+        ] {
+            for is_day in [Some(true), Some(false)] {
+                let row = format!(
+                    "{} {}",
+                    weather_icon(Some(code), is_day),
+                    weather_condition(Some(code), is_day)
+                );
+                assert!(row.graphemes(true).count() <= 22, "{row}");
+            }
         }
         assert_eq!(temperature(-0.1), "32F/0C");
         assert_eq!(compass(360.0), "N");

@@ -1964,7 +1964,7 @@ mod tests {
         assert!(runtime.control("test_space", None, None).is_err());
     }
     #[test]
-    fn ordinary_weather_paginates_at_six_by_twenty_two_without_losing_words() {
+    fn worst_case_weather_fits_one_six_by_twenty_two_page_without_losing_words() {
         use crate::providers::{CurrentWeather, HourlyWeather};
         let mut runtime = live_runtime();
         for channel in &mut runtime.config.channels {
@@ -2004,7 +2004,7 @@ mod tests {
             .unwrap();
         runtime.compose(runtime.now()).unwrap();
         let first = runtime.ready().frame.unwrap();
-        assert!(first.parts > 1);
+        assert_eq!(first.parts, 1);
         let mut shown = Vec::new();
         let mut clock = runtime.now();
         for part in 0..first.parts {

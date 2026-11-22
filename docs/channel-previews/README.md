@@ -10,7 +10,7 @@ Working paths use the production raw parser or content-pack loader, channel adap
 
 | Channel | Content path | Dates | Actual candidates | Actual pages | Maximum pages/card | Proposal pages |
 |---|---|---:|---:|---:|---:|---:|
-| [Home weather](home_weather.md) | Working adapter | 30 | 24 | 53 | 3 | 0 |
+| [Home weather](home_weather.md) | Working adapter | 30 | 24 | 26 | 2 | 0 |
 | [Weather alerts](nws_alerts.md) | Working adapter | 30 | 26 | 26 | 1 | 0 |
 | [City weather](city_weather.md) | Proposal only | 30 | 0 | 0 | 0 | 90 |
 | [Daylight ledger](daylight_ledger.md) | Proposal only | 30 | 0 | 0 | 0 | 58 |
@@ -25,7 +25,7 @@ Working paths use the production raw parser or content-pack loader, channel adap
 | [Today's number](date_math.md) | Working adapter | 30 | 13 | 21 | 2 | 0 |
 | [Sun & darkness](solar_darkness.md) | Proposal only | 30 | 0 | 0 | 0 | 31 |
 | [Celestial motion](motion_celestial.md) | Proposal only | 30 | 0 | 0 | 0 | 30 |
-| [Aircraft](aircraft.md) | Working adapter | 30 | 24 | 27 | 2 | 0 |
+| [Aircraft](aircraft.md) | Working adapter | 30 | 24 | 24 | 1 | 0 |
 | [Space passes](space.md) | Proposal only | 30 | 0 | 0 | 0 | 24 |
 
 ## Reading these previews

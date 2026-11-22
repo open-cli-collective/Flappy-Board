@@ -586,10 +586,11 @@ pub fn enrich_aircraft(
         if part.lines.len() < 2 {
             continue;
         }
-        // The source card's last line is its observation stamp. Fitting happens after enrichment.
-        let line = format!("LISTED {} > {}", route.origin, route.destination);
+        // The first line is the aircraft's identity; the route reads best right under it.
+        // Fitting happens after enrichment.
+        let line = format!("LISTED {} → {}", route.origin, route.destination);
         if !part.lines.contains(&line) {
-            part.lines.insert(part.lines.len() - 1, line);
+            part.lines.insert(1.min(part.lines.len()), line);
         }
     }
 }
@@ -951,7 +952,7 @@ mod tests {
         enrich_aircraft(&mut events, std::slice::from_ref(&query), &routes);
         assert_eq!(
             events[0].card.parts[0].lines,
-            vec!["CALL AAL1", "LISTED JFK > LAX", "OBSERVED 14:35"]
+            vec!["CALL AAL1", "LISTED JFK → LAX", "OBSERVED 14:35"]
         );
         assert_eq!(
             events[0].aircraft.as_ref().unwrap().listed_route.as_ref(),

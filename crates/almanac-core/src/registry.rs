@@ -68,6 +68,10 @@ impl ChannelDefinition {
         !matches!(self.adapter, Adapter::Planned | Adapter::SpaceTest)
     }
 
+    pub fn enabled_by_default(&self) -> bool {
+        self.implemented() && !OFF_BY_DEFAULT.contains(&self.id)
+    }
+
     pub fn capabilities(&self) -> Capabilities {
         Capabilities {
             toggle: self.implemented(),
@@ -76,6 +80,10 @@ impl ChannelDefinition {
         }
     }
 }
+
+// Working channels that start switched off. Museum objects are visual by nature
+// and read as catalog text on the board.
+const OFF_BY_DEFAULT: &[&str] = &["met_object"];
 
 // Register a channel here once; configuration, composition, and controls share this inventory.
 pub static CHANNELS: &[ChannelDefinition] = &[

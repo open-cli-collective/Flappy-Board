@@ -163,7 +163,7 @@ impl Default for Config {
                 .filter(|channel| channel.interrupt_kind().is_none())
                 .map(|channel| ChannelConfig {
                     id: channel.id.into(),
-                    enabled: channel.implemented(),
+                    enabled: channel.enabled_by_default(),
                     ..Default::default()
                 })
                 .collect(),
@@ -370,6 +370,14 @@ mod tests {
         assert!(config.validate().is_err());
         config.providers.earthquakes.interval_seconds = 900;
         assert!(config.validate().is_ok());
+    }
+    #[test]
+    fn museum_objects_start_off_and_other_working_channels_start_on() {
+        let config = Config::default();
+        let enabled = |id: &str| config.channels.iter().find(|c| c.id == id).unwrap().enabled;
+        assert!(!enabled("met_object"));
+        assert!(enabled("word_of_day"));
+        assert!(enabled("science_history"));
     }
     #[test]
     fn animation_contract_is_bounded() {

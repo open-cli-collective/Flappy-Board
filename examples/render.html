@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flappy Board · still frame</title>
+<!-- Renders one backend message with the production renderer, without animation.
+     The message is base64url JSON in the URL hash. Used by capture.cjs. -->
+<style>
+  :root{color-scheme:dark}
+  html,body{margin:0;background:#000}
+  #display{width:100vw}
+</style>
+<div id="display"></div>
+<script src="../visuals.js"></script>
+<script src="../core.js"></script>
+<script src="../board.js"></script>
+<script>
+  const encoded = location.hash.slice(1).replace(/-/g, '+').replace(/_/g, '/');
+  const bytes = Uint8Array.from(atob(encoded), c => c.charCodeAt(0));
+  const message = JSON.parse(new TextDecoder().decode(bytes));
+  const board = new SplitFlapBoard(document.getElementById('display'), {
+    rows: 6, columns: 22, reducedMotion: true, transition: { type: 'instant' }
+  });
+  board.show({ ...message, transition: { type: 'instant' } });
+</script>

@@ -205,6 +205,21 @@ fn local_position(location: &Location, lat: f64, lon: f64) -> (f64, f64) {
     (distance * bearing.sin(), distance * bearing.cos())
 }
 
+/// ADS-B emitter category first, then the ICAO type designator; airplanes are the default.
+fn aircraft_icon(category: Option<&str>, aircraft_type: Option<&str>) -> &'static str {
+    match (category, aircraft_type) {
+        (Some("A7"), _) => "🚁",
+        (Some("B2"), _) | (_, Some("BALL")) => "🎈",
+        (Some("B3"), _) => "🪂",
+        _ => "✈️",
+    }
+}
+
+/// Direction of travel as one arrow cell.
+fn heading_arrow(track: f64) -> &'static str {
+    ["⬆️", "↗️", "➡️", "↘️", "⬇️", "↙️", "⬅️", "↖️"][((track / 45.0).round() as usize) % 8]
+}
+
 fn candidate(
     aircraft: Aircraft,
     provider_now_ms: f64,
@@ -260,44 +275,60 @@ fn candidate(
     });
     let speed_knots = aircraft.gs.and_then(|speed| finite(speed, 0.0, 1500.0));
     let track_degrees = aircraft.track.and_then(|track| finite(track, 0.0, 360.0));
-    let direction = track_degrees.map(|track| {
-        ["N", "NE", "E", "SE", "S", "SW", "W", "NW"][((track / 45.0).round() as usize) % 8]
-    });
     let richness = i32::from(callsign.is_some())
         + i32::from(registration.is_some())
         + i32::from(aircraft_type.is_some());
+    // ADS-B broadcasts a callsign, which is not necessarily a marketed flight number.
     let mut lines = Vec::new();
-    if let Some(callsign) = &callsign {
-        // ADS-B broadcasts a callsign, which is not necessarily a marketed flight number.
-        lines.push(format!("CALL {callsign}"));
-    }
-    if let Some(registration) = &registration {
-        lines.push(format!("REG {registration}"));
-    }
+    let identity = callsign
+        .as_deref()
+        .or(registration.as_deref())
+        .unwrap_or("NEARBY AIRCRAFT");
+    let icon = aircraft_icon(aircraft.category.as_deref(), aircraft_type.as_deref());
+    let mut identity_line = format!("{icon} {identity}");
+    let mut type_shown = false;
     if let Some(aircraft_type) = &aircraft_type {
-        lines.push(format!("TYPE {aircraft_type}"));
+        let combined = format!("{identity_line}  {aircraft_type}");
+        if combined.graphemes(true).count() <= 22 {
+            identity_line = combined;
+            type_shown = true;
+        }
     }
-    if lines.is_empty() {
-        lines.push("NEARBY AIRCRAFT".into());
-    }
+    lines.push(identity_line);
+    let mut motion = Vec::new();
     if let Some((altitude_ft, datum)) = altitude {
         // Barometric and GNSS ellipsoid altitude are not height above the observer.
-        let rounded_ft = (altitude_ft / 100.0).round() * 100.0;
-        lines.push(format!("ALT ~{rounded_ft:.0} FT {datum}"));
+        let rounded_ft = ((altitude_ft / 100.0).round() * 100.0) as i64;
+        let suffix = if datum == "GNSS" { " GNSS" } else { "" };
+        motion.push(format!("~{rounded_ft} FT{suffix}"));
     }
     if let Some(speed) = speed_knots {
         let mph = (speed * METERS_PER_NAUTICAL_MILE / 1609.344 / 10.0).round() * 10.0;
-        lines.push(match direction {
-            Some(direction) => format!("~{mph:.0} MPH TO {direction}"),
+        motion.push(match track_degrees {
+            Some(track) => format!("~{mph:.0} MPH {}", heading_arrow(track)),
             None => format!("~{mph:.0} MPH"),
         });
-    } else if let Some(direction) = direction {
-        lines.push(format!("TRAVELING {direction}"));
+    } else if let Some(track) = track_degrees {
+        motion.push(format!("HEADING {}", heading_arrow(track)));
+    }
+    let joined = motion.join(" ");
+    if joined.graphemes(true).count() <= 22 {
+        if !joined.is_empty() {
+            lines.push(joined);
+        }
+    } else {
+        lines.extend(motion);
+    }
+    if let Some(aircraft_type) = aircraft_type.as_ref().filter(|_| !type_shown) {
+        lines.push(format!("TYPE {aircraft_type}"));
+    }
+    if let Some(registration) = registration.as_ref().filter(|_| callsign.is_some()) {
+        lines.push(format!("REG {registration}"));
     }
     let observed_at = DateTime::from_timestamp_millis(observed_at_ms)?;
     let timezone: Tz = location.timezone.parse().ok()?;
     lines.push(format!(
-        "OBSERVED {}",
+        "SEEN {}",
         observed_at.with_timezone(&timezone).format("%H:%M")
     ));
     let query = callsign
@@ -406,12 +437,10 @@ mod tests {
         assert_eq!(
             event.card.parts[0].lines,
             vec![
-                "CALL TEST123",
+                "✈️ TEST123  A320",
+                "~9500 FT ~410 MPH ⬅️",
                 "REG N123AB",
-                "TYPE A320",
-                "ALT ~9500 FT BARO",
-                "~410 MPH TO W",
-                "OBSERVED 14:13"
+                "SEEN 14:13"
             ]
         );
         assert_eq!(batch.route_queries[0].event_id, "abcd12");
@@ -452,7 +481,7 @@ mod tests {
         assert_eq!(observation.category.as_deref(), Some("A3"));
         assert!(event.card.parts[0]
             .lines
-            .contains(&"ALT ~9500 FT BARO".into()));
+            .contains(&"~9500 FT ~410 MPH ⬅️".into()));
         record["alt_baro"] = json!(100001);
         record["alt_geom"] = Value::Null;
         record["gs"] = json!(-1);
@@ -484,7 +513,7 @@ mod tests {
             event.valid_until_ms,
             NOW - 120_000 + OBSERVATION_LIFETIME_MS
         );
-        assert_eq!(event.card.parts[0].lines.last().unwrap(), "OBSERVED 10:11");
+        assert_eq!(event.card.parts[0].lines.last().unwrap(), "SEEN 10:11");
         let delayed = parse(vec![aircraft], &location, NOW + 30_000)
             .events
             .remove(0);
@@ -520,19 +549,34 @@ mod tests {
     }
 
     #[test]
+    fn icon_follows_emitter_category_then_type() {
+        for (category, aircraft_type, icon) in [
+            (json!("A7"), json!("R44"), "🚁"),
+            (json!("B2"), Value::Null, "🎈"),
+            (Value::Null, json!("BALL"), "🎈"),
+            (json!("B3"), Value::Null, "🪂"),
+            (json!("A3"), json!("A320"), "✈️"),
+        ] {
+            let mut aircraft = nearby();
+            aircraft["category"] = category;
+            aircraft["t"] = aircraft_type;
+            let event = parse(vec![aircraft], &observer(), NOW).events.remove(0);
+            assert!(event.card.parts[0].lines[0].starts_with(icon));
+        }
+    }
+
+    #[test]
     fn barometric_and_gnss_altitude_are_not_observer_relative_height() {
         let mut location = observer();
         location.elevation = 3000.0;
         let event = parse(vec![nearby()], &location, NOW).events.remove(0);
         assert!(event.card.parts[0]
             .lines
-            .contains(&"ALT ~9500 FT BARO".into()));
+            .contains(&"~9500 FT ~410 MPH ⬅️".into()));
         let mut aircraft = nearby();
         aircraft["alt_baro"] = Value::Null;
         let event = parse(vec![aircraft], &location, NOW).events.remove(0);
-        assert!(event.card.parts[0]
-            .lines
-            .contains(&"ALT ~10000 FT GNSS".into()));
+        assert!(event.card.parts[0].lines.contains(&"~10000 FT GNSS".into()));
     }
 
     #[test]
@@ -550,10 +594,12 @@ mod tests {
                 .remove(0);
             assert_eq!(event.card.parts.len(), 1);
             let lines = &event.card.parts[0].lines;
-            assert_eq!(lines.len(), 6);
+            assert!(lines.len() <= 6);
             assert!(lines.iter().all(|line| line.graphemes(true).count() <= 22));
+            assert_eq!(lines[0], "✈️ 1234567890ABCDEF");
+            assert!(lines.contains(&"TYPE LONGTYPE".into()));
             assert!(lines.contains(&"REG ZYXWVUTSRQPONMLK".into()));
-            assert!(lines.contains(&"~1730 MPH TO SW".into()));
+            assert!(lines.iter().any(|line| line.ends_with("~1730 MPH ↙️")));
         }
     }
 
@@ -563,23 +609,24 @@ mod tests {
             .events
             .remove(0)
             .card;
-        card.parts[0].lines.insert(5, "LISTED BOS > LAX".into());
-        let fitted = fit_card(card.clone(), 6, 22);
+        card.parts[0].lines.insert(1, "LISTED BOS → LAX".into());
+        assert_eq!(fit_card(card.clone(), 6, 22), card);
+        let fitted = fit_card(card.clone(), 4, 22);
         assert_eq!(fitted.parts.len(), 2);
         for part in &fitted.parts {
-            assert_eq!(part.lines.first().unwrap(), "CALL TEST123");
-            assert_eq!(part.lines.last().unwrap(), "OBSERVED 14:13");
-            assert!(part.lines.len() <= 6);
+            assert_eq!(part.lines.first().unwrap(), "✈️ TEST123  A320");
+            assert_eq!(part.lines.last().unwrap(), "SEEN 14:13");
+            assert!(part.lines.len() <= 4);
             assert!(part
                 .lines
                 .iter()
                 .all(|line| line.graphemes(true).count() <= 22));
         }
-        assert_eq!(fit_card(fitted.clone(), 6, 22), fitted);
+        assert_eq!(fit_card(fitted.clone(), 4, 22), fitted);
         assert_eq!(fit_card(card.clone(), 8, 32), card);
         assert_eq!(
             fitted.parts[1].lines,
-            vec!["CALL TEST123", "LISTED BOS > LAX", "OBSERVED 14:13"]
+            vec!["✈️ TEST123  A320", "REG N123AB", "SEEN 14:13"]
         );
     }
 
@@ -589,7 +636,7 @@ mod tests {
         let batch = parse(vec![aircraft], &observer(), NOW);
         assert_eq!(
             batch.events[0].card.parts[0].lines,
-            vec!["NEARBY AIRCRAFT", "TRAVELING N", "OBSERVED 14:13"]
+            vec!["✈️ NEARBY AIRCRAFT", "HEADING ⬆️", "SEEN 14:13"]
         );
         assert!(batch.route_queries.is_empty());
     }
